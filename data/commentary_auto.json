@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated": "2026-11-30T21:13Z",
+ "generated": "2026-11-30T22:09Z",
  "kind": "auto",
  "blocks": [
   {
@@ -13,13 +13,13 @@
    "title": "Medio (1 mese)",
    "tone": "neg",
    "headline": "Deterioramento in corso",
-   "text": "Score -16,6 punti in 4 settimane (liquidità z -0,23, stress z +0,73). Liquidità netta globale -0,8% in 4 settimane e -1,7% in 13. Nelle settimane passate con uno score simile (±5 punti, 71 casi) l'S&P a 1 mese ha fatto in media +0,0% (54% positivi), contro +0,8% di tutte le settimane."
+   "text": "Score -17,4 punti in 4 settimane (liquidità z -0,29, stress z +0,73). Liquidità netta globale -1,2% in 4 settimane e -2,1% in 13. Nelle settimane passate con uno score simile (±5 punti, 66 casi) l'S&P a 1 mese ha fatto in media +0,1% (53% positivi), contro +0,8% di tutte le settimane."
   },
   {
    "title": "Lungo (12 mesi)",
    "tone": "neg",
    "headline": "Rischio elevato, ma i 12 mesi restano incerti",
-   "text": "Con score intorno a 22,6 (71 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,7% (70% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
+   "text": "Con score intorno a 21,8 (66 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,7% (70% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
   },
   {
    "title": "Considerazioni pratiche",
@@ -31,7 +31,7 @@
  "analogs": [
   {
    "date": "2010-05-26",
-   "dist": 0.43,
+   "dist": 0.35,
    "score": 21.3,
    "liq": -1.01,
    "stress": 0.58,
@@ -43,7 +43,7 @@
   },
   {
    "date": "2023-03-01",
-   "dist": 0.5,
+   "dist": 0.47,
    "score": 24.7,
    "liq": -0.81,
    "stress": 0.56,
@@ -55,7 +55,7 @@
   },
   {
    "date": "2022-03-16",
-   "dist": 0.54,
+   "dist": 0.63,
    "score": 26.0,
    "liq": -0.32,
    "stress": 0.96,
@@ -67,7 +67,7 @@
   },
   {
    "date": "2018-12-26",
-   "dist": 0.78,
+   "dist": 0.82,
    "score": 20.2,
    "liq": -0.96,
    "stress": 0.71,
@@ -79,7 +79,7 @@
   },
   {
    "date": "2024-12-18",
-   "dist": 0.93,
+   "dist": 0.98,
    "score": 25.8,
    "liq": -1.12,
    "stress": 0.18,
@@ -92,21 +92,21 @@
  ],
  "conditional": {
   "1m": {
-   "n": 71,
-   "mean": 0.0,
-   "pos": 54.0,
+   "n": 66,
+   "mean": 0.1,
+   "pos": 53.0,
    "base_mean": 0.8,
    "base_pos": 64.0
   },
   "3m": {
-   "n": 71,
-   "mean": 0.2,
-   "pos": 58.0,
+   "n": 66,
+   "mean": -0.4,
+   "pos": 55.0,
    "base_mean": 2.5,
    "base_pos": 72.0
   },
   "12m": {
-   "n": 71,
+   "n": 66,
    "mean": 11.7,
    "pos": 70.0,
    "base_mean": 10.2,
