@@ -65,6 +65,7 @@
     {"date": "2024-09-18", "bank": "Fed", "action": "Taglio di 50 pb", "kind": "tassi"},
     {"date": "2025-04-09", "bank": "Casa Bianca", "action": "Pausa di 90 giorni sui dazi", "kind": "fiscale"},
     {"date": "2025-10-29", "bank": "Fed", "action": "Annunciata fine del QT dal 1° dicembre", "kind": "QE"},
-    {"date": "2025-12-10", "bank": "Fed", "action": "Reserve management purchases: T-bill per circa 40 mld $/mese dal 12 dicembre", "kind": "QE"}
+    {"date": "2025-12-10", "bank": "Fed", "action": "Reserve management purchases: T-bill per circa 40 mld $/mese dal 12 dicembre", "kind": "QE"},
+    {"date": "2026-11-30", "bank": "BoJ", "action": "Ueda: possibile rialzo dei tassi già a dicembre", "kind": "guidance"}
   ]
 }
