@@ -20,8 +20,15 @@
    "fwd_3m": null,
    "fwd_6m": null,
    "fwd_12m": null,
-   "interventions": [],
-   "first_response_days": null,
+   "interventions": [
+    {
+     "date": "2026-11-30",
+     "bank": "BoJ",
+     "action": "Ueda: possibile rialzo dei tassi già a dicembre",
+     "kind": "guidance"
+    }
+   ],
+   "first_response_days": 46,
    "ongoing": true
   },
   {
@@ -999,6 +1006,12 @@
    "bank": "Fed",
    "action": "Reserve management purchases: T-bill per circa 40 mld $/mese dal 12 dicembre",
    "kind": "QE"
+  },
+  {
+   "date": "2026-11-30",
+   "bank": "BoJ",
+   "action": "Ueda: possibile rialzo dei tassi già a dicembre",
+   "kind": "guidance"
   }
  ]
 }
