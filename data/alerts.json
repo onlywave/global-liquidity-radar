@@ -43,14 +43,14 @@
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-02",
-   "text": "Cambio di regime: Siccità → Stretta (score 17.7 → 22.7)",
+   "text": "Cambio di regime: Siccità → Stretta (score 17.7 → 23.7)",
    "dir": "up"
   },
   {
    "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-02",
-   "text": "Score -16.5 punti in 4 settimane"
+   "text": "Score -15.5 punti in 4 settimane"
   }
  ],
  "regime_changes": [
@@ -58,7 +58,7 @@
    "date": "2026-12-02",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 22.7
+   "score": 23.7
   },
   {
    "date": "2026-11-25",
