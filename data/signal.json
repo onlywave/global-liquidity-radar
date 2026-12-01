@@ -17,11 +17,11 @@
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": false,
-   "value": 0.3
+   "value": 0.4
   }
  ],
  "date": "2026-12-02",
- "score": 23.7,
+ "score": 23.6,
  "checks": [
   {
    "text": "Score sotto 20 nelle ultime 8 settimane",
@@ -31,7 +31,7 @@
   {
    "text": "Score +8 punti in 4 settimane",
    "ok": false,
-   "value": -15.5
+   "value": -15.6
   },
   {
    "text": "Score sotto 20 nelle ultime 26 settimane",
@@ -41,7 +41,7 @@
   {
    "text": "Score sopra 40",
    "ok": false,
-   "value": 23.7
+   "value": 23.6
   }
  ],
  "stats": {
