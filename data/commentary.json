@@ -1,37 +1,57 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "author": "Claude",
- "summary": "Venerdì 27, nella mezza seduta dopo il Ringraziamento, Wall Street ha chiuso in forte rialzo: S&P 500 a 7.297,49 (+1,60%) e Nasdaq a 24.129,50 (+2,31%), guidati dal rimbalzo dei titoli dei chip; sulla settimana l'S&P ha fatto +5,6%, il miglior risultato dall'aprile 2025, ma resta circa il 6,7% sotto il massimo di ottobre. Il GLSI è a 20,3, risalito di 1,6 punti in una settimana: è uscito dalla Siccità ed è tornato in fascia Stretta (20-40), ma solo 0,3 punti sopra la soglia 20 e con -19,1 punti in 4 settimane. Il segnale SHORT / riduzione rischio resta attivo dal 25 novembre; nessun segnale long.",
+ "summary": "Lunedì 30 novembre Wall Street ha chiuso il mese in rialzo: S&P 500 a 7.344,70 (+0,65%) e Nasdaq a 24.479,21 (+1,45%), trainati dal ritorno degli acquisti sui titoli dei chip e dell'intelligenza artificiale, mentre il VIX è sceso a 21,7. Nonostante il rimbalzo, per S&P 500 e Nasdaq è stato il novembre peggiore dal 2008. Il GLSI è a 21,8 (fascia Stretta 20-40), salito di 4,1 punti in una settimana ma ancora in calo di 17,4 punti in 4 settimane e al 7° percentile storico. Il segnale SHORT / riduzione rischio resta attivo dal 25 novembre; nessun segnale long.",
  "blocks": [
   {
    "key": "breve",
    "tone": "neu",
-   "headline": "Rimbalzo forte, ma settimana piena di prove",
-   "text": "L'umore è migliorato molto: venerdì il VIX è sceso intorno a 23,8, mentre nei dati del cruscotto (fermi a giovedì 26) è ancora a 26,8 e lo spread high yield a 3,77%, salito di 25 punti base in 5 sedute; sullo spread non ho trovato dati più recenti. Le condizioni del segnale short sono ancora tutte soddisfatte, ma con poco margine: liquidità a -0,70 (soglia -0,5), stress a +0,96 (soglia +0,5) e S&P solo lo 0,9% sotto la media a 40 settimane nell'ultimo dato del cruscotto, che non include ancora il rialzo di venerdì; se il rimbalzo tiene, la condizione sul prezzo potrebbe venire meno. In calendario: ISM manifatturiero e JOLTS martedì 1, ADP mercoledì 2, ISM servizi giovedì 3 e il rapporto sul lavoro di novembre venerdì 4 (attese intorno a 90 mila posti, disoccupazione 4,1%). Pesano anche le audizioni al Congresso del capo di Nvidia sulle vendite di chip alla Cina, un rischio per il tema intelligenza artificiale che guida il mercato."
+   "headline": "Rimbalzo vivo, ma settimana piena di esami",
+   "text": "L'umore è migliorato: l'S&P 500 ha messo a segno la miglior settimana dall'aprile 2025 e il VIX è sceso a 21,7, mentre nei dati del cruscotto lo spread high yield è calato a 3,68% (-8 punti base in 5 sedute). Il calendario però è fitto: JOLTS martedì, l'audizione di Jensen Huang (Nvidia) al Senato giovedì e soprattutto il rapporto sul lavoro di novembre venerdì 4 dicembre (attese intorno a +80.000 posti). Lo score è a 21,8, solo 1,8 punti sopra la soglia 20 della Siccità e 18,2 sotto quota 40. Una delle tre condizioni dello short è appena soddisfatta: l'S&P è solo lo 0,3% sotto la media a 40 settimane, quindi qualche altra seduta positiva potrebbe spegnere il segnale short."
   },
   {
    "key": "medio",
    "tone": "neg",
-   "headline": "La Fed verso un rialzo il 9 dicembre",
-   "text": "Sul mese la liquidità resta il punto debole: la Fed si riunisce l'8-9 dicembre e i mercati di previsione danno oltre il 90% di probabilità a un rialzo di 25 punti base (Kalshi circa 91%, Polymarket circa 94%), con l'inflazione core PCE al 3,3% e il rendimento decennale vicino al 4,9%. Il dollaro forte è il componente che pesa di più nel cruscotto (z -1,53); la liquidità netta globale è scesa dello 0,8% in 4 settimane, dell'1,7% in 13 e del 5,0% in un anno. Il petrolio resta alto, con il Brent intorno a 90 dollari e il WTI a 83 per le tensioni in Medio Oriente. Sulla BCE non ho trovato notizie affidabili e aggiornate, quindi mi baso solo sui dati. Il precedente più vicino resta marzo 2022: con la Fed che continuava ad alzare i tassi i rimbalzi non sono durati e l'S&P a 3 mesi ha fatto -17,7%."
+   "headline": "Banche centrali verso nuovi rialzi",
+   "text": "Sul mese il quadro di liquidità resta sfavorevole: la liquidità netta globale è scesa dell'1,2% in 4 settimane e del 2,1% in 13, e il dollaro forte pesa (componente dollaro a z -1,65). Il mercato prezza un rialzo Fed di 25 punti base alla riunione dell'8-9 dicembre (tassi oggi 3,75-4,00%), con l'inflazione core PCE al 3,3%; la BCE decide il 17 dicembre e gli economisti si aspettano un rialzo al 2,75%, mentre dalla BoJ arrivano segnali di un possibile rialzo già a dicembre. In questo contesto lo score fatica a risalire stabilmente: liquidità z -0,76, stress z +0,80. Il precedente più vicino nei dati è il marzo 2022 (stretta monetaria), quando a un rimbalzo seguì un nuovo calo del 17,7% in tre mesi; nel 2018 invece la svolta arrivò quando la Fed cambiò tono."
   },
   {
    "key": "lungo",
    "tone": "neu",
-   "headline": "Precedenti divisi, decide la liquidità",
-   "text": "I cinque precedenti più simili danno esiti molto diversi a 12 mesi: +30,3% dopo dicembre 2018, +27,0% dopo marzo 2023 (SVB) e +22,2% dopo maggio 2010, ma -12,2% dopo marzo 2022 e -28,1% dopo giugno 2008. Nelle 57 settimane con score simile dal 2003 l'S&P a 12 mesi ha fatto in media +13,4% (72% positivi), contro +10,2% di tutte le settimane, ma a 3 mesi -0,3% (53% positivi). Le settimane con segnale short attivo hanno dato in media +8,2% a 12 mesi, con un calo massimo medio a 6 mesi dell'11,9%; il segnale funzionava bene fino al 2014 (-23,8% a 3 mesi) e quasi per nulla dal 2015 (+1,1%). La differenza tra i casi buoni e quelli cattivi l'ha fatta quasi sempre la svolta delle banche centrali: nel 2018 la Fed cambiò tono, nel 2022 continuò a stringere, ed è questa la strada che sembra prendere oggi."
+   "headline": "Storia divisa: esito legato alle banche centrali",
+   "text": "I cinque precedenti più simili a oggi (2010, 2023, 2022, 2018, 2024) hanno dato a 12 mesi risultati da -12,2% (2022) a +30,3% (2018), con quattro casi positivi su cinque. Nelle 66 settimane con score simile dal 2003 l'S&P a 12 mesi ha fatto in media +11,7% (70% positivi), poco sopra la media generale del 10,2%. Le settimane con segnale short attivo hanno avuto a 12 mesi +8,2% medio (86% positivi), ma con -3,6% a 3 mesi e un calo massimo medio di -11,9% nei 6 mesi; prima del 2015 i 3 mesi erano stati molto peggiori (-23,8%). Se lo score tornasse sotto 20 e poi risalisse di almeno 8 punti in 4 settimane, i 6 casi storici di segnale anticipato hanno dato +27,2% a 12 mesi; se invece la stretta continua come nel 2022, l'anno può essere negativo. I campioni sono piccoli: va letto come indicazione, non come certezza."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Non inseguire il rimbalzo, guardare i dati",
-   "text": "1) Il segnale short resta attivo e invita a tenere basso il rischio o coperture, non a vendere allo scoperto: anche dopo marzo 2022 ci furono rimbalzi forti di una o due settimane prima di nuovi minimi, mentre nel dicembre 2018 il rimbalzo fu l'inizio della ripresa. 2) Un vero segnale long non c'è: il long anticipato richiede una risalita di almeno 8 punti in 4 settimane dopo la Siccità (oggi il 4 settimane è -19,1) e ha dato in media +27,2% a 12 mesi in 6 casi su 6 positivi, pochi casi; il long confermato richiede lo score sopra 40, lontano 19,7 punti. 3) Lo score è a soli 0,3 punti dalla Siccità: un dato sul lavoro forte che rafforzi il rialzo Fed, o un dollaro ancora più forte, possono riportarlo sotto 20. Da osservare: VIX sotto o sopra 25, spread high yield verso il 4% (come nell'aprile 2025 con i dazi), rapporto sul lavoro di venerdì 4, audizioni Nvidia e decisione Fed del 9 dicembre. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Prudenza finché la liquidità non gira",
+   "text": "1) Con lo short attivo storicamente conveniva ridurre il rischio o coprirsi, non vendere tutto: nel marzo 2023 (SVB) il mercato è salito, nel marzo 2022 è sceso ancora. 2) Osservare se l'S&P resta sopra la media a 40 settimane: un superamento netto spegnerebbe il segnale short, come accadde dopo il dicembre 2018. 3) Il rapporto sul lavoro di venerdì e la Fed del 9 dicembre sono i due eventi chiave: un rialzo con toni più duri del previsto potrebbe riportare lo score sotto 20. 4) Lo spread high yield (3,68%) è il termometro da seguire: una risalita sopra i massimi recenti indicherebbe che il rimbalzo non regge. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
-  {"title": "Alain Guillot — Stock Market Recap, November 27, 2026", "url": "https://www.alainguillot.com/stock-market-recap-november-27-2026/"},
-  {"title": "FXEmpire — The Week Ahead: Jobs Report Tests S&P 500 Index Rebound", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"},
-  {"title": "Market Sunrise — US Stock Market Week Ahead: Jobs, Nvidia & Fed (29/11/2026)", "url": "https://marketsunrise.com/editions/2026-11-29/"},
-  {"title": "Univest — US Markets Week Ahead 30 November – 4 December 2026", "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"}
+  {
+   "title": "Yahoo Finance - Stock market today, Monday November 30",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+  },
+  {
+   "title": "Vista Partners - Stocks Rally Into Month End, November 30, 2026",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+  },
+  {
+   "title": "Eurasia Business News - U.S. Stock Market Today, November 30, 2026",
+   "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/"
+  },
+  {
+   "title": "FedPolicy.org - December 2026 Fed meeting",
+   "url": "https://fedpolicy.org/federal-reserve/december-2026-fed-meeting/"
+  },
+  {
+   "title": "KCEX - December 2026 FOMC Preview",
+   "url": "https://blog.kcex.com/markets/december-2026-fomc-preview-waller-discount-rate-bitcoin/"
+  },
+  {
+   "title": "General Assets - ECB decision on 17 December 2026",
+   "url": "https://generalassets.eu/insights/ecb-decision-december-2026"
+  }
  ]
 }
