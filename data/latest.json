@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-02T14:43Z",
+ "generated": "2026-12-02T15:38Z",
  "date": "2026-12-02",
- "score": 24.2,
+ "score": 25.2,
  "liq": -0.76,
- "stress": 0.64,
+ "stress": 0.57,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 15.8,
- "to_down": 4.2,
- "to_neutral": 15.8,
- "chg_1w": 7.0,
- "chg_4w": -14.9,
- "chg_13w": -34.8,
- "percentile": 9.0,
+ "to_up": 14.8,
+ "to_down": 5.2,
+ "to_neutral": 14.8,
+ "chg_1w": 8.0,
+ "chg_4w": -13.8,
+ "chg_13w": -33.7,
+ "percentile": 10.0,
  "gnl": 16207.0,
  "gnl_4w": -1.25,
  "gnl_13w": -2.14,
@@ -69,7 +69,7 @@
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 1.67
+   "z": 1.4
   }
  ],
  "series": [
@@ -235,10 +235,10 @@
    "src": "ICE BofA",
    "id": "BAMLH0A0HYM2",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "last_date": "2026-11-30",
-   "last_value": 3.6,
+   "last_date": "2026-12-01",
+   "last_value": 3.51,
    "ok": true,
-   "age_days": 2,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -247,10 +247,10 @@
    "src": "S&P Dow Jones Indices",
    "id": "SP500",
    "url": "https://fred.stlouisfed.org/series/SP500",
-   "last_date": "2026-11-30",
-   "last_value": 7344.73,
+   "last_date": "2026-12-01",
+   "last_value": 7404.2,
    "ok": true,
-   "age_days": 2,
+   "age_days": 1,
    "status": "ok"
   }
  ],
