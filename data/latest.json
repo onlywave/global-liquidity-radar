@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-02T19:19Z",
+ "generated": "2026-12-02T21:10Z",
  "date": "2026-12-02",
- "score": 25.2,
+ "score": 24.7,
  "liq": -0.76,
- "stress": 0.57,
+ "stress": 0.61,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 14.8,
- "to_down": 5.2,
- "to_neutral": 14.8,
- "chg_1w": 8.0,
- "chg_4w": -13.8,
+ "to_up": 15.3,
+ "to_down": 4.7,
+ "to_neutral": 15.3,
+ "chg_1w": 9.9,
+ "chg_4w": -12.0,
  "chg_13w": -33.7,
- "percentile": 10.0,
+ "percentile": 12.0,
  "gnl": 16207.0,
  "gnl_4w": -1.25,
  "gnl_13w": -2.14,
@@ -57,7 +57,7 @@
    "key": "stlfsi",
    "name": "St. Louis Fed FSI",
    "group": "Stress",
-   "z": 0.47
+   "z": null
   },
   {
    "key": "vix",
@@ -211,11 +211,10 @@
    "src": "St. Louis Fed",
    "id": "STLFSI4",
    "url": "https://fred.stlouisfed.org/series/STLFSI4",
-   "last_date": "2026-11-20",
-   "last_value": -0.07,
-   "ok": true,
-   "age_days": 12,
-   "status": "ok"
+   "last_date": null,
+   "last_value": null,
+   "ok": false,
+   "status": "mancante"
   },
   {
    "name": "VIX",
@@ -256,10 +255,14 @@
  ],
  "spx_source": "Yahoo Finance (^GSPC)",
  "health": {
-  "level": "verde",
+  "level": "rosso",
   "stale": [],
-  "missing": [],
-  "essential_problems": [],
+  "missing": [
+   "STLFSI4"
+  ],
+  "essential_problems": [
+   "STLFSI4"
+  ],
   "spx_source": "Yahoo Finance (^GSPC)"
  },
  "method": "Score = 100 × Φ(½·Liquidità − ½·Stress); z-score su finestra mobile di 10 anni, limitati a ±3.",
