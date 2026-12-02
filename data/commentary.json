@@ -1,53 +1,45 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "author": "Claude",
- "summary": "Lunedì 30 novembre Wall Street ha chiuso il mese in rialzo: S&P 500 a 7.344,70 (+0,65%) e Nasdaq a 24.479,21 (+1,45%), trainati dal ritorno degli acquisti sui titoli dei chip e dell'intelligenza artificiale, mentre il VIX è sceso a 21,7. Nonostante il rimbalzo, per S&P 500 e Nasdaq è stato il novembre peggiore dal 2008. Il GLSI è a 21,8 (fascia Stretta 20-40), salito di 4,1 punti in una settimana ma ancora in calo di 17,4 punti in 4 settimane e al 7° percentile storico. Il segnale SHORT / riduzione rischio resta attivo dal 25 novembre; nessun segnale long.",
+ "summary": "Martedì 1° dicembre Wall Street ha proseguito il rimbalzo dopo il peggior novembre dal 2008: S&P 500 +0,8% a circa 7.405 e Nasdaq +1,3% a 24.800, ancora trainati da chip e infrastrutture per l'intelligenza artificiale. Dati solidi (ISM manifatturiero 55,4, offerte di lavoro JOLTS a circa 7,74 milioni) hanno però rafforzato l'attesa di un rialzo dei tassi Fed di un quarto di punto il 9 dicembre. Il GLSI sale a 23,6 (fascia Stretta 20-40), +5,9 punti in una settimana ma -15,6 in 4 settimane, all'8° percentile storico. Con l'S&P tornato sopra la media a 40 settimane il segnale short si è spento ed è sceso a pre-allerta: oggi nessun segnale, né long né short.",
  "blocks": [
   {
    "key": "breve",
    "tone": "neu",
-   "headline": "Rimbalzo vivo, ma settimana piena di esami",
-   "text": "L'umore è migliorato: l'S&P 500 ha messo a segno la miglior settimana dall'aprile 2025 e il VIX è sceso a 21,7, mentre nei dati del cruscotto lo spread high yield è calato a 3,68% (-8 punti base in 5 sedute). Il calendario però è fitto: JOLTS martedì, l'audizione di Jensen Huang (Nvidia) al Senato giovedì e soprattutto il rapporto sul lavoro di novembre venerdì 4 dicembre (attese intorno a +80.000 posti). Lo score è a 21,8, solo 1,8 punti sopra la soglia 20 della Siccità e 18,2 sotto quota 40. Una delle tre condizioni dello short è appena soddisfatta: l'S&P è solo lo 0,3% sotto la media a 40 settimane, quindi qualche altra seduta positiva potrebbe spegnere il segnale short."
+   "headline": "Rimbalzo in corso, ma settimana di esami",
+   "text": "L'umore è migliorato: nei dati del cruscotto il VIX è a 22,0 (in calo di 4,7 punti in 5 sedute) e lo spread high yield a 3,60% (-3 punti base), mentre l'S&P ha recuperato il 6,3% in 5 sedute. Il calendario resta però pesante: venerdì 4 dicembre il rapporto sul lavoro di novembre, poi la Fed del 9 dicembre con un rialzo dei tassi già atteso dal mercato. Lo score è a 23,6, cioè 3,6 punti sopra la soglia 20 della Siccità e 16,4 sotto quota 40. Il segnale short è in pre-allerta: liquidità (-0,76) e stress (+0,68) sono già oltre le soglie, e basta che l'S&P torni sotto la media a 40 settimane (oggi è sopra solo dello 0,5%) per riaccenderlo."
   },
   {
    "key": "medio",
    "tone": "neg",
-   "headline": "Banche centrali verso nuovi rialzi",
-   "text": "Sul mese il quadro di liquidità resta sfavorevole: la liquidità netta globale è scesa dell'1,2% in 4 settimane e del 2,1% in 13, e il dollaro forte pesa (componente dollaro a z -1,65). Il mercato prezza un rialzo Fed di 25 punti base alla riunione dell'8-9 dicembre (tassi oggi 3,75-4,00%), con l'inflazione core PCE al 3,3%; la BCE decide il 17 dicembre e gli economisti si aspettano un rialzo al 2,75%, mentre dalla BoJ arrivano segnali di un possibile rialzo già a dicembre. In questo contesto lo score fatica a risalire stabilmente: liquidità z -0,76, stress z +0,80. Il precedente più vicino nei dati è il marzo 2022 (stretta monetaria), quando a un rimbalzo seguì un nuovo calo del 17,7% in tre mesi; nel 2018 invece la svolta arrivò quando la Fed cambiò tono."
+   "headline": "Liquidità ancora in contrazione",
+   "text": "Sul mese il quadro di liquidità resta sfavorevole: la liquidità netta globale è scesa dell'1,2% in 4 settimane, del 2,1% in 13 e del 5,4% in un anno, e il dollaro forte degli ultimi tre mesi pesa sul punteggio. Le banche centrali non aiutano: la Fed è attesa alzare i tassi il 9 dicembre, la BoJ ha aperto a un rialzo già a dicembre e la BCE decide il 17 dicembre. Lo score ha recuperato in una settimana ma resta in calo di 15,6 punti in 4 settimane e di 35,3 in 13. Il precedente più vicino è la stretta del 2022: anche allora i rimbalzi senza un cambio di rotta delle banche centrali non durarono. Nelle 81 settimane storiche con score simile l'S&P a 1 mese ha fatto in media +0,3% (57% positivi), sotto la media generale di +0,8%."
   },
   {
    "key": "lungo",
    "tone": "neu",
-   "headline": "Storia divisa: esito legato alle banche centrali",
-   "text": "I cinque precedenti più simili a oggi (2010, 2023, 2022, 2018, 2024) hanno dato a 12 mesi risultati da -12,2% (2022) a +30,3% (2018), con quattro casi positivi su cinque. Nelle 66 settimane con score simile dal 2003 l'S&P a 12 mesi ha fatto in media +11,7% (70% positivi), poco sopra la media generale del 10,2%. Le settimane con segnale short attivo hanno avuto a 12 mesi +8,2% medio (86% positivi), ma con -3,6% a 3 mesi e un calo massimo medio di -11,9% nei 6 mesi; prima del 2015 i 3 mesi erano stati molto peggiori (-23,8%). Se lo score tornasse sotto 20 e poi risalisse di almeno 8 punti in 4 settimane, i 6 casi storici di segnale anticipato hanno dato +27,2% a 12 mesi; se invece la stretta continua come nel 2022, l'anno può essere negativo. I campioni sono piccoli: va letto come indicazione, non come certezza."
+   "headline": "Precedenti divisi, decidono le banche centrali",
+   "text": "I cinque precedenti più simili a oggi (febbraio 2023, maggio 2010, marzo 2022, dicembre 2018, dicembre 2024) hanno dato a 12 mesi in media +16,7%, ma con esiti da -12,2% (2022) a +30,3% (2018). Nelle 81 settimane con score intorno a 23,6 l'S&P a 12 mesi ha fatto in media +11,2% (69% positivi), in linea con la media generale del 10,2%. Se lo score risalisse di almeno 8 punti in 4 settimane dopo il passaggio sotto 20, i 6 casi storici di segnale anticipato hanno dato +27,2% a 12 mesi; se invece la stretta si prolungasse come nel 2022, l'anno potrebbe essere negativo. La differenza l'hanno fatta quasi sempre gli interventi delle banche centrali, che per l'episodio attuale non ci sono ancora. I campioni sono piccoli: è un'indicazione, non una certezza."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Prudenza finché la liquidità non gira",
-   "text": "1) Con lo short attivo storicamente conveniva ridurre il rischio o coprirsi, non vendere tutto: nel marzo 2023 (SVB) il mercato è salito, nel marzo 2022 è sceso ancora. 2) Osservare se l'S&P resta sopra la media a 40 settimane: un superamento netto spegnerebbe il segnale short, come accadde dopo il dicembre 2018. 3) Il rapporto sul lavoro di venerdì e la Fed del 9 dicembre sono i due eventi chiave: un rialzo con toni più duri del previsto potrebbe riportare lo score sotto 20. 4) Lo spread high yield (3,68%) è il termometro da seguire: una risalita sopra i massimi recenti indicherebbe che il rimbalzo non regge. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Prudenza: il rimbalzo deve ancora confermarsi",
+   "text": "1) Il segnale short si è spento ma resta in pre-allerta: dopo il segnale short del dicembre 2022 l'S&P fece -1,9% a 3 mesi ma +17,0% a 12 mesi, quindi conviene avere già deciso le coperture e non inseguire il mercato. 2) Nessun segnale long: nel 2022 i rimbalzi in fase di stretta, senza miglioramento della liquidità, furono fragili; il segnale anticipato arriverebbe solo con una risalita dello score di almeno 8 punti in 4 settimane. 3) Da osservare: il rapporto sul lavoro di venerdì, la Fed del 9 dicembre e lo spread high yield (3,60%), il termometro più teso tra le componenti di stress; una sua risalita direbbe che il rimbalzo non regge. 4) L'episodio di stress in corso («Rout tecnologico post-midterm», calo dell'S&P finora -11,5%) non ha ancora un intervento di banca centrale: negli episodi passati la svolta è arrivata quasi sempre dopo. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
   {
-   "title": "Yahoo Finance - Stock market today, Monday November 30",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+   "title": "The Motley Fool - Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
   },
   {
-   "title": "Vista Partners - Stocks Rally Into Month End, November 30, 2026",
-   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
-  },
-  {
-   "title": "Eurasia Business News - U.S. Stock Market Today, November 30, 2026",
-   "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/"
+   "title": "The Motley Fool - Stock Market Midday, Dec. 1: recovery from worst November since 2008",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
   },
   {
    "title": "FedPolicy.org - December 2026 Fed meeting",
    "url": "https://fedpolicy.org/federal-reserve/december-2026-fed-meeting/"
-  },
-  {
-   "title": "KCEX - December 2026 FOMC Preview",
-   "url": "https://blog.kcex.com/markets/december-2026-fomc-preview-waller-discount-rate-bitcoin/"
   },
   {
    "title": "General Assets - ECB decision on 17 December 2026",
