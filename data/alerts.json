@@ -43,14 +43,14 @@
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-02",
-   "text": "Cambio di regime: Siccità → Stretta (score 17.7 → 23.6)",
+   "text": "Cambio di regime: Siccità → Stretta (score 17.2 → 22.7)",
    "dir": "up"
   },
   {
    "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-02",
-   "text": "Score -15.6 punti in 4 settimane"
+   "text": "Score -16.3 punti in 4 settimane"
   }
  ],
  "regime_changes": [
@@ -58,19 +58,19 @@
    "date": "2026-12-02",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 23.6
+   "score": 22.7
   },
   {
    "date": "2026-11-25",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 17.7
+   "score": 17.2
   },
   {
    "date": "2026-11-04",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.2
+   "score": 39.0
   },
   {
    "date": "2026-09-16",
@@ -82,169 +82,169 @@
    "date": "2026-09-09",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.3
+   "score": 60.4
   },
   {
    "date": "2026-04-08",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 45.2
+   "score": 45.3
   },
   {
    "date": "2026-03-18",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 37.7
+   "score": 37.8
   },
   {
    "date": "2026-02-25",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 57.8
+   "score": 57.9
   },
   {
    "date": "2026-01-21",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.4
+   "score": 60.6
   },
   {
    "date": "2025-11-26",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 42.9
+   "score": 43.0
   },
   {
    "date": "2025-11-19",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 38.7
+   "score": 38.8
   },
   {
    "date": "2025-07-30",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 57.1
+   "score": 57.3
   },
   {
    "date": "2025-07-23",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 61.0
+   "score": 61.2
   },
   {
    "date": "2025-07-16",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 56.5
+   "score": 56.7
   },
   {
    "date": "2025-06-04",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.5
+   "score": 60.8
   },
   {
    "date": "2025-05-28",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 57.8
+   "score": 58.0
   },
   {
    "date": "2025-05-21",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 62.3
+   "score": 62.5
   },
   {
    "date": "2025-04-23",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 45.1
+   "score": 45.3
   },
   {
    "date": "2025-04-09",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 34.1
+   "score": 34.3
   },
   {
    "date": "2025-01-15",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 41.1
+   "score": 41.3
   },
   {
-   "date": "2024-12-11",
+   "date": "2024-12-18",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.8
+   "score": 26.0
   },
   {
    "date": "2024-11-27",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 40.5
+   "score": 40.8
   },
   {
    "date": "2024-11-06",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.5
+   "score": 39.7
   },
   {
-   "date": "2024-08-21",
+   "date": "2024-08-14",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 48.9
+   "score": 40.1
   },
   {
    "date": "2024-08-07",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 31.5
+   "score": 31.7
   },
   {
    "date": "2024-07-03",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 42.8
+   "score": 43.0
   },
   {
    "date": "2024-06-26",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.2
+   "score": 39.4
   },
   {
    "date": "2024-05-08",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 41.7
+   "score": 42.0
   },
   {
    "date": "2024-04-10",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.8
+   "score": 40.0
   },
   {
    "date": "2023-11-29",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 41.8
+   "score": 41.9
   },
   {
    "date": "2023-11-01",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 24.0
+   "score": 24.1
   },
   {
    "date": "2023-10-25",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 19.3
+   "score": 19.4
   },
   {
    "date": "2023-03-29",
@@ -292,13 +292,13 @@
    "date": "2022-08-17",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 19.4
+   "score": 19.5
   },
   {
    "date": "2022-08-10",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 23.3
+   "score": 23.4
   },
   {
    "date": "2022-04-27",
@@ -310,67 +310,67 @@
    "date": "2022-02-23",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 32.5
+   "score": 32.6
   },
   {
    "date": "2022-02-02",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 40.5
+   "score": 40.6
   },
   {
    "date": "2022-01-26",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 33.6
+   "score": 33.7
   },
   {
    "date": "2021-12-08",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 43.2
+   "score": 43.4
   },
   {
    "date": "2021-12-01",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 35.5
+   "score": 35.6
   },
   {
    "date": "2021-11-10",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 58.0
+   "score": 58.1
   },
   {
    "date": "2021-10-13",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 61.2
+   "score": 61.3
   },
   {
    "date": "2021-09-29",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 58.7
+   "score": 58.9
   },
   {
    "date": "2021-08-25",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 62.4
+   "score": 62.5
   },
   {
    "date": "2021-08-18",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 59.7
+   "score": 59.8
   },
   {
    "date": "2021-05-05",
    "frm": "Abbondanza",
    "to": "Allentamento",
-   "score": 77.3
+   "score": 77.4
   },
   {
    "date": "2021-04-14",
@@ -382,13 +382,13 @@
    "date": "2021-03-03",
    "frm": "Abbondanza",
    "to": "Allentamento",
-   "score": 77.5
+   "score": 77.6
   },
   {
    "date": "2021-02-03",
    "frm": "Allentamento",
    "to": "Abbondanza",
-   "score": 82.5
+   "score": 82.6
   },
   {
    "date": "2021-01-27",
@@ -397,10 +397,10 @@
    "score": 76.9
   },
   {
-   "date": "2020-11-18",
+   "date": "2020-11-11",
    "frm": "Allentamento",
    "to": "Abbondanza",
-   "score": 83.2
+   "score": 80.1
   },
   {
    "date": "2020-09-23",
@@ -430,13 +430,13 @@
    "date": "2020-06-03",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 68.4
+   "score": 68.5
   },
   {
    "date": "2020-05-20",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 50.6
+   "score": 50.7
   },
   {
    "date": "2020-04-22",
@@ -454,79 +454,79 @@
    "date": "2020-02-26",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 32.3
+   "score": 32.5
   },
   {
    "date": "2020-01-29",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 54.1
+   "score": 54.3
   },
   {
    "date": "2020-01-15",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.1
+   "score": 60.3
   },
   {
    "date": "2020-01-01",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 59.1
+   "score": 59.3
   },
   {
    "date": "2019-12-25",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.7
+   "score": 60.9
   },
   {
    "date": "2019-10-16",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 41.2
+   "score": 41.4
   },
   {
    "date": "2019-09-25",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 35.0
+   "score": 35.2
   },
   {
    "date": "2019-09-18",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 45.4
+   "score": 45.5
   },
   {
    "date": "2019-08-28",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 38.3
+   "score": 38.5
   },
   {
    "date": "2019-08-21",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 40.2
+   "score": 40.4
   },
   {
    "date": "2019-08-14",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 33.3
+   "score": 33.5
   },
   {
    "date": "2019-06-05",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 42.2
+   "score": 42.4
   },
   {
    "date": "2019-05-29",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.7
+   "score": 39.9
   },
   {
    "date": "2019-01-30",
@@ -604,31 +604,31 @@
    "date": "2016-10-26",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 60.0
+   "score": 59.9
   },
   {
    "date": "2016-10-19",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.2
+   "score": 60.1
   },
   {
    "date": "2016-10-05",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 59.2
+   "score": 59.1
   },
   {
    "date": "2016-09-28",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 62.0
+   "score": 61.9
   },
   {
    "date": "2016-09-14",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 59.8
+   "score": 59.7
   },
   {
    "date": "2016-07-13",
@@ -646,31 +646,31 @@
    "date": "2016-03-16",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.3
+   "score": 60.4
   },
   {
    "date": "2016-02-03",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 42.5
+   "score": 42.7
   },
   {
    "date": "2016-01-13",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 35.5
+   "score": 35.6
   },
   {
    "date": "2015-10-07",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 47.3
+   "score": 47.4
   },
   {
    "date": "2015-09-30",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 38.4
+   "score": 38.5
   },
   {
    "date": "2015-09-16",
@@ -682,19 +682,19 @@
    "date": "2015-09-02",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 38.8
+   "score": 38.9
   },
   {
    "date": "2015-03-18",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 40.7
+   "score": 40.6
   },
   {
    "date": "2015-03-11",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.3
+   "score": 39.2
   },
   {
    "date": "2015-02-04",
@@ -820,13 +820,13 @@
    "date": "2011-08-10",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 49.5
+   "score": 49.4
   },
   {
    "date": "2011-06-29",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 60.9
+   "score": 60.8
   },
   {
    "date": "2011-06-15",
@@ -838,7 +838,7 @@
    "date": "2011-03-23",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 62.2
+   "score": 62.1
   },
   {
    "date": "2011-03-16",
@@ -868,13 +868,13 @@
    "date": "2010-08-18",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 40.4
+   "score": 40.3
   },
   {
    "date": "2010-08-11",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.3
+   "score": 39.2
   },
   {
    "date": "2010-08-04",
@@ -1144,7 +1144,7 @@
    "date": "2005-06-22",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 41.6
+   "score": 41.5
   },
   {
    "date": "2005-05-18",
