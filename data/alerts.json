@@ -55,7 +55,7 @@
    "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-09",
-   "text": "Score -12.5 punti in 4 settimane"
+   "text": "Score -12.8 punti in 4 settimane"
   }
  ],
  "regime_changes": [
@@ -63,7 +63,7 @@
    "date": "2026-12-02",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 26.6
+   "score": 26.3
   },
   {
    "date": "2026-11-25",

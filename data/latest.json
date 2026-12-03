@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-03T21:08Z",
+ "generated": "2026-12-03T22:03Z",
  "date": "2026-12-09",
- "score": 24.7,
- "liq": -0.89,
+ "score": 24.3,
+ "liq": -0.91,
  "stress": 0.49,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 15.3,
- "to_down": 4.7,
- "to_neutral": 15.3,
- "chg_1w": -2.0,
- "chg_4w": -12.5,
- "chg_13w": -35.7,
+ "to_up": 15.7,
+ "to_down": 4.3,
+ "to_neutral": 15.7,
+ "chg_1w": -1.9,
+ "chg_4w": -12.8,
+ "chg_13w": -36.0,
  "percentile": 9.0,
- "gnl": 16215.0,
- "gnl_4w": -1.08,
- "gnl_13w": -3.52,
- "gnl_52w": -5.47,
- "fed_net": 5829.0,
+ "gnl": 16160.0,
+ "gnl_4w": -1.41,
+ "gnl_13w": -3.84,
+ "gnl_52w": -5.79,
+ "fed_net": 5774.0,
  "ecb": 6447.0,
  "boj": 3939.0,
  "components": [
@@ -27,13 +27,13 @@
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.87
+   "z": -0.94
   },
   {
    "key": "gnl_52w",
    "name": "Liquidità netta globale, var. 52 sett.",
    "group": "Liquidità",
-   "z": -0.69
+   "z": -0.71
   },
   {
    "key": "m2_52w",
@@ -79,10 +79,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WALCL",
    "url": "https://fred.stlouisfed.org/series/WALCL",
-   "last_date": "2026-11-25",
-   "last_value": 6732044.0,
+   "last_date": "2026-12-02",
+   "last_value": 6737773.0,
    "ok": true,
-   "age_days": 8,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -91,10 +91,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WTREGEN",
    "url": "https://fred.stlouisfed.org/series/WTREGEN",
-   "last_date": "2026-11-25",
-   "last_value": 902038.0,
+   "last_date": "2026-12-02",
+   "last_value": 962700.0,
    "ok": true,
-   "age_days": 8,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -115,10 +115,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WRESBAL",
    "url": "https://fred.stlouisfed.org/series/WRESBAL",
-   "last_date": "2026-11-25",
-   "last_value": 2963667.0,
+   "last_date": "2026-12-02",
+   "last_value": 2905422.0,
    "ok": true,
-   "age_days": 8,
+   "age_days": 1,
    "status": "ok"
   },
   {
