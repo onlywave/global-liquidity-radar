@@ -56,7 +56,7 @@
    "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-02",
-   "text": "Score -13.3 punti in 4 settimane"
+   "text": "Score -13.4 punti in 4 settimane"
   }
  ],
  "regime_changes": [
@@ -76,13 +76,13 @@
    "date": "2026-11-04",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.0
+   "score": 39.1
   },
   {
    "date": "2026-09-16",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 56.8
+   "score": 56.9
   },
   {
    "date": "2026-09-09",
