@@ -7,7 +7,7 @@
   {
    "text": "Liquidità z sotto −0,5",
    "ok": true,
-   "value": -0.76
+   "value": -0.89
   },
   {
    "text": "Stress z sopra +0,5",
@@ -17,11 +17,11 @@
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": false,
-   "value": 0.4
+   "value": 0.2
   }
  ],
- "date": "2026-12-02",
- "score": 26.6,
+ "date": "2026-12-09",
+ "score": 24.7,
  "checks": [
   {
    "text": "Score sotto 20 nelle ultime 8 settimane",
@@ -41,7 +41,7 @@
   {
    "text": "Score sopra 40",
    "ok": false,
-   "value": 26.6
+   "value": 24.7
   }
  ],
  "stats": {
@@ -117,22 +117,22 @@
   "BASE": {
    "rule": "Tutte le settimane dal 2003 (riferimento)",
    "r3m": {
-    "n": 1122,
+    "n": 1123,
     "mean": 2.5,
     "pos": 72.0
    },
    "r6m": {
-    "n": 1109,
+    "n": 1110,
     "mean": 5.0,
     "pos": 75.0
    },
    "r12m": {
-    "n": 1083,
+    "n": 1084,
     "mean": 10.2,
     "pos": 81.0
    },
    "mdd6m": {
-    "n": 1134,
+    "n": 1135,
     "mean": -6.1,
     "pos": null
    }

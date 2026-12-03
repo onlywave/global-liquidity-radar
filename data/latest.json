@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-03T15:36Z",
- "date": "2026-12-02",
- "score": 26.6,
- "liq": -0.76,
+ "generated": "2026-12-03T19:17Z",
+ "date": "2026-12-09",
+ "score": 24.7,
+ "liq": -0.89,
  "stress": 0.49,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 13.4,
- "to_down": 6.6,
- "to_neutral": 13.4,
- "chg_1w": 9.4,
+ "to_up": 15.3,
+ "to_down": 4.7,
+ "to_neutral": 15.3,
+ "chg_1w": -2.0,
  "chg_4w": -12.5,
- "chg_13w": -32.4,
- "percentile": 11.0,
+ "chg_13w": -35.7,
+ "percentile": 9.0,
  "gnl": 16215.0,
- "gnl_4w": -1.25,
- "gnl_13w": -2.11,
- "gnl_52w": -5.33,
+ "gnl_4w": -1.08,
+ "gnl_13w": -3.52,
+ "gnl_52w": -5.47,
  "fed_net": 5829.0,
  "ecb": 6447.0,
  "boj": 3939.0,
@@ -27,13 +27,13 @@
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.59
+   "z": -0.87
   },
   {
    "key": "gnl_52w",
    "name": "Liquidità netta globale, var. 52 sett.",
    "group": "Liquidità",
-   "z": -0.68
+   "z": -0.69
   },
   {
    "key": "m2_52w",
@@ -45,7 +45,7 @@
    "key": "usd_13w",
    "name": "Dollaro (invertito), var. 13 sett.",
    "group": "Liquidità",
-   "z": -1.65
+   "z": -1.86
   },
   {
    "key": "nfci",
@@ -63,13 +63,13 @@
    "key": "vix",
    "name": "VIX",
    "group": "Stress",
-   "z": -0.03
+   "z": -0.04
   },
   {
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 1.31
+   "z": 1.3
   }
  ],
  "series": [
@@ -103,10 +103,10 @@
    "src": "NY Fed",
    "id": "RRPONTSYD",
    "url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "last_date": "2026-12-02",
-   "last_value": 0.876,
+   "last_date": "2026-12-03",
+   "last_value": 0.94,
    "ok": true,
-   "age_days": 1,
+   "age_days": 0,
    "status": "ok"
   },
   {
