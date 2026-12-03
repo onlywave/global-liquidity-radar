@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-03T02:42Z",
+ "generated": "2026-12-03T15:36Z",
  "date": "2026-12-02",
- "score": 25.7,
+ "score": 26.2,
  "liq": -0.76,
- "stress": 0.54,
+ "stress": 0.51,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 14.3,
- "to_down": 5.7,
- "to_neutral": 14.3,
- "chg_1w": 8.5,
- "chg_4w": -13.4,
- "chg_13w": -33.2,
+ "to_up": 13.8,
+ "to_down": 6.2,
+ "to_neutral": 13.8,
+ "chg_1w": 9.0,
+ "chg_4w": -12.9,
+ "chg_13w": -32.7,
  "percentile": 10.0,
  "gnl": 16215.0,
  "gnl_4w": -1.25,
@@ -63,7 +63,7 @@
    "key": "vix",
    "name": "VIX",
    "group": "Stress",
-   "z": 0.09
+   "z": -0.03
   },
   {
    "key": "hy",
@@ -223,10 +223,10 @@
    "src": "CBOE",
    "id": "VIXCLS",
    "url": "https://fred.stlouisfed.org/series/VIXCLS",
-   "last_date": "2026-12-01",
-   "last_value": 19.26,
+   "last_date": "2026-12-02",
+   "last_value": 18.38,
    "ok": true,
-   "age_days": 2,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -247,18 +247,19 @@
    "src": "S&P Dow Jones Indices",
    "id": "SP500",
    "url": "https://fred.stlouisfed.org/series/SP500",
-   "last_date": "2026-12-02",
-   "last_value": 7401.26,
-   "ok": true,
-   "age_days": 1,
-   "status": "ok"
+   "last_date": null,
+   "last_value": null,
+   "ok": false,
+   "status": "mancante"
   }
  ],
  "spx_source": "Yahoo Finance (^GSPC)",
  "health": {
-  "level": "verde",
+  "level": "giallo",
   "stale": [],
-  "missing": [],
+  "missing": [
+   "SP500"
+  ],
   "essential_problems": [],
   "spx_source": "Yahoo Finance (^GSPC)"
  },
