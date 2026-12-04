@@ -1,38 +1,53 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "author": "Claude",
- "summary": "Mercoledì 2 dicembre Wall Street si è divisa: S&P 500 praticamente fermo a 7.401 (-0,04%), Nasdaq -0,4% per il calo di Nvidia (-3%) e dei titoli dei chip, Dow +0,6% alla settima seduta positiva di fila. Pesano le attese di un rialzo dei tassi Fed il 9 dicembre, con i rendimenti decennali sopra il 5% e il dollaro ai massimi da circa 20 mesi; il VIX è sceso intorno a 18,4. Il GLSI sale a 25,7 (fascia Stretta 20-40), +8,5 punti in una settimana ma -13,4 in 4 settimane, al 10° percentile storico. Oggi nessun segnale long; lato short resta la pre-allerta, perché l'S&P è sopra la media a 40 settimane solo dello 0,4%.",
+ "summary": "Giovedì 3 dicembre Wall Street ha chiuso mista dopo un avvio in calo: S&P 500 a 7.406 (+0,06%), Nasdaq +0,34% trainato da chip e cybersicurezza, Dow -0,20% che interrompe sette sedute di rialzi. Sul mercato pesano un rendimento decennale intorno al 5% e il rialzo dei tassi Fed atteso per il 9 dicembre. Il GLSI scende a 24,3 (fascia Stretta 20-40, 9° percentile storico), -1,9 punti in una settimana e -12,8 in quattro. Oggi nessun segnale, né long né short: la posizione resta neutra.",
  "blocks": [
   {
    "key": "breve",
    "tone": "neu",
-   "headline": "Volatilità in calo, ma Fed e lavoro incombono",
-   "text": "L'umore è più calmo: nel cruscotto il VIX è a 19,3 (dato del 1° dicembre, -7,1 punti in 5 sedute) e il 2 dicembre è sceso ancora a circa 18,4; lo spread high yield è al 3,51%, in calo di 21 punti base in 5 sedute. Il rimbalzo però si è fermato sui chip, colpiti dalle polemiche politiche su Nvidia. In calendario ci sono il rapporto sul lavoro di novembre venerdì 4 dicembre e la decisione Fed del 9 dicembre, con un rialzo di un quarto di punto ampiamente atteso e una minoranza di operatori che scommette su mezzo punto. Lo score a 25,7 è 5,7 punti sopra la soglia 20 della Siccità e 14,3 sotto quota 40. La pre-allerta short è a un passo: liquidità (-0,76) e stress (+0,54) sono già oltre le soglie, e basterebbe un calo dell'S&P di circa mezzo punto percentuale sotto la media a 40 settimane per riaccendere il segnale."
+   "headline": "Calma apparente, ma short a un passo",
+   "text": "La paura si è sgonfiata: nel cruscotto il VIX è a 18,4 (2 dicembre), quasi 10 punti sotto i livelli di una settimana prima, e lo spread high yield è sceso al 3,48%. Il 3 dicembre però l'S&P è arrivato a perdere lo 0,8% in apertura prima di recuperare, segno che l'umore resta fragile tra il caso Nvidia al Senato, l'allarme delle agenzie USA sulla crittografia e il crollo del bitcoin. Oggi esce il rapporto sul lavoro di novembre e martedì 9 dicembre decide la Fed. Lo score è a 4,3 punti dalla soglia 20 (Siccità) e a 15,7 da quota 40. Le condizioni dello short sono quasi tutte vicine: liquidità -0,91 (sotto -0,5), stress +0,49 (a un centesimo da +0,5) e S&P solo lo 0,3% sopra la media a 40 settimane."
   },
   {
    "key": "medio",
    "tone": "neg",
-   "headline": "Liquidità ancora in contrazione",
-   "text": "Sul mese il quadro resta sfavorevole: la liquidità netta globale è scesa dell'1,25% in 4 settimane, del 2,1% in 13 e del 5,3% in un anno. Il freno principale è il dollaro forte (componente a -1,65 deviazioni standard), sostenuto dalle attese di una Fed che alza i tassi, mentre la BoJ ha segnalato un possibile rialzo già a dicembre; sulle attese per la BCE non ho trovato notizie recenti affidabili. Nelle 86 settimane passate con uno score simile l'S&P a un mese ha fatto in media 0,0% (56% positivi), contro +0,8% di tutte le settimane. Il precedente più vicino è febbraio 2023 (score 25,9, liquidità e stress quasi identici): il mese dopo l'S&P rimase piatto, con un calo massimo del 2,7% nei tre mesi successivi."
+   "headline": "Liquidità in calo, Fed verso il rialzo",
+   "text": "La liquidità netta globale è a 16.160 miliardi di dollari, -1,4% in 4 settimane e -3,8% in 13, e la componente dollaro (z -1,86) segnala un dollaro forte che drena liquidità. Tutti i 93 economisti del sondaggio Reuters si aspettano un rialzo di un quarto di punto il 9 dicembre, a 4,00-4,25%, e la maggioranza ne vede almeno un altro entro marzo; anche la BoJ ha aperto a un rialzo a dicembre. Sulla BCE non ho trovato fonti aggiornate per la riunione di dicembre, quindi il dato manca. Lo score scende da settimane (-36 punti in 13 settimane): nelle 80 settimane con uno score simile l'S&P a un mese ha fatto in media 0,0%. Il precedente più vicino è il giugno 2010 (debito greco), quando il mese successivo l'S&P perse il 4% prima di riprendersi."
   },
   {
    "key": "lungo",
    "tone": "neu",
-   "headline": "Storicamente buono, ma non garantito",
-   "text": "I cinque precedenti più simili a oggi (febbraio 2023, giugno 2010, dicembre 2024, marzo 2022, dicembre 2018) mostrano a 12 mesi +28,2%, +22,1%, +15,2%, -6,5% e +30,3%: in media +17,9%, con un solo caso negativo, il 2022, quando la stretta della Fed proseguì a lungo. Considerando tutte le 86 settimane con score simile la media a 12 mesi è +9,2% (67% positivi), poco sotto la media generale di +10,2%. L'esito dipende da come evolvono liquidità e stress: se lo score torna sopra 40 dopo la fase di Siccità (segnale confermato) storicamente l'anno dopo ha reso in media +28,3% (4 casi su 4 positivi); se la Fed continua a stringere con dollaro e rendimenti in salita, il rischio è uno scenario tipo 2022. I casi sono pochi, quindi va preso come indicazione, non come certezza."
+   "headline": "Precedenti buoni, ma serve una svolta",
+   "text": "I cinque precedenti più simili (feb 2023, giu 2010, dic 2024, dic 2018, set 2023) hanno avuto tutti un S&P positivo a 12 mesi, tra +15% e +34%, ma con cali fino al 4-5% nei tre mesi successivi. Sulle 80 settimane con score simile la media a 12 mesi è +11,5% con il 71% di casi positivi, poco diversa dalla media generale (+10,2%, 81%). Il quadro migliora molto se lo score risale di almeno 8 punti in 4 settimane dopo essere stato sotto 20: quel segnale anticipato ha dato in media +27,2% a un anno, positivo in 6 casi su 6. Se invece la stretta si prolunga, come nel 2008 o nel 2022, i precedenti positivi non valgono. L'esito dipende soprattutto da quanto aggressiva sarà la Fed nel 2027 e dal dollaro."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Coperture pronte, nessun inseguimento",
-   "text": "1) La pre-allerta short è a pochi decimali dall'attivazione: conviene decidere ora eventuali coperture, ricordando che dal 2015 il segnale short ha avuto esiti a 3 mesi molto più miti (+1,1% medio) che nel 2003-2014 (-23,8%). 2) Non c'è un segnale long: i rimbalzi durante una stretta, come quello di marzo 2022, sono stati spesso fragili; l'ingresso anticipato richiederebbe che lo score salga di almeno 8 punti rispetto a 4 settimane prima, oggi è a -13,4. 3) Nell'episodio in corso (Rout tecnologico post-midterm, drawdown S&P finora -11,5%) non c'è ancora stato un intervento espansivo di banca centrale: negli episodi passati, come lo shock dei dazi del 2025 o la stretta Fed del 2018, la svolta è arrivata dopo un intervento. Nei prossimi giorni osservare il rapporto sul lavoro del 4 dicembre, la Fed del 9 dicembre (un rialzo di mezzo punto sarebbe un fattore di stress), il dollaro, il petrolio vicino a 87 dollari (WTI) per le tensioni nello Stretto di Hormuz e la tenuta dell'S&P sopra la media a 40 settimane. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Prudenza, attendere un segnale chiaro",
+   "text": "1) Oggi non c'è segnale: lo storico suggerisce di non inseguire il rimbalzo, perché in fase di stretta senza miglioramento della liquidità i recuperi sono stati spesso fragili, come a metà 2010. 2) Il rischio principale è lo scatto dello short: basta che lo stress superi +0,5 e l'S&P scenda sotto la media a 40 settimane; dal 2003 quel segnale ha dato in media -3,6% a 3 mesi, ma con forti differenze (-23,8% nel 2003-2014, +1,1% dal 2015). 3) Lato long servono uno score che risalga di 8 punti in 4 settimane o che torni sopra 40, come a novembre 2023 (+31% a 12 mesi). 4) Nei prossimi giorni da osservare: rapporto sul lavoro di oggi, decisione e tono della Fed il 9 dicembre, decennale sopra o sotto il 5%, spread high yield e il calo del petrolio (Brent -19% a novembre), che aiuta sull'inflazione. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
-  {"title": "How major US stock indexes fared Wednesday 12/2/2026 (AP via Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html"},
-  {"title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"},
-  {"title": "Market Review: December 02, 2026 (Investrade)", "url": "https://investrade.com/market-review-december-02-2026/"},
-  {"title": "The Fed May Try to Shock Markets With a Half-Point Hike (24/7 Wall St.)", "url": "https://247wallst.com/investing/2026/12/02/the-fed-may-try-to-shock-markets-with-a-half-point-hike-heres-what-stocks-did-after-the-last-surprises/"},
-  {"title": "Asian stocks bounce while dollar climbs on hawkish Fed bets (Reuters via Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-bounce-while-dollar-025506646.html"}
+  {
+   "title": "US stocks end mixed on Dec 3: S&P edges up, Dow's seven-day winning streak ends (N Globe News)",
+   "url": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
+  },
+  {
+   "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress (Motley Fool)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "title": "Reuters poll: all 93 economists expect a Fed hike on December 9 (Startup Fortune)",
+   "url": "https://startupfortune.com/reuters-poll-all-93-economists-expect-a-fed-hike-on-december-9-and-most-see-another/"
+  },
+  {
+   "title": "VIX Today: What Wall Street's Fear Gauge Is Telling Investors (24/7 Wall St.)",
+   "url": "https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/"
+  },
+  {
+   "title": "Brent falls nearly 19% in November as Gulf oil exports rise (Nation Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40074120"
+  }
  ]
 }
