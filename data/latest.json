@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:39Z",
+ "generated": "2026-12-04T14:38Z",
  "date": "2026-12-09",
  "score": 24.3,
  "liq": -0.91,
@@ -267,5 +267,5 @@
  },
  "method": "Score = 100 × Φ(½·Liquidità − ½·Stress); z-score su finestra mobile di 10 anni, limitati a ±3.",
  "signal": "NESSUN SEGNALE",
- "signal_short": "NESSUN SEGNALE"
+ "signal_short": "PRE-ALLERTA SHORT"
 }

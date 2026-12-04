@@ -1,7 +1,7 @@
 {
  "state": "NESSUN SEGNALE",
  "since": null,
- "short_state": "NESSUN SEGNALE",
+ "short_state": "PRE-ALLERTA SHORT",
  "short_since": null,
  "short_checks": [
   {
@@ -16,8 +16,8 @@
   },
   {
    "text": "S&P 500 sotto la media a 40 settimane",
-   "ok": false,
-   "value": 0.3
+   "ok": true,
+   "value": -0.3
   }
  ],
  "date": "2026-12-09",

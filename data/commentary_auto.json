@@ -1,13 +1,13 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-04T02:39Z",
+ "generated": "2026-12-04T14:38Z",
  "kind": "auto",
  "blocks": [
   {
    "title": "Breve (3–7 giorni)",
    "tone": "pos",
    "headline": "Pressione di mercato in calo",
-   "text": "VIX a 18,4 (-9,9 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,48% (-29 pb in 5 sedute); S&P 500 +2,8% in 5 sedute. Stress composito settimanale -0,00 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato."
+   "text": "VIX a 18,4 (-9,9 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,48% (-29 pb in 5 sedute); S&P 500 +2,8% in 5 sedute. Stress composito settimanale -0,00 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato. Lo stress è a un passo dalla soglia del segnale short: un nuovo rialzo di VIX o spread lo farebbe scattare."
   },
   {
    "title": "Medio (1 mese)",
@@ -25,7 +25,7 @@
    "title": "Considerazioni pratiche",
    "tone": "neu",
    "headline": "Cosa suggerisce lo storico",
-   "text": "Nessun segnale long: i rimbalzi in fase di stretta, senza miglioramento della liquidità, sono stati spesso fragili. I precedenti più simili a oggi sono 2023-02, 2010-06 (Debito greco / flash crash), 2024-12. In questi 5 casi l'S&P a 12 mesi ha fatto in media +25,9%, ma con un calo massimo medio di -3,1% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
+   "text": "Pre-allerta short: manca solo «stress z sopra +0,5». È il momento di decidere in anticipo le coperture, non di inseguire il mercato. Nessun segnale long: i rimbalzi in fase di stretta, senza miglioramento della liquidità, sono stati spesso fragili. I precedenti più simili a oggi sono 2023-02, 2010-06 (Debito greco / flash crash), 2024-12. In questi 5 casi l'S&P a 12 mesi ha fatto in media +25,9%, ma con un calo massimo medio di -3,1% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
   }
  ],
  "analogs": [
