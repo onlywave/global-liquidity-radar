@@ -1,25 +1,25 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-04T14:38Z",
+ "generated": "2026-12-04T15:33Z",
  "kind": "auto",
  "blocks": [
   {
    "title": "Breve (3–7 giorni)",
    "tone": "pos",
    "headline": "Pressione di mercato in calo",
-   "text": "VIX a 18,4 (-9,9 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,48% (-29 pb in 5 sedute); S&P 500 +2,8% in 5 sedute. Stress composito settimanale -0,00 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato. Lo stress è a un passo dalla soglia del segnale short: un nuovo rialzo di VIX o spread lo farebbe scattare."
+   "text": "VIX a 18,5 (-8,3 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,48% (-29 pb in 5 sedute); S&P 500 +2,8% in 5 sedute. Stress composito settimanale -0,00 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato. Lo stress è a un passo dalla soglia del segnale short: un nuovo rialzo di VIX o spread lo farebbe scattare."
   },
   {
    "title": "Medio (1 mese)",
    "tone": "neg",
    "headline": "Deterioramento in corso",
-   "text": "Score -12,8 punti in 4 settimane (liquidità z -0,37, stress z +0,36). Liquidità netta globale -1,4% in 4 settimane e -3,8% in 13. Nelle settimane passate con uno score simile (±5 punti, 80 casi) l'S&P a 1 mese ha fatto in media +0,0% (55% positivi), contro +0,7% di tutte le settimane."
+   "text": "Score -12,8 punti in 4 settimane (liquidità z -0,37, stress z +0,36). Liquidità netta globale -1,4% in 4 settimane e -3,8% in 13. Nelle settimane passate con uno score simile (±5 punti, 79 casi) l'S&P a 1 mese ha fatto in media -0,0% (54% positivi), contro +0,7% di tutte le settimane."
   },
   {
    "title": "Lungo (12 mesi)",
    "tone": "neu",
    "headline": "In linea con la media storica, con esiti molto dispersi",
-   "text": "Con score intorno a 24,3 (80 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,5% (71% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
+   "text": "Con score intorno a 24,3 (79 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,3% (71% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
   },
   {
    "title": "Considerazioni pratiche",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2024-12-18",
-   "dist": 0.42,
+   "dist": 0.43,
    "score": 26.0,
    "liq": -1.12,
    "stress": 0.17,
@@ -92,22 +92,22 @@
  ],
  "conditional": {
   "1m": {
-   "n": 80,
-   "mean": 0.0,
-   "pos": 55.0,
+   "n": 79,
+   "mean": -0.0,
+   "pos": 54.0,
    "base_mean": 0.7,
    "base_pos": 64.0
   },
   "3m": {
-   "n": 80,
-   "mean": 1.1,
-   "pos": 59.0,
+   "n": 79,
+   "mean": 1.0,
+   "pos": 58.0,
    "base_mean": 2.5,
    "base_pos": 72.0
   },
   "12m": {
-   "n": 80,
-   "mean": 11.5,
+   "n": 79,
+   "mean": 11.3,
    "pos": 71.0,
    "base_mean": 10.2,
    "base_pos": 81.0
