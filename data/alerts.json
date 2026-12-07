@@ -2,6 +2,12 @@
  "log": [
   {
    "level": "media",
+   "code": "SOGLIA",
+   "date": "2026-12-09",
+   "text": "Score 21.6 a meno di 2 punti dalla soglia 20"
+  },
+  {
+   "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-09",
    "text": "Score -12.5 punti in 4 settimane"
@@ -53,9 +59,15 @@
  "active": [
   {
    "level": "media",
+   "code": "SOGLIA",
+   "date": "2026-12-09",
+   "text": "Score 21.6 a meno di 2 punti dalla soglia 20"
+  },
+  {
+   "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-09",
-   "text": "Score -12.8 punti in 4 settimane"
+   "text": "Score -15.4 punti in 4 settimane"
   }
  ],
  "regime_changes": [
@@ -63,19 +75,19 @@
    "date": "2026-12-02",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 26.3
+   "score": 26.1
   },
   {
    "date": "2026-11-25",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 17.2
+   "score": 17.1
   },
   {
    "date": "2026-11-04",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 39.1
+   "score": 39.0
   },
   {
    "date": "2026-09-16",
@@ -99,7 +111,7 @@
    "date": "2026-03-18",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 37.8
+   "score": 37.7
   },
   {
    "date": "2026-02-25",
@@ -117,7 +129,7 @@
    "date": "2025-11-26",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 43.0
+   "score": 41.8
   },
   {
    "date": "2025-11-19",
