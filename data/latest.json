@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:39Z",
+ "generated": "2026-12-08T03:25Z",
  "date": "2026-12-09",
  "score": 21.0,
  "liq": -0.95,
@@ -247,10 +247,10 @@
    "src": "S&P Dow Jones Indices",
    "id": "SP500",
    "url": "https://fred.stlouisfed.org/series/SP500",
-   "last_date": "2026-12-03",
-   "last_value": 7405.98,
+   "last_date": "2026-12-07",
+   "last_value": 7222.54,
    "ok": true,
-   "age_days": 5,
+   "age_days": 1,
    "status": "ok"
   }
  ],
