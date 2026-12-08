@@ -61,13 +61,13 @@
    "level": "media",
    "code": "SOGLIA",
    "date": "2026-12-09",
-   "text": "Score 20.2 a meno di 2 punti dalla soglia 20"
+   "text": "Score 20.0 a meno di 2 punti dalla soglia 20"
   },
   {
    "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-09",
-   "text": "Score -16.8 punti in 4 settimane"
+   "text": "Score -17.0 punti in 4 settimane"
   }
  ],
  "regime_changes": [
