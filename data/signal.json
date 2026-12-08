@@ -17,7 +17,7 @@
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": true,
-   "value": -1.8
+   "value": -1.7
   }
  ],
  "date": "2026-12-09",
@@ -181,7 +181,7 @@
    "r3m": null,
    "r6m": null,
    "r12m": null,
-   "mdd6m": -0.7
+   "mdd6m": -0.6
   },
   {
    "tier": "SHORT",
@@ -191,7 +191,7 @@
    "r3m": null,
    "r6m": null,
    "r12m": null,
-   "mdd6m": -0.7
+   "mdd6m": -0.6
   },
   {
    "tier": "CONFERMATO",
