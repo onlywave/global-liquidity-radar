@@ -1,37 +1,37 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-08T17:15Z",
+ "generated": "2026-12-08T18:10Z",
  "kind": "auto",
  "blocks": [
   {
    "title": "Breve (3–7 giorni)",
    "tone": "neu",
    "headline": "Pressione di mercato stabile o mista",
-   "text": "VIX a 23,3 (+1,4 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,55% (-13 pb in 5 sedute); S&P 500 -1,7% in 5 sedute. Stress composito settimanale +0,23 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato."
+   "text": "VIX a 23,3 (+1,4 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,63% (+3 pb in 5 sedute); S&P 500 -1,7% in 5 sedute. Stress composito settimanale +0,29 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato."
   },
   {
    "title": "Medio (1 mese)",
    "tone": "neg",
    "headline": "Deterioramento in corso",
-   "text": "Score -17,0 punti in 4 settimane (liquidità z -0,43, stress z +0,59). Liquidità netta globale -1,6% in 4 settimane e -4,0% in 13. Nelle settimane passate con uno score simile (±5 punti, 56 casi) l'S&P a 1 mese ha fatto in media +0,3% (54% positivi), contro +0,7% di tutte le settimane."
+   "text": "Score -17,8 punti in 4 settimane (liquidità z -0,43, stress z +0,65). Liquidità netta globale -1,6% in 4 settimane e -4,0% in 13. Nelle settimane passate con uno score simile (±5 punti, 59 casi) l'S&P a 1 mese ha fatto in media +0,2% (49% positivi), contro +0,7% di tutte le settimane."
   },
   {
    "title": "Lungo (12 mesi)",
    "tone": "neg",
    "headline": "Rischio elevato, ma i 12 mesi restano incerti",
-   "text": "Con score intorno a 20,0 (56 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +14,5% (75% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
+   "text": "Con score intorno a 19,2 (59 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +15,0% (78% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
   },
   {
    "title": "Considerazioni pratiche",
    "tone": "neu",
    "headline": "Cosa suggerisce lo storico",
-   "text": "Segnale short attivo: storicamente conveniva ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto. Nessun segnale long: i rimbalzi in fase di stretta, senza miglioramento della liquidità, sono stati spesso fragili. I precedenti più simili a oggi sono 2010-05 (Debito greco / flash crash), 2023-03 (Banche regionali USA (SVB)), 2018-12 (Stretta Fed Q4 2018). In questi 5 casi l'S&P a 12 mesi ha fatto in media +17,6%, ma con un calo massimo medio di -5,7% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
+   "text": "Segnale short attivo: storicamente conveniva ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto. Score in siccità: storicamente zona da preparare una lista acquisti, ma comprando a rate e solo alla prima risalita dello score. I precedenti più simili a oggi sono 2010-05 (Debito greco / flash crash), 2023-03 (Banche regionali USA (SVB)), 2022-05 (Stretta monetaria 2022 / gilt). In questi 5 casi l'S&P a 12 mesi ha fatto in media +11,1%, ma con un calo massimo medio di -4,4% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
   }
  ],
  "analogs": [
   {
    "date": "2010-05-26",
-   "dist": 0.22,
+   "dist": 0.29,
    "score": 21.3,
    "liq": -1.01,
    "stress": 0.58,
@@ -42,20 +42,32 @@
    "mdd3m": -6.1
   },
   {
-   "date": "2023-03-08",
-   "dist": 0.47,
-   "score": 22.9,
-   "liq": -1.05,
-   "stress": 0.43,
+   "date": "2023-03-15",
+   "dist": 0.45,
+   "score": 16.0,
+   "liq": -0.98,
+   "stress": 1.01,
    "episode": "Banche regionali USA (SVB)",
-   "r1m": 6.3,
-   "r3m": 11.3,
-   "r12m": 32.7,
+   "r1m": 5.6,
+   "r3m": 12.6,
+   "r12m": 30.6,
    "mdd3m": 0.0
   },
   {
+   "date": "2022-05-04",
+   "dist": 0.82,
+   "score": 12.1,
+   "liq": -1.3,
+   "stress": 1.03,
+   "episode": "Stretta monetaria 2022 / gilt",
+   "r1m": -0.4,
+   "r3m": 0.5,
+   "r12m": 0.3,
+   "mdd3m": -10.9
+  },
+  {
    "date": "2018-12-26",
-   "dist": 0.73,
+   "dist": 0.83,
    "score": 20.3,
    "liq": -0.96,
    "stress": 0.71,
@@ -66,49 +78,37 @@
    "mdd3m": 0.0
   },
   {
-   "date": "2022-03-16",
-   "dist": 0.92,
-   "score": 26.1,
-   "liq": -0.32,
-   "stress": 0.96,
-   "episode": "Stretta monetaria 2022 / gilt",
+   "date": "2008-06-25",
+   "dist": 1.09,
+   "score": 19.1,
+   "liq": -0.2,
+   "stress": 1.54,
+   "episode": "Bear Stearns",
    "r1m": -1.6,
-   "r3m": -17.7,
-   "r12m": -12.2,
-   "mdd3m": -17.7
-  },
-  {
-   "date": "2024-12-18",
-   "dist": 0.96,
-   "score": 26.0,
-   "liq": -1.12,
-   "stress": 0.17,
-   "episode": null,
-   "r1m": 1.1,
-   "r3m": -4.4,
-   "r12m": 15.2,
-   "mdd3m": -4.9
+   "r3m": -5.1,
+   "r12m": -28.1,
+   "mdd3m": -5.1
   }
  ],
  "conditional": {
   "1m": {
-   "n": 56,
-   "mean": 0.3,
-   "pos": 54.0,
+   "n": 59,
+   "mean": 0.2,
+   "pos": 49.0,
    "base_mean": 0.7,
    "base_pos": 64.0
   },
   "3m": {
-   "n": 56,
-   "mean": -0.3,
-   "pos": 52.0,
+   "n": 59,
+   "mean": -1.0,
+   "pos": 47.0,
    "base_mean": 2.5,
    "base_pos": 72.0
   },
   "12m": {
-   "n": 56,
-   "mean": 14.5,
-   "pos": 75.0,
+   "n": 59,
+   "mean": 15.0,
+   "pos": 78.0,
    "base_mean": 10.2,
    "base_pos": 81.0
   }

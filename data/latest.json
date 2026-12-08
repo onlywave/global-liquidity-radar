@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-08T17:15Z",
+ "generated": "2026-12-08T18:10Z",
  "date": "2026-12-09",
- "score": 20.0,
+ "score": 19.2,
  "liq": -0.96,
- "stress": 0.72,
- "regime": "Tightening",
- "regime_it": "Stretta",
- "band_lo": 20,
- "band_hi": 40,
- "to_up": 20.0,
- "to_down": 0.0,
- "to_neutral": 20.0,
- "chg_1w": -5.7,
- "chg_4w": -17.0,
- "chg_13w": -40.4,
- "percentile": 7.0,
+ "stress": 0.78,
+ "regime": "Drought",
+ "regime_it": "Siccità",
+ "band_lo": 0,
+ "band_hi": 20,
+ "to_up": 0.8,
+ "to_down": 19.2,
+ "to_neutral": 20.8,
+ "chg_1w": -6.5,
+ "chg_4w": -17.8,
+ "chg_13w": -41.2,
+ "percentile": 6.0,
  "gnl": 16132.0,
  "gnl_4w": -1.58,
  "gnl_13w": -4.01,
@@ -69,7 +69,7 @@
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 1.55
+   "z": 1.79
   }
  ],
  "series": [
@@ -235,10 +235,10 @@
    "src": "ICE BofA",
    "id": "BAMLH0A0HYM2",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "last_date": "2026-12-04",
-   "last_value": 3.55,
+   "last_date": "2026-12-07",
+   "last_value": 3.63,
    "ok": true,
-   "age_days": 4,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -266,6 +266,6 @@
   "spx_source": "Yahoo Finance (^GSPC)"
  },
  "method": "Score = 100 × Φ(½·Liquidità − ½·Stress); z-score su finestra mobile di 10 anni, limitati a ±3.",
- "signal": "NESSUN SEGNALE",
+ "signal": "ALLERTA LONG",
  "signal_short": "SHORT ATTIVO"
 }

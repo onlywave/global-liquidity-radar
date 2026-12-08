@@ -1,5 +1,5 @@
 {
- "state": "NESSUN SEGNALE",
+ "state": "ALLERTA LONG",
  "since": null,
  "short_state": "SHORT ATTIVO",
  "short_since": "2026-12-09",
@@ -12,16 +12,16 @@
   {
    "text": "Stress z sopra +0,5",
    "ok": true,
-   "value": 0.72
+   "value": 0.78
   },
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": true,
-   "value": -2.0
+   "value": -1.8
   }
  ],
  "date": "2026-12-09",
- "score": 20.0,
+ "score": 19.2,
  "checks": [
   {
    "text": "Score sotto 20 nelle ultime 8 settimane",
@@ -31,7 +31,7 @@
   {
    "text": "Score +8 punti in 4 settimane",
    "ok": false,
-   "value": -17.0
+   "value": -17.8
   },
   {
    "text": "Score sotto 20 nelle ultime 26 settimane",
@@ -41,7 +41,7 @@
   {
    "text": "Score sopra 40",
    "ok": false,
-   "value": 20.0
+   "value": 19.2
   }
  ],
  "stats": {
@@ -181,7 +181,7 @@
    "r3m": null,
    "r6m": null,
    "r12m": null,
-   "mdd6m": -0.9
+   "mdd6m": -0.7
   },
   {
    "tier": "SHORT",
@@ -191,7 +191,7 @@
    "r3m": null,
    "r6m": null,
    "r12m": null,
-   "mdd6m": -0.9
+   "mdd6m": -0.7
   },
   {
    "tier": "CONFERMATO",
