@@ -1,57 +1,49 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "author": "Claude",
- "summary": "Venerdì 4 dicembre Wall Street ha chiuso in netto calo: S&P 500 a 7.297 (-1,5%), Nasdaq -2,4%, Dow -0,8%, con Nvidia e gli altri titoli dell'intelligenza artificiale in forte ribasso e un rapporto sul lavoro debole (6.000 posti persi a novembre contro 90.000 nuovi attesi). Il decennale USA è sceso intorno al 5%, mentre mercoledì 9 dicembre la Fed dovrebbe alzare i tassi di un quarto di punto. Il GLSI è a 24,3 (fascia Stretta 20-40, 9° percentile storico), -2,0 punti in una settimana e -12,8 in quattro. Nessun segnale long; il segnale short è in pre-allerta, quindi la posizione resta NEUTRA ma a un passo dallo short.",
+ "summary": "Lunedì 7 dicembre Wall Street ha chiuso ai minimi da fine novembre: S&P 500 a 7.222 (-1,0%), Nasdaq -1,5%, Dow -0,7%, con Nvidia (-5,7%, per il ritardo nel deposito dei conti trimestrali) e Tesla (-10,4%, dopo lo stop alla fusione con SpaceX) in forte calo e il VIX salito a quasi 24. Il GLSI scende a 21,0 (fascia Stretta 20-40, 7° percentile storico), -4,6 punti in una settimana e -16,0 in quattro, a un solo punto dalla soglia 20. Nessun segnale long, mentre il segnale SHORT è attivo: liquidità a -0,95, stress a +0,66 e S&P sotto la media a 40 settimane. La posizione indicata dal cruscotto è quindi SHORT, cioè riduzione del rischio.",
  "blocks": [
   {
    "key": "breve",
    "tone": "neg",
-   "headline": "Pre-allerta short: manca un soffio",
-   "text": "Nel cruscotto il VIX è a 18,5 e lo spread high yield al 3,48%, ma venerdì in seduta il VIX è risalito sopra 20 con la vendita sui titoli dell'intelligenza artificiale, dopo il rapporto del Wall Street Journal su OpenAI in ritardo sugli obiettivi di ricavo e i dubbi sulle vendite di chip Nvidia in Cina. Due delle tre condizioni dello short sono già vere: liquidità a -0,91 (sotto -0,5) e S&P 1,1% sotto la media a 40 settimane; lo stress è a +0,49, a un solo centesimo dalla soglia +0,5. Lo score è a 4,3 punti dalla soglia 20 (Siccità) e a 15,7 da quota 40. In calendario: Fed mercoledì 9 con le nuove proiezioni e i conti di Broadcom, inflazione USA (CPI) giovedì 10."
+   "headline": "Short attivo, settimana piena di eventi",
+   "text": "Le tre condizioni dello short sono tutte vere: liquidità -0,95 (sotto -0,5), stress +0,66 (sopra +0,5) e S&P 2,1% sotto la media a 40 settimane. Nel cruscotto il VIX è a 21,7 e lo spread high yield al 3,55% (in calo di 13 punti base in 5 sedute), ma lunedì in seduta il VIX ha chiuso a 23,96, il livello più alto dal 27 novembre, e l'indice dei semiconduttori ha perso quasi il 4%. Lo score è a 1 punto dalla soglia 20 (Siccità) e a 19 da quota 40. In calendario: decisione Fed e conti di Broadcom e Adobe mercoledì 9, scadenza per il deposito dei conti di Nvidia mercoledì, inflazione USA (CPI) e audizione di Jensen Huang alla Camera giovedì."
   },
   {
    "key": "medio",
    "tone": "neg",
-   "headline": "Liquidità in calo, Fed verso il rialzo",
-   "text": "La liquidità netta globale è a 16.160 miliardi di dollari, -1,4% in 4 settimane e -3,8% in 13, e il dollaro forte (componente z -1,86) continua a drenare liquidità. I future sui Fed Funds danno quasi per certo un rialzo di 25 punti base mercoledì, dall'attuale 3,75-4,00%, e gli investitori si attendono circa due rialzi nel 2027; il dato sul lavoro negativo potrebbe però rendere la Fed meno aggressiva nei toni. Sulla BCE non ho trovato fonti aggiornate per la riunione di dicembre: il dato manca. Lo score scende da settimane (-36,1 in 13): nelle 79 settimane con score simile l'S&P a un mese ha fatto in media 0,0% (54% positivi). Il precedente più vicino che ricorda un episodio di stress è giugno 2010 (debito greco), quando il mese dopo l'S&P perse il 4%."
+   "headline": "Fed verso il rialzo, liquidità in calo",
+   "text": "La liquidità netta globale è a 16.160 miliardi di dollari, -1,4% in 4 settimane, -3,8% in 13 e -5,8% in un anno; il dollaro forte (componente z -2,05), vicino ai massimi da circa 21 mesi, continua a drenare liquidità. Per mercoledì i dati LSEG indicano un rialzo Fed di 25 punti base con il presidente Warsh, e il CME FedWatch dà circa il 65% di probabilità a un altro rialzo a gennaio. Sulla BCE non ho trovato fonti aggiornate sulla riunione di dicembre: il dato manca. Lo score scende da settimane (-39,4 in 13): nelle 59 settimane con score simile l'S&P a un mese ha fatto in media +0,7% (58% positivi). Il precedente più vicino è maggio 2010 (debito greco e flash crash), quando l'S&P perse l'1,2% nel mese successivo e il 2,3% in tre mesi."
   },
   {
    "key": "lungo",
    "tone": "neu",
-   "headline": "Precedenti positivi, ma serve una svolta",
-   "text": "I cinque precedenti più simili (feb 2023, giu 2010, dic 2024, dic 2018, set 2023) hanno avuto tutti un S&P positivo a 12 mesi, tra +15% e +34% (media +25,9%), con cali massimi medi di circa il 3% nei tre mesi successivi. Sulle 79 settimane con score intorno a 24 la media a 12 mesi è +11,3% con il 71% di casi positivi, vicina alla media generale (+10,2%, 81%). Se lo score scende sotto 20 e poi risale di almeno 8 punti in 4 settimane, il segnale anticipato ha dato storicamente +27,2% a un anno (6 casi su 6). Se invece scatta lo short e la stretta si prolunga come nel 2008 o nel 2022, i precedenti favorevoli perdono valore. Decisivi saranno il ritmo dei rialzi Fed nel 2027, il dollaro e la tenuta dei titoli legati all'intelligenza artificiale."
+   "headline": "Precedenti buoni, ma il 2022 avverte",
+   "text": "Dei cinque precedenti più simili, quattro (mag 2010, mar 2023, dic 2018, dic 2024) hanno avuto un S&P positivo a 12 mesi tra +15% e +33%, mentre marzo 2022 ha fatto -12,2%; la media dei cinque è +17,6%. Sulle 59 settimane con score intorno a 21 la media a 12 mesi è +12,9% con il 71% di casi positivi, contro +10,2% e 81% di tutte le settimane. Il segnale short ha dato -3,6% a 3 mesi ma +8,2% a 12 mesi (86% positivi): di solito è una fase di rischio, non un mercato ribassista duraturo. Se lo score scende sotto 20 e poi risale di almeno 8 punti in 4 settimane, il segnale anticipato ha dato storicamente +27,2% a un anno (6 casi su 6). Tutto dipende da quanto a lungo la Fed continuerà ad alzare i tassi e da dollaro e titoli dell'intelligenza artificiale: una stretta prolungata come nel 2022 renderebbe meno utili i precedenti favorevoli."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Coperture pronte, niente inseguimenti",
-   "text": "1) Oggi non c'è segnale long: in fase di stretta, senza miglioramento della liquidità, i rimbalzi sono stati spesso fragili, come a metà 2010. 2) Lo short scatta se lo stress supera +0,5 con l'S&P sotto la media a 40 settimane: dal 2003 ha dato in media -3,6% a 3 mesi, ma con esiti molto diversi (-23,8% nel 2003-2014, +1,1% dal 2015); conviene decidere prima come ridurre il rischio, non dopo. 3) L'episodio in corso, il rout tecnologico post-midterm, ha portato l'S&P fino a -11,5% e finora l'unico segnale di banca centrale è stato l'apertura della BoJ a un rialzo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento di sostegno, che qui manca. 4) Da osservare nei prossimi giorni: tono di Warsh e grafico a punti mercoledì, CPI di giovedì (attese 3,7% annuo), Broadcom, decennale sopra o sotto il 5%, VIX sopra 20 e spread high yield. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Ridurre il rischio, aspettare la svolta",
+   "text": "1) Il segnale short è attivo: storicamente conveniva ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto; dal 2003 lo short ha dato in media -3,6% a 3 mesi, ma -23,8% nel 2003-2014 e +1,1% dal 2015. 2) Nessun segnale long: in fase di stretta, senza miglioramento della liquidità, i rimbalzi sono stati spesso fragili, come a metà 2010. 3) L'episodio in corso, il rout tecnologico post-midterm, ha portato l'S&P fino a -11,5% e finora l'unico segnale di banca centrale è l'apertura della BoJ a un rialzo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento di sostegno, che qui manca, e la Fed sta andando nella direzione opposta. 4) Da osservare nei prossimi giorni: tono di Warsh e proiezioni mercoledì, il deposito dei conti di Nvidia, il CPI di giovedì, il decennale intorno al 5%, VIX sopra 25 e spread high yield sopra il 3,8%, e lo score sotto 20, che riaprirebbe la strada al segnale anticipato. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
   {
-   "title": "How major US stock indexes fared Friday 12/4/2026 (La Nación / AP)",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+   "title": "How major US stock indexes fared Monday 12/7/2026 (KRMG / AP)",
+   "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
   },
   {
-   "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week (AJC / AP)",
-   "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+   "title": "Wall Street drops as AI growth worries mount, Tesla tumbles (Yahoo Finance / Reuters)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
   },
   {
-   "title": "Stocks fall at midday as jobs miss meets tech jitters (Hyperdash)",
-   "url": "https://hyperdash.com/news/stocks-fall-at-midday-as-jobs-miss-meets-tech-jitters-treasury-yields-drop"
+   "title": "Stock market today, Monday December 7 (Yahoo Finance live)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
   },
   {
-   "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stock market's rebound (Kitco / Reuters)",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
-  },
-  {
-   "title": "Week Ahead - Dec 7th (Trading Economics)",
-   "url": "https://tradingeconomics.com/articles/12042026175734.htm"
-  },
-  {
-   "title": "Oil prices extend losses as global supply concerns ease (Morningstar / Dow Jones)",
-   "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+   "title": "Stocks fall before Nvidia earnings, Fed meeting (Kitco / Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/stocks-fall-nvidia-earnings-fed-meeting"
   }
  ]
 }
