@@ -1,39 +1,39 @@
 {
- "generated": "2026-12-08T20:56Z",
+ "generated": "2026-12-08T21:51Z",
  "date": "2026-12-09",
- "score": 19.2,
- "liq": -0.96,
+ "score": 18.8,
+ "liq": -0.99,
  "stress": 0.78,
  "regime": "Drought",
  "regime_it": "Siccità",
  "band_lo": 0,
  "band_hi": 20,
- "to_up": 0.8,
- "to_down": 19.2,
- "to_neutral": 20.8,
- "chg_1w": -6.5,
- "chg_4w": -17.8,
- "chg_13w": -41.2,
+ "to_up": 1.2,
+ "to_down": 18.8,
+ "to_neutral": 21.2,
+ "chg_1w": -6.4,
+ "chg_4w": -18.2,
+ "chg_13w": -41.5,
  "percentile": 6.0,
- "gnl": 16132.0,
- "gnl_4w": -1.58,
- "gnl_13w": -4.01,
- "gnl_52w": -5.96,
+ "gnl": 16070.0,
+ "gnl_4w": -1.96,
+ "gnl_13w": -4.38,
+ "gnl_52w": -6.32,
  "fed_net": 5775.0,
- "ecb": 6418.0,
- "boj": 3939.0,
+ "ecb": 6387.0,
+ "boj": 3908.0,
  "components": [
   {
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.97
+   "z": -1.04
   },
   {
    "key": "gnl_52w",
    "name": "Liquidità netta globale, var. 52 sett.",
    "group": "Liquidità",
-   "z": -0.72
+   "z": -0.75
   },
   {
    "key": "m2_52w",
@@ -175,11 +175,11 @@
    "src": "Federal Reserve H.10",
    "id": "DEXUSEU",
    "url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "last_date": "2026-11-23",
-   "last_value": 1.089,
+   "last_date": "2026-12-04",
+   "last_value": 1.084,
    "ok": true,
-   "age_days": 15,
-   "status": "fermo"
+   "age_days": 4,
+   "status": "ok"
   },
   {
    "name": "Cambio JPY per USD",
@@ -187,11 +187,11 @@
    "src": "Federal Reserve H.10",
    "id": "DEXJPUS",
    "url": "https://fred.stlouisfed.org/series/DEXJPUS",
-   "last_date": "2026-11-23",
-   "last_value": 159.28,
+   "last_date": "2026-12-04",
+   "last_value": 160.55,
    "ok": true,
-   "age_days": 15,
-   "status": "fermo"
+   "age_days": 4,
+   "status": "ok"
   },
   {
    "name": "Chicago Fed NFCI",
@@ -256,11 +256,8 @@
  ],
  "spx_source": "Yahoo Finance (^GSPC)",
  "health": {
-  "level": "giallo",
-  "stale": [
-   "DEXUSEU",
-   "DEXJPUS"
-  ],
+  "level": "verde",
+  "stale": [],
   "missing": [],
   "essential_problems": [],
   "spx_source": "Yahoo Finance (^GSPC)"

@@ -7,7 +7,7 @@
   {
    "text": "Liquidità z sotto −0,5",
    "ok": true,
-   "value": -0.96
+   "value": -0.99
   },
   {
    "text": "Stress z sopra +0,5",
@@ -17,31 +17,31 @@
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": true,
-   "value": -1.6
+   "value": -1.7
   }
  ],
  "date": "2026-12-09",
- "score": 19.2,
+ "score": 18.8,
  "checks": [
   {
    "text": "Score sotto 20 nelle ultime 8 settimane",
    "ok": true,
-   "value": 17.1
+   "value": 17.4
   },
   {
    "text": "Score +8 punti in 4 settimane",
    "ok": false,
-   "value": -17.8
+   "value": -18.2
   },
   {
    "text": "Score sotto 20 nelle ultime 26 settimane",
    "ok": true,
-   "value": 17.1
+   "value": 17.4
   },
   {
    "text": "Score sopra 40",
    "ok": false,
-   "value": 19.2
+   "value": 18.8
   }
  ],
  "stats": {
@@ -64,7 +64,7 @@
    },
    "mdd6m": {
     "n": 7,
-    "mean": -13.0,
+    "mean": -13.1,
     "pos": 0.0
    }
   },
@@ -176,22 +176,22 @@
   {
    "tier": "ALLERTA",
    "date": "2026-11-25",
-   "score": 17.1,
+   "score": 17.4,
    "spx": 7297.0,
    "r3m": null,
    "r6m": null,
    "r12m": null,
-   "mdd6m": -0.5
+   "mdd6m": -0.6
   },
   {
    "tier": "SHORT",
    "date": "2026-11-25",
-   "score": 17.1,
+   "score": 17.4,
    "spx": 7297.0,
    "r3m": null,
    "r6m": null,
    "r12m": null,
-   "mdd6m": -0.5
+   "mdd6m": -0.6
   },
   {
    "tier": "CONFERMATO",
