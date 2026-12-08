@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:05Z",
+ "generated": "2026-12-08T20:00Z",
  "date": "2026-12-09",
  "score": 19.2,
  "liq": -0.96,
@@ -19,7 +19,7 @@
  "gnl_4w": -1.58,
  "gnl_13w": -4.01,
  "gnl_52w": -5.96,
- "fed_net": 5774.0,
+ "fed_net": 5775.0,
  "ecb": 6418.0,
  "boj": 3939.0,
  "components": [
@@ -103,10 +103,10 @@
    "src": "NY Fed",
    "id": "RRPONTSYD",
    "url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "last_date": "2026-12-07",
-   "last_value": 0.686,
+   "last_date": "2026-12-08",
+   "last_value": 0.481,
    "ok": true,
-   "age_days": 1,
+   "age_days": 0,
    "status": "ok"
   },
   {
