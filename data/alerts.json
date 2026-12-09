@@ -66,15 +66,9 @@
  "active": [
   {
    "level": "media",
-   "code": "SOGLIA",
-   "date": "2026-12-09",
-   "text": "Score 20.2 a meno di 2 punti dalla soglia 20"
-  },
-  {
-   "level": "media",
    "code": "MOMENTUM",
    "date": "2026-12-09",
-   "text": "Score -16.7 punti in 4 settimane"
+   "text": "Score -14.8 punti in 4 settimane"
   }
  ],
  "regime_changes": [
@@ -226,7 +220,7 @@
    "date": "2024-08-07",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 31.7
+   "score": 31.6
   },
   {
    "date": "2024-07-03",
@@ -256,7 +250,7 @@
    "date": "2023-11-29",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 41.9
+   "score": 41.8
   },
   {
    "date": "2023-11-01",
@@ -268,7 +262,7 @@
    "date": "2023-10-25",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 19.3
+   "score": 19.4
   },
   {
    "date": "2023-03-29",
@@ -442,7 +436,7 @@
    "date": "2020-09-09",
    "frm": "Abbondanza",
    "to": "Allentamento",
-   "score": 77.0
+   "score": 76.9
   },
   {
    "date": "2020-07-22",
@@ -520,7 +514,7 @@
    "date": "2019-09-18",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 45.5
+   "score": 45.6
   },
   {
    "date": "2019-08-28",
@@ -844,7 +838,7 @@
    "date": "2011-08-10",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 49.5
+   "score": 49.4
   },
   {
    "date": "2011-06-29",
@@ -1126,7 +1120,7 @@
    "date": "2007-03-28",
    "frm": "Neutrale",
    "to": "Allentamento",
-   "score": 61.5
+   "score": 61.6
   },
   {
    "date": "2007-03-07",
