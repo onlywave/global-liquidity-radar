@@ -1,6 +1,12 @@
 {
  "log": [
   {
+   "level": "media",
+   "code": "SOGLIA",
+   "date": "2026-12-16",
+   "text": "Score 20.2 a meno di 2 punti dalla soglia 20"
+  },
+  {
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-09",
@@ -63,7 +69,14 @@
    "text": "Score -17.8 punti in 4 settimane"
   }
  ],
- "active": [],
+ "active": [
+  {
+   "level": "media",
+   "code": "SOGLIA",
+   "date": "2026-12-16",
+   "text": "Score 20.2 a meno di 2 punti dalla soglia 20"
+  }
+ ],
  "regime_changes": [
   {
    "date": "2026-12-02",
