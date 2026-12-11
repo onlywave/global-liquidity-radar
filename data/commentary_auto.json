@@ -1,37 +1,37 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-11T02:54Z",
+ "generated": "2026-12-11T14:34Z",
  "kind": "auto",
  "blocks": [
   {
    "title": "Breve (3–7 giorni)",
    "tone": "neg",
    "headline": "Pressione di mercato in aumento",
-   "text": "VIX a 20,7 (+2,5 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,65% (+17 pb in 5 sedute); S&P 500 -1,9% in 5 sedute. Stress composito settimanale -0,01 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato."
+   "text": "VIX a 20,7 (+2,5 punti in 5 sedute; massimo a 20 sedute 35,9); spread high yield 3,76% (+28 pb in 5 sedute); S&P 500 -4,9% in 5 sedute. Stress composito settimanale +0,08 sull'ultima settimana. Su questo orizzonte i dati di liquidità non hanno capacità previsiva: conta l'umore di mercato."
   },
   {
    "title": "Medio (1 mese)",
    "tone": "neu",
    "headline": "Quadro senza una direzione netta",
-   "text": "Score -4,4 punti in 4 settimane (liquidità z -0,10, stress z +0,17). Liquidità netta globale -0,5% in 4 settimane e -3,3% in 13. Nelle settimane passate con uno score simile (±5 punti, 79 casi) l'S&P a 1 mese ha fatto in media -0,0% (54% positivi), contro +0,7% di tutte le settimane."
+   "text": "Score -5,6 punti in 4 settimane (liquidità z -0,10, stress z +0,25). Liquidità netta globale -0,5% in 4 settimane e -3,3% in 13. Nelle settimane passate con uno score simile (±5 punti, 75 casi) l'S&P a 1 mese ha fatto in media +0,1% (56% positivi), contro +0,7% di tutte le settimane."
   },
   {
    "title": "Lungo (12 mesi)",
    "tone": "neg",
    "headline": "Rischio elevato, ma i 12 mesi restano incerti",
-   "text": "Con score intorno a 24,2 (79 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,3% (71% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
+   "text": "Con score intorno a 23,0 (75 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,4% (69% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
   },
   {
    "title": "Considerazioni pratiche",
    "tone": "neu",
    "headline": "Cosa suggerisce lo storico",
-   "text": "Segnale short attivo: storicamente conveniva ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto. Nessun segnale long: i rimbalzi in fase di stretta, senza miglioramento della liquidità, sono stati spesso fragili. I precedenti più simili a oggi sono 2022-04 (Stretta monetaria 2022 / gilt), 2023-05 (Banche regionali USA (SVB)), 2018-12 (Stretta Fed Q4 2018). In questi 5 casi l'S&P a 12 mesi ha fatto in media +23,3%, ma con un calo massimo medio di -2,9% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
+   "text": "Segnale short attivo: storicamente conveniva ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto. Nessun segnale long: i rimbalzi in fase di stretta, senza miglioramento della liquidità, sono stati spesso fragili. I precedenti più simili a oggi sono 2022-04 (Stretta monetaria 2022 / gilt), 2018-12 (Stretta Fed Q4 2018), 2023-05 (Banche regionali USA (SVB)). In questi 5 casi l'S&P a 12 mesi ha fatto in media +20,4%, ma con un calo massimo medio di -4,1% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
   }
  ],
  "analogs": [
   {
    "date": "2022-04-20",
-   "dist": 0.14,
+   "dist": 0.25,
    "score": 24.9,
    "liq": -0.88,
    "stress": 0.48,
@@ -42,20 +42,8 @@
    "mdd3m": -14.0
   },
   {
-   "date": "2023-05-03",
-   "dist": 0.23,
-   "score": 23.7,
-   "liq": -0.89,
-   "stress": 0.54,
-   "episode": "Banche regionali USA (SVB)",
-   "r1m": 3.5,
-   "r3m": 8.3,
-   "r12m": 24.0,
-   "mdd3m": -0.3
-  },
-  {
    "date": "2018-12-19",
-   "dist": 0.31,
+   "dist": 0.36,
    "score": 24.8,
    "liq": -1.0,
    "stress": 0.36,
@@ -66,8 +54,32 @@
    "mdd3m": 0.0
   },
   {
+   "date": "2023-05-03",
+   "dist": 0.37,
+   "score": 23.7,
+   "liq": -0.89,
+   "stress": 0.54,
+   "episode": "Banche regionali USA (SVB)",
+   "r1m": 3.5,
+   "r3m": 8.3,
+   "r12m": 24.0,
+   "mdd3m": -0.3
+  },
+  {
+   "date": "2010-06-09",
+   "dist": 0.58,
+   "score": 21.3,
+   "liq": -1.06,
+   "stress": 0.54,
+   "episode": "Debito greco / flash crash",
+   "r1m": -1.2,
+   "r3m": 1.6,
+   "r12m": 16.4,
+   "mdd3m": -6.3
+  },
+  {
    "date": "2023-11-01",
-   "dist": 0.57,
+   "dist": 0.7,
    "score": 24.0,
    "liq": -1.18,
    "stress": 0.23,
@@ -76,39 +88,27 @@
    "r3m": 13.8,
    "r12m": 31.4,
    "mdd3m": 0.0
-  },
-  {
-   "date": "2010-06-30",
-   "dist": 0.58,
-   "score": 23.0,
-   "liq": -0.98,
-   "stress": 0.5,
-   "episode": "Debito greco / flash crash",
-   "r1m": 7.7,
-   "r3m": 12.1,
-   "r12m": 31.0,
-   "mdd3m": 0.0
   }
  ],
  "conditional": {
   "1m": {
-   "n": 79,
-   "mean": -0.0,
-   "pos": 54.0,
+   "n": 75,
+   "mean": 0.1,
+   "pos": 56.0,
    "base_mean": 0.7,
    "base_pos": 64.0
   },
   "3m": {
-   "n": 79,
-   "mean": 1.0,
-   "pos": 58.0,
+   "n": 75,
+   "mean": 0.4,
+   "pos": 57.0,
    "base_mean": 2.5,
    "base_pos": 72.0
   },
   "12m": {
-   "n": 79,
-   "mean": 11.3,
-   "pos": 71.0,
+   "n": 75,
+   "mean": 11.4,
+   "pos": 69.0,
    "base_mean": 10.2,
    "base_pos": 81.0
   }
