@@ -1,53 +1,49 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "author": "Claude",
- "summary": "Mercoledì 9 dicembre la Fed guidata da Warsh ha alzato i tassi di un quarto di punto all'unanimità e le proiezioni indicano almeno altri due rialzi nel 2027: gli indici sono scesi di quasi l'1% durante la conferenza stampa, poi hanno recuperato e chiuso quasi invariati, con i semiconduttori in rialzo e Nvidia +2% in attesa del suo rapporto trimestrale. Il GLSI è a 22,0, nella fascia Stretta (20-40) e al 7° percentile storico: -3,6 punti in una settimana, -14,8 in quattro e -38,4 in tredici. Il segnale SHORT resta attivo (liquidità -0,99, stress +0,55, S&P 500 1,6% sotto la media a 40 settimane), mentre sul lato long non c'è alcun segnale. La posizione indicata oggi dal cruscotto è quindi SHORT, cioè riduzione del rischio, ma lo stress è appena sopra la soglia.",
+ "summary": "Giovedì 10 dicembre Wall Street ha avuto la seduta peggiore da quasi tre settimane: S&P 500 -2,9% a 7.046,57, Nasdaq -3% e Dow -3,1%, con quasi il 95% dei titoli dell'S&P in calo. A pesare sono stati l'inflazione USA di novembre al 3,7% annuo (in linea con le attese ma ancora alta), la Fed che il giorno prima ha alzato i tassi e ne prevede altri due nel 2027, e Nvidia (-5,5%) dopo il rapporto trimestrale depositato in ritardo, che parla di possibili multe rilevanti e di indagini federali. Il GLSI è a 24,2, nella fascia Stretta (20-40) e al 9° percentile storico: +1,6 punti in una settimana ma -4,4 in quattro e -32,7 in tredici. Il segnale SHORT resta attivo (liquidità -0,85, stress +0,55, S&P 500 4,6% sotto la media a 40 settimane) e non c'è alcun segnale long: la posizione indicata oggi è SHORT, cioè riduzione del rischio.",
  "blocks": [
   {
    "key": "breve",
    "tone": "neg",
-   "headline": "Fed più dura, short appeso a un filo",
-   "text": "Nel cruscotto il VIX è a 21,8 (+2,8 punti in 5 sedute, contro un massimo di 35,9 nelle ultime 20) e lo spread high yield al 3,60% (+9 punti base in 5 sedute): lo spread resta il componente di stress più teso (z +1,7). Il segnale short però regge per poco: lo stress è a +0,55, solo 0,05 sopra la soglia di +0,5, quindi bastano pochi giorni di calma su VIX e credito per spegnerlo, anche senza un vero miglioramento della liquidità. Oggi, giovedì 10, esce l'inflazione USA di novembre: il consenso raccolto dal Wall Street Journal vede l'indice generale a -0,1% sul mese e +3,7% annuo, quello di fondo a +0,3% sul mese. Un dato di fondo più alto rafforzerebbe la linea dura della Fed; resta aperto anche il caso Nvidia, che pesa circa il 5% dell'S&P 500."
+   "headline": "Vendite diffuse, lo stress può salire ancora",
+   "text": "Nel cruscotto il VIX è a 20,7 e lo spread high yield al 3,65% (+17 punti base in 5 sedute), ma questi valori sono di mercoledì 9 e non includono ancora il calo di giovedì: il dato del VIX dopo la seduta del 10 non è disponibile nelle fonti consultate. Lo spread high yield resta il componente di stress più teso (z +1,82) e lo stress complessivo è a +0,55, appena sopra la soglia di +0,5 del segnale short: dopo una seduta così è più probabile che salga che non che scenda. Il rendimento del Treasury a 10 anni ha toccato il 4,99% dopo il dato sull'inflazione, chiudendo al 4,92%. Lo score è a 4,2 punti dalla soglia di 20: una discesa sotto riattiverebbe l'allerta di siccità. In calendario la BCE del 17 dicembre e la riunione di dicembre della Banca del Giappone."
   },
   {
    "key": "medio",
    "tone": "neg",
-   "headline": "Liquidità in calo, banche centrali in stretta",
-   "text": "La liquidità netta globale è scesa del 2,0% in 4 settimane, del 4,4% in 13 e del 6,3% in un anno, e il dollaro in rafforzamento è il freno più forte (componente z -2,05). Le banche centrali vanno nella direzione opposta a un sostegno: la Fed ha appena alzato i tassi, la BCE riunita fino al 17 dicembre ha un rialzo considerato già scontato con l'inflazione dell'area euro al 3,7%, e la BoJ ha fatto capire di poter alzare a dicembre. Lo score scende da tredici settimane e nelle 69 settimane passate con un livello simile l'S&P a 1 mese ha fatto in media +0,1% (54% di casi positivi) contro +0,7% di tutte le settimane. Un precedente utile è la stretta Fed del quarto trimestre 2018: allora la svolta arrivò solo quando la Fed cambiò tono a inizio 2019, mentre oggi sta segnalando altri rialzi."
+   "headline": "Banche centrali in stretta, dollaro forte",
+   "text": "La liquidità netta globale è scesa dello 0,5% in 4 settimane, del 3,3% in 13 e del 6,4% in un anno. Il freno principale resta il dollaro forte (componente z -1,71): secondo le parole del presidente Warsh riportate da TheStreet, il dollaro pesato per il commercio è salito di quasi il 5% da settembre. Le banche centrali non offrono sostegno: la Fed ha portato i tassi al 4,00-4,25% e i mercati vedevano al 77% un altro rialzo a gennaio, mentre per ING un rialzo della BCE il 17 dicembre è praticamente deciso. Nelle 79 settimane passate con uno score simile l'S&P a 1 mese ha fatto in media 0,0% (54% di casi positivi) contro +0,7% di tutte le settimane. Il precedente più vicino è aprile 2022, quando la stretta della Fed continuò e l'S&P perse ancora l'8,7% nel mese successivo."
   },
   {
    "key": "lungo",
    "tone": "neu",
-   "headline": "Precedenti buoni, ma serve una svolta",
-   "text": "I cinque precedenti più simili (marzo 2023 con SVB, giugno 2010 con il debito greco, dicembre 2018, dicembre 2024 e ottobre 2023) hanno dato a 12 mesi tra +15,2% e +38,8%, con cali massimi a 3 mesi contenuti. Con lo score intorno a 22 le 69 settimane simili dal 2003 hanno reso in media +12,1% a 12 mesi (70% positive), vicino alla media generale di +10,2%. Lo stato SHORT ha una storia doppia: a 12 mesi in media +8,2% con l'86% di casi positivi, ma a 3 mesi -3,6% di media, con -23,8% nel periodo 2003-2014 contro +1,1% nel 2015-2026. La differenza tra questi esiti è quasi sempre stata un intervento delle banche centrali: in quei precedenti la Fed allentò, oggi invece stringe, ed è questa l'incertezza principale."
+   "headline": "Precedenti divisi: decide la svolta monetaria",
+   "text": "I cinque precedenti più simili sono aprile 2022, maggio 2023 (banche regionali), dicembre 2018, novembre 2023 e giugno 2010: a 12 mesi hanno fatto in media +23,3%, ma con esiti molto diversi, da -3,2% nel 2022 a +33,3% dopo il 2018. Con lo score intorno a 24 le 79 settimane simili dal 2003 hanno reso in media +11,3% a 12 mesi (71% positive), vicino alla media generale di +10,2%. Lo stato SHORT a 3 mesi ha reso in media -3,6% (43% positivi), con -23,8% nel periodo 2003-2014 contro +1,1% nel 2015-2026, mentre a 12 mesi la media è +8,2%. La differenza l'ha fatta quasi sempre la politica monetaria: nel 2018 e nel 2023 le banche centrali cambiarono rotta, nel 2022 continuarono a stringere come stanno facendo oggi."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Cosa osservare nei prossimi giorni",
-   "text": "1) Il segnale short è attivo ma al limite: storicamente indicava ridurre l'esposizione o coprirsi, non vendere allo scoperto, e conviene verificare a ogni aggiornamento se lo stress resta sopra +0,5. 2) L'episodio in corso, il «Rout tecnologico post-midterm», ha un drawdown dell'S&P finora di -11,5% e non ha ancora un intervento di sostegno in catalogo: negli episodi passati, come nel 2018 o nel 2023, la svolta è arrivata dopo un cambio di rotta delle banche centrali. 3) Da osservare: l'inflazione USA di oggi, la BCE del 17 dicembre, il dollaro e lo spread high yield; un ritorno dello score sotto 20 riattiverebbe l'allerta, mentre il segnale long anticipato richiede +8 punti in 4 settimane. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Proteggersi, non inseguire i rimbalzi",
+   "text": "1) Il segnale short è attivo: storicamente indicava di ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto; dopo la seduta del 10 è probabile che lo stress si rafforzi al prossimo aggiornamento. 2) L'episodio in corso, il «Rout tecnologico post-midterm», ha già un drawdown dell'S&P di -11,5% e nessun intervento di sostegno in catalogo: come nel 2018 e nel 2023, la svolta è arrivata dopo un cambio di rotta delle banche centrali, mentre nel 2022, senza svolta, i rimbalzi sono stati fragili. 3) Da osservare: il VIX e lo spread high yield nei prossimi giorni, la BCE del 17 dicembre, la Banca del Giappone, il dollaro e le notizie su Nvidia, che da sola muove una parte importante dell'indice; il segnale long anticipato richiede prima un passaggio sotto 20 e poi +8 punti in 4 settimane. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
   {
-   "title": "Yahoo Finance - Stock market today 9 dicembre 2026: la Fed segnala altri rialzi nel 2027",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   "title": "AP via Spectrum News - The S&P 500 sinks 2.9% as inflation stays high (10 dicembre 2026)",
+   "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
   },
   {
-   "title": "24/7 Wall St - VIX Today, 9 dicembre 2026",
-   "url": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/"
+   "title": "TheStreet Pro - Warsh provided little information, letting the SEP do the talking (9 dicembre 2026)",
+   "url": "https://pro.thestreet.com/stock-market-today/as-usual-warsh-provided-little-information-letting-the-sep-do-the-talking"
   },
   {
-   "title": "Morningstar/Dow Jones - Consumer Price Index Seen Down 0.1% Over Month",
-   "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+   "title": "BeInCrypto - Delayed Nvidia 10-Q: what it shows (9 dicembre 2026)",
+   "url": "https://beincrypto.com/nvidia-delayed-10-q-us-probes-fines/"
   },
   {
-   "title": "investingLive - ECB hike probably necessary in December, says Moulin",
-   "url": "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin"
-  },
-  {
-   "title": "Morningstar/Dow Jones - The Week in Oil, 4 dicembre 2026",
-   "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks"
+   "title": "FXStreet / ING - ECB set to hike rates one more time (9 dicembre 2026)",
+   "url": "https://www.fxstreet.com/analysis/ecb-set-to-hike-rates-one-more-time-202612091404"
   }
  ]
 }
