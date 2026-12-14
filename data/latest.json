@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-14T10:33Z",
+ "generated": "2026-12-14T15:25Z",
  "date": "2026-12-16",
- "score": 20.2,
+ "score": 21.1,
  "liq": -0.85,
- "stress": 0.82,
+ "stress": 0.76,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 19.8,
- "to_down": 0.2,
- "to_neutral": 19.8,
- "chg_1w": -2.5,
- "chg_4w": -8.5,
- "chg_13w": -36.7,
+ "to_up": 18.9,
+ "to_down": 1.1,
+ "to_neutral": 18.9,
+ "chg_1w": -1.4,
+ "chg_4w": -7.4,
+ "chg_13w": -35.8,
  "percentile": 7.0,
  "gnl": 16171.0,
  "gnl_4w": -0.44,
@@ -63,13 +63,13 @@
    "key": "vix",
    "name": "VIX",
    "group": "Stress",
-   "z": 1.07
+   "z": 0.65
   },
   {
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 2.15
+   "z": 2.31
   }
  ],
  "series": [
@@ -223,10 +223,10 @@
    "src": "CBOE",
    "id": "VIXCLS",
    "url": "https://fred.stlouisfed.org/series/VIXCLS",
-   "last_date": "2026-12-10",
-   "last_value": 26.23,
+   "last_date": "2026-12-11",
+   "last_value": 23.25,
    "ok": true,
-   "age_days": 4,
+   "age_days": 3,
    "status": "ok"
   },
   {
@@ -235,10 +235,10 @@
    "src": "ICE BofA",
    "id": "BAMLH0A0HYM2",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "last_date": "2026-12-10",
-   "last_value": 3.76,
+   "last_date": "2026-12-11",
+   "last_value": 3.8,
    "ok": true,
-   "age_days": 4,
+   "age_days": 3,
    "status": "ok"
   },
   {

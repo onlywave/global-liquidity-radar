@@ -74,7 +74,7 @@
    "level": "media",
    "code": "SOGLIA",
    "date": "2026-12-16",
-   "text": "Score 20.2 a meno di 2 punti dalla soglia 20"
+   "text": "Score 21.1 a meno di 2 punti dalla soglia 20"
   }
  ],
  "regime_changes": [
@@ -82,19 +82,19 @@
    "date": "2026-12-02",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 25.6
+   "score": 25.5
   },
   {
    "date": "2026-11-25",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 17.5
+   "score": 17.4
   },
   {
    "date": "2026-11-04",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 38.8
+   "score": 38.6
   },
   {
    "date": "2026-09-16",
@@ -112,19 +112,19 @@
    "date": "2026-04-08",
    "frm": "Stretta",
    "to": "Neutrale",
-   "score": 45.3
+   "score": 45.2
   },
   {
    "date": "2026-03-18",
    "frm": "Neutrale",
    "to": "Stretta",
-   "score": 37.7
+   "score": 37.6
   },
   {
    "date": "2026-02-25",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 57.9
+   "score": 57.8
   },
   {
    "date": "2026-01-21",
