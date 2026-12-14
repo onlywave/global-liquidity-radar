@@ -1,39 +1,39 @@
 {
- "generated": "2026-12-14T21:16Z",
+ "generated": "2026-12-14T22:14Z",
  "date": "2026-12-16",
- "score": 21.1,
- "liq": -0.85,
+ "score": 20.2,
+ "liq": -0.91,
  "stress": 0.76,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 18.9,
- "to_down": 1.1,
- "to_neutral": 18.9,
- "chg_1w": -1.4,
- "chg_4w": -7.4,
- "chg_13w": -35.8,
+ "to_up": 19.8,
+ "to_down": 0.2,
+ "to_neutral": 19.8,
+ "chg_1w": -2.4,
+ "chg_4w": -8.3,
+ "chg_13w": -36.7,
  "percentile": 7.0,
- "gnl": 16171.0,
- "gnl_4w": -0.44,
- "gnl_13w": -3.27,
- "gnl_52w": -6.37,
+ "gnl": 16122.0,
+ "gnl_4w": -0.74,
+ "gnl_13w": -3.57,
+ "gnl_52w": -6.65,
  "fed_net": 5875.0,
- "ecb": 6387.0,
- "boj": 3908.0,
+ "ecb": 6357.0,
+ "boj": 3889.0,
  "components": [
   {
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.83
+   "z": -0.88
   },
   {
    "key": "gnl_52w",
    "name": "Liquidità netta globale, var. 52 sett.",
    "group": "Liquidità",
-   "z": -0.75
+   "z": -0.77
   },
   {
    "key": "m2_52w",
@@ -45,7 +45,7 @@
    "key": "usd_13w",
    "name": "Dollaro (invertito), var. 13 sett.",
    "group": "Liquidità",
-   "z": -1.71
+   "z": -1.89
   },
   {
    "key": "nfci",
@@ -163,10 +163,10 @@
    "src": "Federal Reserve H.10",
    "id": "DTWEXBGS",
    "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-   "last_date": "2026-12-04",
-   "last_value": 124.589,
+   "last_date": "2026-12-11",
+   "last_value": 125.16,
    "ok": true,
-   "age_days": 10,
+   "age_days": 3,
    "status": "ok"
   },
   {
@@ -175,10 +175,10 @@
    "src": "Federal Reserve H.10",
    "id": "DEXUSEU",
    "url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "last_date": "2026-12-04",
-   "last_value": 1.084,
+   "last_date": "2026-12-11",
+   "last_value": 1.079,
    "ok": true,
-   "age_days": 10,
+   "age_days": 3,
    "status": "ok"
   },
   {
@@ -187,10 +187,10 @@
    "src": "Federal Reserve H.10",
    "id": "DEXJPUS",
    "url": "https://fred.stlouisfed.org/series/DEXJPUS",
-   "last_date": "2026-12-04",
-   "last_value": 160.55,
+   "last_date": "2026-12-11",
+   "last_value": 161.33,
    "ok": true,
-   "age_days": 10,
+   "age_days": 3,
    "status": "ok"
   },
   {
