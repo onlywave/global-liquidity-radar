@@ -26,6 +26,18 @@
      "bank": "BoJ",
      "action": "Ueda: possibile rialzo dei tassi già a dicembre",
      "kind": "guidance"
+    },
+    {
+     "date": "2026-12-09",
+     "bank": "Fed",
+     "action": "Rialzo di 25 pb a 4,00-4,25%",
+     "kind": "tassi"
+    },
+    {
+     "date": "2026-12-10",
+     "bank": "BNS",
+     "action": "Tasso fermo allo 0%, pronta a intervenire sul franco",
+     "kind": "tassi"
     }
    ],
    "first_response_days": 46,
@@ -1012,6 +1024,18 @@
    "bank": "BoJ",
    "action": "Ueda: possibile rialzo dei tassi già a dicembre",
    "kind": "guidance"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "Fed",
+   "action": "Rialzo di 25 pb a 4,00-4,25%",
+   "kind": "tassi"
+  },
+  {
+   "date": "2026-12-10",
+   "bank": "BNS",
+   "action": "Tasso fermo allo 0%, pronta a intervenire sul franco",
+   "kind": "tassi"
   }
  ]
 }
