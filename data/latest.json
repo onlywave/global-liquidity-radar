@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:21Z",
+ "generated": "2026-12-14T19:18Z",
  "date": "2026-12-16",
  "score": 21.1,
  "liq": -0.85,
@@ -103,10 +103,10 @@
    "src": "NY Fed",
    "id": "RRPONTSYD",
    "url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "last_date": "2026-12-11",
-   "last_value": 0.376,
+   "last_date": "2026-12-14",
+   "last_value": 0.329,
    "ok": true,
-   "age_days": 3,
+   "age_days": 0,
    "status": "ok"
   },
   {
