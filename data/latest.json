@@ -1,39 +1,39 @@
 {
- "generated": "2026-12-15T16:43Z",
+ "generated": "2026-12-15T17:41Z",
  "date": "2026-12-16",
- "score": 19.5,
+ "score": 19.0,
  "liq": -0.91,
- "stress": 0.81,
+ "stress": 0.84,
  "regime": "Drought",
  "regime_it": "Siccità",
  "band_lo": 0,
  "band_hi": 20,
- "to_up": 0.5,
- "to_down": 19.5,
- "to_neutral": 20.5,
- "chg_1w": -3.0,
- "chg_4w": -8.9,
- "chg_13w": -37.4,
+ "to_up": 1.0,
+ "to_down": 19.0,
+ "to_neutral": 21.0,
+ "chg_1w": -3.5,
+ "chg_4w": -9.4,
+ "chg_13w": -37.9,
  "percentile": 6.0,
- "gnl": 16122.0,
- "gnl_4w": -0.74,
- "gnl_13w": -3.57,
- "gnl_52w": -6.65,
+ "gnl": 16129.0,
+ "gnl_4w": -0.7,
+ "gnl_13w": -3.52,
+ "gnl_52w": -6.6,
  "fed_net": 5875.0,
- "ecb": 6357.0,
+ "ecb": 6365.0,
  "boj": 3889.0,
  "components": [
   {
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.88
+   "z": -0.87
   },
   {
    "key": "gnl_52w",
    "name": "Liquidità netta globale, var. 52 sett.",
    "group": "Liquidità",
-   "z": -0.77
+   "z": -0.76
   },
   {
    "key": "m2_52w",
@@ -69,7 +69,7 @@
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 2.31
+   "z": 2.46
   }
  ],
  "series": [
@@ -127,10 +127,10 @@
    "src": "BCE",
    "id": "ECBASSETSW",
    "url": "https://fred.stlouisfed.org/series/ECBASSETSW",
-   "last_date": "2026-12-04",
-   "last_value": 5891667.0,
+   "last_date": "2026-12-11",
+   "last_value": 5898671.0,
    "ok": true,
-   "age_days": 11,
+   "age_days": 4,
    "status": "ok"
   },
   {
@@ -235,10 +235,10 @@
    "src": "ICE BofA",
    "id": "BAMLH0A0HYM2",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "last_date": "2026-12-11",
-   "last_value": 3.8,
+   "last_date": "2026-12-14",
+   "last_value": 3.85,
    "ok": true,
-   "age_days": 4,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -247,10 +247,10 @@
    "src": "S&P Dow Jones Indices",
    "id": "SP500",
    "url": "https://fred.stlouisfed.org/series/SP500",
-   "last_date": "2026-12-11",
-   "last_value": 7066.17,
+   "last_date": "2026-12-14",
+   "last_value": 6984.58,
    "ok": true,
-   "age_days": 4,
+   "age_days": 1,
    "status": "ok"
   }
  ],
