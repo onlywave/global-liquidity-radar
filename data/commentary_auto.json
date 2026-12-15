@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-15T14:46Z",
+ "generated": "2026-12-15T15:43Z",
  "kind": "auto",
  "blocks": [
   {
@@ -102,7 +102,7 @@
    "n": 56,
    "mean": -1.6,
    "pos": 45.0,
-   "base_mean": 2.5,
+   "base_mean": 2.4,
    "base_pos": 72.0
   },
   "12m": {
