@@ -81,14 +81,14 @@
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-16",
-   "text": "Cambio di regime: Stretta → Siccità (score 22.5 → 19.0)",
+   "text": "Cambio di regime: Stretta → Siccità (score 22.7 → 19.3)",
    "dir": "down"
   },
   {
    "level": "media",
    "code": "SOGLIA",
    "date": "2026-12-16",
-   "text": "Score 19.0 a meno di 2 punti dalla soglia 20"
+   "text": "Score 19.3 a meno di 2 punti dalla soglia 20"
   }
  ],
  "regime_changes": [
@@ -96,7 +96,7 @@
    "date": "2026-12-16",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 19.0
+   "score": 19.3
   },
   {
    "date": "2026-12-02",
@@ -1140,7 +1140,7 @@
    "date": "2007-06-06",
    "frm": "Allentamento",
    "to": "Neutrale",
-   "score": 57.1
+   "score": 57.2
   },
   {
    "date": "2007-03-28",
