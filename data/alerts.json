@@ -1,6 +1,12 @@
 {
  "log": [
   {
+   "level": "media",
+   "code": "MOMENTUM",
+   "date": "2026-12-16",
+   "text": "Score -10.1 punti in 4 settimane"
+  },
+  {
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-16",
@@ -81,14 +87,20 @@
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-16",
-   "text": "Cambio di regime: Stretta → Siccità (score 22.7 → 18.9)",
+   "text": "Cambio di regime: Stretta → Siccità (score 22.7 → 18.3)",
    "dir": "down"
   },
   {
    "level": "media",
    "code": "SOGLIA",
    "date": "2026-12-16",
-   "text": "Score 18.9 a meno di 2 punti dalla soglia 20"
+   "text": "Score 18.3 a meno di 2 punti dalla soglia 20"
+  },
+  {
+   "level": "media",
+   "code": "MOMENTUM",
+   "date": "2026-12-16",
+   "text": "Score -10.1 punti in 4 settimane"
   }
  ],
  "regime_changes": [
@@ -96,7 +108,7 @@
    "date": "2026-12-16",
    "frm": "Stretta",
    "to": "Siccità",
-   "score": 18.9
+   "score": 18.3
   },
   {
    "date": "2026-12-02",
