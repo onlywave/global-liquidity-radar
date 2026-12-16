@@ -21,27 +21,27 @@
   }
  ],
  "date": "2026-12-16",
- "score": 17.1,
+ "score": 17.0,
  "checks": [
   {
    "text": "Score sotto 20 nelle ultime 8 settimane",
    "ok": true,
-   "value": 17.1
+   "value": 17.0
   },
   {
    "text": "Score +8 punti in 4 settimane",
    "ok": false,
-   "value": -11.3
+   "value": -11.4
   },
   {
    "text": "Score sotto 20 nelle ultime 26 settimane",
    "ok": true,
-   "value": 17.1
+   "value": 17.0
   },
   {
    "text": "Score sopra 40",
    "ok": false,
-   "value": 17.1
+   "value": 17.0
   }
  ],
  "stats": {
