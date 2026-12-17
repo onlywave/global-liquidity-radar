@@ -1,5 +1,5 @@
 {
- "state": "ALLERTA LONG",
+ "state": "NESSUN SEGNALE",
  "since": null,
  "short_state": "SHORT ATTIVO",
  "short_since": "2026-12-09",
@@ -7,21 +7,21 @@
   {
    "text": "Liquidità z sotto −0,5",
    "ok": true,
-   "value": -0.91
+   "value": -0.74
   },
   {
    "text": "Stress z sopra +0,5",
    "ok": true,
-   "value": 0.92
+   "value": 0.9
   },
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": true,
-   "value": -5.5
+   "value": -3.1
   }
  ],
- "date": "2026-12-16",
- "score": 18.0,
+ "date": "2026-12-23",
+ "score": 20.5,
  "checks": [
   {
    "text": "Score sotto 20 nelle ultime 8 settimane",
@@ -31,7 +31,7 @@
   {
    "text": "Score +8 punti in 4 settimane",
    "ok": false,
-   "value": -10.5
+   "value": 3.1
   },
   {
    "text": "Score sotto 20 nelle ultime 26 settimane",
@@ -41,7 +41,7 @@
   {
    "text": "Score sopra 40",
    "ok": false,
-   "value": 18.0
+   "value": 20.5
   }
  ],
  "stats": {
@@ -117,22 +117,22 @@
   "BASE": {
    "rule": "Tutte le settimane dal 2003 (riferimento)",
    "r3m": {
-    "n": 1124,
+    "n": 1125,
     "mean": 2.4,
     "pos": 72.0
    },
    "r6m": {
-    "n": 1111,
+    "n": 1112,
     "mean": 5.0,
     "pos": 75.0
    },
    "r12m": {
-    "n": 1085,
+    "n": 1086,
     "mean": 10.2,
     "pos": 81.0
    },
    "mdd6m": {
-    "n": 1136,
+    "n": 1137,
     "mean": -6.1,
     "pos": null
    }
@@ -156,8 +156,8 @@
     "pos": 86.0
    },
    "mdd6m": {
-    "n": 45,
-    "mean": -11.8,
+    "n": 46,
+    "mean": -11.5,
     "pos": null
    },
    "r3m_2003_14": {
