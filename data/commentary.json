@@ -1,53 +1,61 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "author": "Claude",
- "summary": "Seconda seduta consecutiva in forte calo a Wall Street: martedì l'S&P 500 ha perso l'1,30% a 6.893,46 punti e il Nasdaq lo 0,87%. Hanno pesato i prezzi alla produzione, più alti del previsto al netto di cibo ed energia, e un nuovo scivolone di Nvidia. Il GLSI scende a 19,0 e rientra in fascia Siccità (sotto 20), con liquidità debole (z -0,91) e stress alto (z +0,84). Resta attivo il segnale SHORT, cioè di riduzione del rischio; si accende anche l'allerta long, che segnala una fase di stress da seguire e non è ancora un ingresso.",
+ "summary": "Rimbalzo a Wall Street dopo due sedute in forte calo: mercoledì l'S&P 500 è salito dell'1,2% a 6.974,08 punti e il Nasdaq dell'1,5%, trascinati dai titoli dei semiconduttori dopo l'accordo fra Apple e Micron. Il GLSI però peggiora ancora e scende a 17,0, in fascia Siccità (sotto 20), con liquidità debole (z -0,91) e stress alto (z +0,99). Resta attivo il segnale SHORT, cioè di riduzione del rischio; è accesa anche l'allerta long, che indica una fase di stress da seguire e non è ancora un ingresso. Oggi decidono sui tassi BCE e Banca d'Inghilterra.",
  "blocks": [
   {
    "key": "breve",
    "tone": "neg",
-   "headline": "Score sotto 20, oggi le vendite al dettaglio",
-   "text": "L'umore resta fragile: il VIX era a 24,61 lunedì secondo il cruscotto ed è salito a circa 25,4 martedì secondo la stampa, mentre lo spread high yield è al 3,85% (dato di lunedì), 22 punti base in più in 5 sedute. Il forte rialzo di Oracle dopo i conti, quasi il 10%, non è bastato a sostenere il listino. In calendario: vendite al dettaglio USA oggi, BCE, Banca d'Inghilterra e conti di Micron giovedì, Banca del Giappone e scadenza trimestrale di opzioni e future venerdì. Allo score basta 1 punto per tornare sopra 20, quindi nei prossimi giorni può oscillare attorno alla soglia. Il segnale SHORT si spegne solo se cade una delle sue tre condizioni: liquidità sotto -0,5, stress sopra +0,5 e S&P sotto la media a 40 settimane (oggi 6,6% sotto)."
+   "headline": "Rimbalzo dei chip, ma lo stress resta alto",
+   "text": "Il recupero di mercoledì è arrivato soprattutto dalla tecnologia e non cancella il calo: rispetto a una settimana fa l'S&P 500 perde ancora l'1,3%. Il VIX è a 25,4 e lo spread high yield al 3,91%, 31 punti base in più in 5 sedute: sono dati di martedì, quindi lo score non vede ancora la reazione di questi due indicatori al rimbalzo. Il VIX è poi sceso a 23,77 mercoledì secondo i dati di mercato. Le vendite al dettaglio USA di novembre sono rimaste ferme, come previsto, ma la parte che esclude le voci più variabili è salita più delle attese. In calendario: oggi BCE, Banca d'Inghilterra e conti di Micron, domani Banca del Giappone. Allo score servono 3 punti per tornare sopra 20; il segnale SHORT si spegne se cade una delle tre condizioni: liquidità sotto -0,5, stress sopra +0,5 e S&P sotto la media a 40 settimane (oggi 5,5% sotto)."
   },
   {
    "key": "medio",
    "tone": "neg",
-   "headline": "Liquidità in calo, banche centrali ancora strette",
-   "text": "Lo score ha perso 9,4 punti in 4 settimane e 37,9 in 13; la liquidità netta globale è scesa dello 0,7% in 4 settimane e del 3,5% in 13. Il freno maggiore alla liquidità resta il dollaro forte (componente z -1,89). Dopo il rialzo del 9 dicembre al 4,00-4,25%, i mercati danno circa l'80% di probabilità a un altro aumento della Fed a gennaio; la BCE è attesa al 2,75% giovedì e la Banca del Giappone all'1,50% venerdì. Il petrolio in calo (WTI a circa 76 dollari) può aiutare l'inflazione, ma può anche riflettere timori sulla domanda. Nelle 59 settimane passate con score simile l'S&P a 1 mese ha fatto in media +0,2% (49% positive) contro +0,7% di tutte le settimane, e a 3 mesi -1,0% contro +2,4%. Il caso più vicino per numeri è dicembre 2018: la svolta arrivò quando la Fed si disse paziente sui tassi, un segnale che oggi manca."
+   "headline": "Liquidità in calo, tassi attesi in rialzo",
+   "text": "Lo score ha perso 11,4 punti in 4 settimane e 39,9 in 13; la liquidità netta globale è scesa dello 0,8% in 4 settimane e del 3,6% in 13. Il freno maggiore alla liquidità è il dollaro forte (componente z -1,89), salito mercoledì ai massimi da 21 mesi. Le attese sono per rialzi della BCE al 2,75% e della Banca del Giappone all'1,50%; più incerto quello della Banca d'Inghilterra al 4,25%, dopo un'inflazione sotto le previsioni. Per la Fed, già salita al 4,00-4,25% il 9 dicembre, i mercati danno circa l'80% di probabilità a un altro aumento a fine gennaio. Anche il petrolio è risalito, con il Brent sopra 86 dollari per le tensioni nel Golfo e il calo delle scorte USA, e questo complica la discesa dell'inflazione. Nelle 52 settimane passate con score simile l'S&P a 1 mese ha fatto in media -0,6% (44% positive) contro +0,7% di tutte le settimane. Il caso più vicino per numeri è marzo 2023, la crisi delle banche regionali USA: allora la Fed intervenne subito con nuova liquidità, oggi un sostegno simile non c'è."
   },
   {
    "key": "lungo",
    "tone": "neu",
-   "headline": "Storico incoraggiante, ma con pochi casi",
-   "text": "Dopo i cinque momenti più simili a oggi l'S&P a 12 mesi ha fatto +30,3% (dicembre 2018), +16,4% (giugno 2010), +41,1% (ottobre 2023), +30,6% (marzo 2023) e -3,2% (aprile 2022): in media +23,0%. Dopo le precedenti allerte long, solo 6 casi, la media a 12 mesi è +15,9% (83% positivi), ma il calo massimo medio nei 6 mesi successivi è stato del 13,8%. Le settimane con segnale SHORT mostrano a 12 mesi +8,2%, sotto la media generale di +10,2%. Sono campioni troppo piccoli per una previsione. L'esito dipende da quando finirà la stretta: nel 2008 e nel 2022 si prolungò e chi comprò alla prima allerta dovette sopportare altri ribassi."
+   "headline": "Storico favorevole, ma il 2008 avverte",
+   "text": "Dopo i cinque momenti più simili a oggi l'S&P a 12 mesi ha fatto +30,6% (marzo 2023), +30,3% (dicembre 2018), +16,4% (giugno 2010), +14,9% (settembre 2022) e -22,7% (agosto 2008): in media +13,9%, con un calo massimo medio del 9,3% nei primi 3 mesi. Dopo le precedenti allerte long, solo 6 casi, la media a 12 mesi è +15,9% (83% positivi), contro +10,2% di tutte le settimane. Le settimane con segnale SHORT mostrano invece +8,2%, sotto la media generale. Sono campioni troppo piccoli per una previsione. L'esito dipende da quando finirà la stretta: nel 2018 e nel 2023 le banche centrali cambiarono tono o intervennero, nel 2008 il credito peggiorò ancora per mesi."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Ridurre il rischio e preparare la lista",
-   "text": "1) I due segnali non si contraddicono: lo SHORT invita a ridurre l'esposizione o a coprirsi, l'allerta long a preparare una lista di acquisti senza fretta. Dopo l'allerta di giugno 2008 l'S&P perse il 35,3% in 6 mesi; dopo quella di ottobre 2023 salì del 23,9%. 2) Per un segnale long vero serve che lo score risalga di almeno 8 punti in 4 settimane (anticipato) o torni sopra 40 (confermato): oggi è in calo di 9,4. 3) Nei prossimi giorni osservare il tono di BCE e Banca del Giappone, il dollaro, lo spread high yield (il 4% è un livello tondo da tenere d'occhio, non una soglia del modello) e lo score attorno a 20. 4) Nell'episodio in corso («Rout tecnologico post-midterm») il calo massimo dell'S&P è finora dell'11,8% e non c'è stato un intervento di sostegno: la Fed ha anzi alzato i tassi. Nella primavera 2025 la svolta arrivò con la pausa sui dazi, nel marzo 2023 con le misure di liquidità per le banche. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Un giorno di rialzo non basta",
+   "text": "1) Lo SHORT invita a ridurre l'esposizione o a coprirsi, l'allerta long a preparare una lista di acquisti senza fretta. A 3 mesi le settimane in SHORT hanno reso in media -3,6%, ma il dato viene quasi tutto dal periodo 2003-2014 (-23,8%, 8 casi); dal 2015 la media è +1,1%: il segnale non è una certezza di ribasso. 2) Per un segnale long vero serve che lo score risalga di almeno 8 punti in 4 settimane (anticipato) o torni sopra 40 (confermato): oggi è in calo di 11,4. 3) Nei prossimi giorni osservare il tono di BCE e Banca del Giappone, il dollaro, i conti di Micron e soprattutto lo spread high yield: se continua ad allargarsi mentre la borsa sale, il rimbalzo è fragile. 4) Nell'episodio in corso («Rout tecnologico post-midterm») il calo massimo dell'S&P è finora dell'11,5% e non c'è stato un intervento di sostegno. Nel dicembre 2018 la svolta si consolidò quando la Fed si disse paziente sui tassi; nell'ottobre 2008 comprare alla prima risalita dello score costò un ulteriore calo fino al 27,3% in 6 mesi. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
   {
-   "title": "US Stock Market Trends, December 16: Core PPI Exceeds Expectations (TechFlow)",
-   "url": "https://www.techflowpost.com/en-US/article/36218/us-stocks-dec-16-core-ppi-hot-dow-drops-786-oracle-jumps-10"
+   "title": "How major US stock indexes fared Wednesday 12/16/2026 (AP / Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
   },
   {
-   "title": "US Stocks Reverse Lower as Dow and Nasdaq Erase 2026 Gains (FXBrokerTrust)",
-   "url": "https://www.fxbrokertrust.com/insights/us-stocks-reverse-lower-as-dow-and-nasdaq-erase-2026-gains"
+   "title": "US Market Wrap: Tech rebounds ahead of Micron earnings (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebounds-ahead-of-micron-earnings"
   },
   {
-   "title": "Global Economy Briefing, December 16, 2026 (The Rio Times)",
-   "url": "https://www.riotimesonline.com/global-economy-briefing-december-16-2026"
+   "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal (Invezz)",
+   "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
   },
   {
-   "title": "Week in Focus, 14-18 December 2026 (Newsquawk)",
-   "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+   "title": "Stocks rally ahead on cues from Wall Street, central banks loom (Reuters / Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-rally-ahead-cues-wall-013607217.html"
   },
   {
-   "title": "ECB set to close tumultuous year with third rate hike (AFP / Khaleej Times)",
-   "url": "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2"
+   "title": "BoE & ECB Rate Decision Daily Market Update, Dec 17 2026 (NDFX)",
+   "url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+  },
+  {
+   "title": "US November Retail Sales (Longbridge)",
+   "url": "https://longbridge.com/en/news/308938518"
+  },
+  {
+   "title": "CBOE Volatility Index (TradingView)",
+   "url": "https://www.tradingview.com/symbols/CBOE-VIX/"
   }
  ]
 }
