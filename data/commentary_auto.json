@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-18T18:35Z",
+ "generated": "2026-12-18T19:32Z",
  "kind": "auto",
  "blocks": [
   {
@@ -13,25 +13,25 @@
    "title": "Medio (1 mese)",
    "tone": "neu",
    "headline": "Quadro senza una direzione netta",
-   "text": "Score +7,0 punti in 4 settimane (liquidità z +0,06, stress z -0,44). Liquidità netta globale -0,9% in 4 settimane e -1,9% in 13. Nelle settimane passate con uno score simile (±5 punti, 80 casi) l'S&P a 1 mese ha fatto in media -0,1% (55% positivi), contro +0,7% di tutte le settimane."
+   "text": "Score +7,1 punti in 4 settimane (liquidità z +0,06, stress z -0,44). Liquidità netta globale -0,8% in 4 settimane e -1,8% in 13. Nelle settimane passate con uno score simile (±5 punti, 79 casi) l'S&P a 1 mese ha fatto in media +0,0% (56% positivi), contro +0,7% di tutte le settimane."
   },
   {
    "title": "Lungo (12 mesi)",
    "tone": "neg",
    "headline": "Rischio elevato, ma i 12 mesi restano incerti",
-   "text": "Con score intorno a 24,4 (80 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,3% (71% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
+   "text": "Con score intorno a 24,5 (79 settimane simili dal 2003) l'S&P a 12 mesi ha fatto in media +11,4% (71% positivi), contro +10,2% di media generale. Lo score da solo, a questo livello, non dà un vantaggio sull'anno: decide come evolvono liquidità e stress. Se lo score scende sotto 20 e poi risale, storicamente l'anno successivo è stato molto buono; se la stretta si prolunga come nel 2008 o nel 2022, no."
   },
   {
    "title": "Considerazioni pratiche",
    "tone": "neu",
    "headline": "Cosa suggerisce lo storico",
-   "text": "Segnale short attivo: storicamente conveniva ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto. Nessun segnale long: i rimbalzi in fase di stretta, senza miglioramento della liquidità, sono stati spesso fragili. I precedenti più simili a oggi sono 2023-04 (Banche regionali USA (SVB)), 2010-07 (Debito greco / flash crash), 2022-04 (Stretta monetaria 2022 / gilt). In questi 5 casi l'S&P a 12 mesi ha fatto in media +19,4%, ma con un calo massimo medio di -3,9% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
+   "text": "Segnale short attivo: storicamente conveniva ridurre l'esposizione o coprirsi, non necessariamente vendere allo scoperto. Nessun segnale long: i rimbalzi in fase di stretta, senza miglioramento della liquidità, sono stati spesso fragili. I precedenti più simili a oggi sono 2023-04 (Banche regionali USA (SVB)), 2010-07 (Debito greco / flash crash), 2022-04 (Stretta monetaria 2022 / gilt). In questi 5 casi l'S&P a 12 mesi ha fatto in media +20,3%, ma con un calo massimo medio di -3,9% nei 3 mesi successivi. Episodio di stress in corso: «Rout tecnologico post-midterm», drawdown S&P finora -11,5%; per questo episodio non c'è ancora un intervento di banca centrale in catalogo; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento."
   }
  ],
  "analogs": [
   {
    "date": "2023-04-12",
-   "dist": 0.25,
+   "dist": 0.26,
    "score": 22.3,
    "liq": -0.75,
    "stress": 0.77,
@@ -43,7 +43,7 @@
   },
   {
    "date": "2010-07-07",
-   "dist": 0.53,
+   "dist": 0.52,
    "score": 28.2,
    "liq": -0.85,
    "stress": 0.3,
@@ -55,7 +55,7 @@
   },
   {
    "date": "2022-04-06",
-   "dist": 0.64,
+   "dist": 0.63,
    "score": 30.0,
    "liq": -0.61,
    "stress": 0.44,
@@ -66,20 +66,20 @@
    "mdd3m": -18.1
   },
   {
-   "date": "2023-11-01",
-   "dist": 1.01,
-   "score": 24.0,
-   "liq": -1.18,
-   "stress": 0.23,
+   "date": "2023-11-08",
+   "dist": 1.02,
+   "score": 31.7,
+   "liq": -0.98,
+   "stress": -0.03,
    "episode": null,
-   "r1m": 5.4,
+   "r1m": 4.3,
    "r3m": 13.8,
-   "r12m": 31.4,
+   "r12m": 35.8,
    "mdd3m": 0.0
   },
   {
    "date": "2019-01-09",
-   "dist": 1.26,
+   "dist": 1.25,
    "score": 35.8,
    "liq": -0.57,
    "stress": 0.16,
@@ -92,22 +92,22 @@
  ],
  "conditional": {
   "1m": {
-   "n": 80,
-   "mean": -0.1,
-   "pos": 55.0,
+   "n": 79,
+   "mean": 0.0,
+   "pos": 56.0,
    "base_mean": 0.7,
    "base_pos": 64.0
   },
   "3m": {
-   "n": 80,
-   "mean": 1.0,
+   "n": 79,
+   "mean": 1.1,
    "pos": 59.0,
    "base_mean": 2.4,
    "base_pos": 72.0
   },
   "12m": {
-   "n": 80,
-   "mean": 11.3,
+   "n": 79,
+   "mean": 11.4,
    "pos": 71.0,
    "base_mean": 10.2,
    "base_pos": 81.0

@@ -100,7 +100,7 @@
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-23",
-   "text": "Cambio di regime: Siccità → Stretta (score 18.1 → 24.4)",
+   "text": "Cambio di regime: Siccità → Stretta (score 18.1 → 24.5)",
    "dir": "up"
   }
  ],
@@ -109,7 +109,7 @@
    "date": "2026-12-23",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 24.4
+   "score": 24.5
   },
   {
    "date": "2026-12-16",
