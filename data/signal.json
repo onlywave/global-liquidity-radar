@@ -12,16 +12,16 @@
   {
    "text": "Stress z sopra +0,5",
    "ok": true,
-   "value": 0.9
+   "value": 0.78
   },
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": true,
-   "value": -2.8
+   "value": -2.7
   }
  ],
  "date": "2026-12-23",
- "score": 20.6,
+ "score": 22.4,
  "checks": [
   {
    "text": "Score sotto 20 nelle ultime 8 settimane",
@@ -31,7 +31,7 @@
   {
    "text": "Score +8 punti in 4 settimane",
    "ok": false,
-   "value": 3.3
+   "value": 5.0
   },
   {
    "text": "Score sotto 20 nelle ultime 26 settimane",
@@ -41,7 +41,7 @@
   {
    "text": "Score sopra 40",
    "ok": false,
-   "value": 20.6
+   "value": 22.4
   }
  ],
  "stats": {
