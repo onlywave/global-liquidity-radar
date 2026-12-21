@@ -1,61 +1,61 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "author": "Claude",
- "summary": "Giovedì Wall Street ha messo a segno un forte rimbalzo: S&P 500 +3,2% a 7.196,60 punti e Nasdaq +4,1%, trascinati da Nvidia dopo le aperture di Trump alla vendita di chip meno avanzati alla Cina. In serata però Micron ha deluso con le previsioni e stamattina i future USA sono in calo. Il GLSI risale a 20,6 (ieri 17,0) e torna in fascia Stretta, ma con soli 0,6 punti di margine sulla soglia 20: liquidità ancora debole (z -0,73) e stress alto (z +0,90). Il segnale SHORT, cioè di riduzione del rischio, resta attivo; non c'è alcun segnale long.",
+ "summary": "Venerdì Wall Street è salita per la terza seduta di fila: S&P 500 +1,5% a 7.301,33 punti e Nasdaq +1,9%, con una settimana da +3,3% e +5,5%. Stamattina le borse asiatiche sono in rialzo e i future USA quasi fermi. Il GLSI è a 24,5 (20,6 nel commento di venerdì), in fascia Stretta: lo stress cala (z +0,65), la liquidità resta debole (z -0,73). Il segnale SHORT, cioè di riduzione del rischio, è ancora attivo ma vicino a spegnersi; non c'è alcun segnale long.",
  "blocks": [
   {
    "key": "breve",
-   "tone": "neu",
-   "headline": "Grande rimbalzo, ma Micron frena i future",
-   "text": "Nvidia è salita di circa l'11% e tutti gli 11 settori dell'S&P hanno chiuso in rialzo. Dopo la chiusura Micron ha perso circa il 7%, perché i ricavi previsti sono sotto parte delle stime: nella notte i future segnavano circa -0,4% sull'S&P 500 e -0,9% sul Nasdaq 100. Nel GLSI il VIX è a 23,77 e lo spread high yield al 3,89%, 24 punti base in più in 5 sedute: sono dati di mercoledì, quindi non vedono ancora il rialzo di giovedì, quando il VIX è sceso verso 21 secondo la stampa. Oggi scadono opzioni e future trimestrali per importi record e i movimenti possono essere bruschi; mercoledì 23 arrivano PIL USA e inflazione PCE, giovedì 24 la borsa USA chiude prima e venerdì 25 resta chiusa. Il segnale SHORT si spegne se cade una delle tre condizioni: la più vicina è quella sull'S&P, oggi 2,8% sotto la media a 40 settimane (ieri 5,5%)."
+   "tone": "pos",
+   "headline": "Rimbalzo solido, lo SHORT è in bilico",
+   "text": "L'umore è migliorato: venerdì tutti i settori dell'S&P 500 hanno chiuso in rialzo, nonostante il calo di circa il 6% di Micron, e secondo la stampa il VIX è sceso sotto 17,5. Nel GLSI il VIX è ancora a 20,38 e lo spread high yield al 3,71%, 5 punti base in meno in 5 sedute: sono dati di giovedì, quindi non vedono la seduta di venerdì. Lo SHORT si spegne se cade una delle sue tre condizioni, e due sono vicine: l'S&P è 1,4% sotto la media a 40 settimane e lo stress è a +0,65 contro una soglia di +0,50. In calendario: mercoledì 23 inflazione PCE (attesa di fondo al 3,3% annuo) e PIL USA, giovedì 24 chiusura anticipata, venerdì 25 borsa chiusa. Con pochi scambi i movimenti possono essere amplificati in entrambe le direzioni."
   },
   {
    "key": "medio",
-   "tone": "neg",
-   "headline": "Banche centrali ancora in stretta",
-   "text": "Lo score guadagna 3,3 punti in 4 settimane ma ne perde 36,9 in 13; la liquidità netta globale scende dello 0,9% in 4 settimane e dell'1,9% in 13. Ieri la BCE ha alzato il tasso sui depositi al 2,75% e oggi la Banca del Giappone è salita all'1,50%, il massimo da 31 anni; la Banca d'Inghilterra ha invece sorpreso restando ferma al 4,00%. Per la Fed, già al 4,00-4,25% dal 9 dicembre, i mercati danno circa l'80% di probabilità a un nuovo rialzo a gennaio, e il decennale USA rende quasi il 5%. Il dollaro resta il freno maggiore alla liquidità (componente z -1,50), vicino ai massimi da 21 mesi. Il Brent intorno a 89 dollari, spinto dagli attacchi alle petroliere, complica la discesa dell'inflazione. Nelle 55 settimane passate con score simile l'S&P a 1 mese ha fatto in media +0,9% (58% positive), contro +0,7% di tutte le settimane: nessun vantaggio chiaro. Il caso più vicino per numeri è aprile 2023, dopo la crisi delle banche regionali USA, ma allora la Fed aveva già fornito liquidità d'emergenza; oggi un sostegno simile non c'è."
+   "tone": "neu",
+   "headline": "Meno stress, ma la liquidità non aiuta",
+   "text": "Lo score sale di 7,1 punti in 4 settimane ma ne perde 33,0 in 13. Il recupero viene quasi tutto dal calo dello stress: la liquidità netta globale scende ancora, -0,8% in 4 settimane e -1,8% in 13. Le banche centrali restano restrittive: la settimana scorsa BCE al 2,75% e Banca del Giappone all'1,50%, mentre per la Fed i mercati danno circa l'80% di probabilità a un rialzo il 27 gennaio. Venerdì anche Williams, della Fed di New York, ha parlato di tassi un po' più alti; il decennale USA rende circa il 5%. Il dollaro è il freno maggiore (componente z -1,50) e il Brent intorno a 90 dollari, con gli attacchi nel Golfo, tiene viva l'inflazione. Nelle 79 settimane passate con score simile l'S&P a 1 mese ha fatto in media 0,0% (56% positive), contro +0,7% di tutte le settimane. Il caso più vicino è aprile 2023, dopo la crisi delle banche regionali USA: -0,3% a 1 mese e +8,9% a 3 mesi, ma allora la Fed aveva già fornito liquidità d'emergenza."
   },
   {
    "key": "lungo",
    "tone": "neu",
-   "headline": "Precedenti divisi: tre molto buoni, due negativi",
-   "text": "Dopo i cinque momenti più simili a oggi l'S&P a 12 mesi ha fatto +23,8% (aprile 2023), +31,0% (giugno 2010), -5,8% (aprile 2022), -22,1% (agosto 2008) e +31,4% (novembre 2023). La media è +11,7%, con un calo massimo medio del 9,8% nei primi 3 mesi, ma nasconde esiti opposti. Nelle 55 settimane con score simile la media a 12 mesi è +11,8% con il 69% di casi positivi, contro +10,2% e 81% di tutte le settimane: rendimento simile, rischio maggiore. Le settimane in SHORT hanno reso a 12 mesi +8,2%, un po' sotto la media generale. I casi sono pochi e non permettono una previsione. L'esito dipende soprattutto da quando finirà la stretta: nel 2022 i rialzi dei tassi continuarono e nel 2008 il credito peggiorò, e in entrambi i casi la borsa scese ancora."
+   "headline": "Quattro precedenti buoni, uno negativo",
+   "text": "Dopo i cinque momenti più simili a oggi l'S&P a 12 mesi ha fatto +23,8% (aprile 2023), +24,7% (luglio 2010), -8,5% (aprile 2022), +35,8% (novembre 2023) e +25,8% (gennaio 2019). La media è +20,3%, con un calo massimo medio del 3,9% nei primi 3 mesi, ma nel 2022 il calo fu del 18,1%. Il campione più ampio è meno generoso: nelle 79 settimane con score simile la media a 12 mesi è +11,4% con il 71% di casi positivi, contro +10,2% e 81% di tutte le settimane. C'è una differenza importante: nel 2010, nel 2019 e nell'aprile 2023 una banca centrale era già intervenuta o aveva cambiato tono, nell'aprile 2022 no. Oggi, con i tassi ancora in salita, su questo punto la situazione somiglia di più al 2022. L'esito dipende quindi soprattutto da quando finirà la stretta; cinque casi non bastano per una previsione."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Non inseguire il rialzo di un giorno",
-   "text": "1) Lo SHORT invita a ridurre l'esposizione o a coprirsi, non per forza a vendere allo scoperto. A 3 mesi le settimane in SHORT hanno reso in media -3,6%, ma il dato viene dal periodo 2003-2014 (-23,8%, 8 casi); dal 2015 la media è +1,1%. 2) Il ritorno sopra 20 non è un segnale di acquisto: per il long anticipato servono almeno 8 punti in più in 4 settimane (oggi +3,3), per il confermato uno score sopra 40. Anche il 2 dicembre lo score era risalito sopra 20, per poi scendere di nuovo a 18,1 il 16 dicembre. 3) Nei prossimi giorni osservare se lo spread high yield si restringe insieme al VIX: se resta vicino al 3,9% mentre la borsa sale, il rimbalzo è fragile. Contano anche la tenuta dei titoli dei chip dopo Micron, il dollaro e il dato PCE del 23. 4) Nell'episodio in corso («Rout tecnologico post-midterm») il calo massimo dell'S&P è finora dell'11,5%, senza interventi di sostegno delle banche centrali. Nel 2022 i rimbalzi durante la stretta furono ingannevoli: dopo il segnale anticipato di luglio l'S&P scese ancora fino al 13,2% in 6 mesi. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Segnali vicini a cambiare: aspettare la conferma",
+   "text": "1) Lo SHORT è ancora attivo e invita a ridurre l'esposizione o a coprirsi, non per forza a vendere allo scoperto. A 3 mesi le settimane in SHORT hanno reso in media -3,6%, ma il dato viene dal periodo 2003-2014 (-23,8%, 8 casi); dal 2015 la media è +1,1%. 2) Il segnale long anticipato è vicino: servono almeno 8 punti in più in 4 settimane e siamo a +7,1. In passato ha dato in media +27,2% a 12 mesi, ma su soli 6 casi e con falsi inizi: dopo quello di luglio 2022 l'S&P scese fino al 13,2% nei 6 mesi seguenti. Il long confermato richiede uno score sopra 40, ancora lontano 15,5 punti. 3) Lo score è già risalito sopra 20 il 2 dicembre, per poi tornare sotto il 16: un solo aggiornamento non basta. 4) Nei prossimi giorni osservare il PCE di mercoledì, se lo spread high yield scende insieme al VIX, e se l'S&P supera la media a 40 settimane. Dollaro e petrolio ancora in salita sarebbero un segnale contrario. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
   {
-   "title": "S&P 500 Rises to 7,196.60 as Nvidia Jumps 11% on China Chip Hopes (BBN Times)",
-   "url": "https://www.bbntimes.com/financial/s-p-500-rises-to-7-196-60-as-nvidia-jumps-11-on-china-chip-hopes-ahead-of-micron-earnings"
+   "title": "How major US stock indexes fared Friday 12/18/2026 (AP / La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
   },
   {
-   "title": "Closing Wrap, Thursday (Whatever Signal)",
-   "url": "https://whateversignal.substack.com/p/whatever-signal-closing-wrap-thursday-c1c"
+   "title": "Stock Market Today, 18 dicembre 2026 (TheStreet Pro)",
+   "url": "https://pro.thestreet.com/stock-market-today/williams-says-somewhat-higher-rates-needed-as-ai-delivers-the-demand-before-the-supply"
   },
   {
-   "title": "Asian Stock Rally Cools, Yen Holds Gains After BOJ (Bloomberg / swissinfo)",
-   "url": "https://www.swissinfo.ch/eng/asian-stock-rally-cools,-yen-holds-gains-after-boj:-markets-wrap/92564074"
+   "title": "Dow Adds 600 Points as Stocks Secure Weekly Wins (Schaeffer's / Finviz)",
+   "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
   },
   {
-   "title": "Asian stocks rise after US tech rally, yen steady as BOJ hikes (Reuters / TimesLIVE)",
-   "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/"
+   "title": "Asian shares advance after US stocks rally (AP / WSLS)",
+   "url": "https://www.wsls.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
   },
   {
-   "title": "ECB raises key rate to 2.75% in final decision of 2026 (Euronews)",
-   "url": "https://euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+   "title": "Wall St Week Ahead: inflation data headlines holiday-shortened week (Reuters / Kitco)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
   },
   {
-   "title": "FX Today: ECB raises, BoE holds and the BoJ decides on Friday (TMGM)",
-   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+   "title": "Week in Focus 21st-24th December 2026 (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
   },
   {
-   "title": "ECB Hikes, BoE Surprises with Hold as Tech Stocks Rebound (ATFX)",
-   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261218-daily-market-highlight"
+   "title": "Asian markets rise tracking Wall Street gains (CNBC TV18 / TradingView)",
+   "url": "https://www.tradingview.com/news/cnbctv:079199751094b:0/"
   }
  ]
 }
