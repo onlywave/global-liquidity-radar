@@ -68,6 +68,10 @@
     {"date": "2025-12-10", "bank": "Fed", "action": "Reserve management purchases: T-bill per circa 40 mld $/mese dal 12 dicembre", "kind": "QE"},
     {"date": "2026-11-30", "bank": "BoJ", "action": "Ueda: possibile rialzo dei tassi già a dicembre", "kind": "guidance"},
     {"date": "2026-12-09", "bank": "Fed", "action": "Rialzo di 25 pb a 4,00-4,25%", "kind": "tassi"},
-    {"date": "2026-12-10", "bank": "BNS", "action": "Tasso fermo allo 0%, pronta a intervenire sul franco", "kind": "tassi"}
+    {"date": "2026-12-10", "bank": "BNS", "action": "Tasso fermo allo 0%, pronta a intervenire sul franco", "kind": "tassi"},
+    {"date": "2026-12-11", "bank": "Fed", "action": "Ripresa degli acquisti di T-bill per le riserve: circa 10 mld $ dal 14 dicembre al 14 gennaio", "kind": "QE"},
+    {"date": "2026-12-17", "bank": "BCE", "action": "Rialzo di 25 pb, tasso sui depositi al 2,75%", "kind": "tassi"},
+    {"date": "2026-12-17", "bank": "BoE", "action": "Tasso fermo al 4% (5 voti a 4), possibile rialzo a febbraio", "kind": "tassi"},
+    {"date": "2026-12-18", "bank": "BoJ", "action": "Rialzo di 25 pb all'1,50% (7 voti a 2), in vigore dal 21 dicembre", "kind": "tassi"}
   ]
 }

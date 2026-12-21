@@ -67,6 +67,20 @@ def fred_url(sid: str) -> str:
     return f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd=1990-01-01"
 
 
+def fred_api(sid: str, key: str) -> pd.Series:
+    """Serie dall'API ufficiale FRED. La chiave non deve mai finire nei log."""
+    try:
+        r = get("https://api.stlouisfed.org/fred/series/observations",
+                params=dict(series_id=sid, api_key=key, file_type="json",
+                            observation_start="1990-01-01", limit=100000))
+        obs = r.json()["observations"]
+    except Exception as e:  # noqa: BLE001
+        raise RuntimeError(f"API FRED {sid}: {str(e).replace(key, '***')}") from None
+    s = pd.Series(pd.to_numeric([o["value"] for o in obs], errors="coerce"),
+                  index=pd.to_datetime([o["date"] for o in obs]), dtype=float)
+    return s.dropna().sort_index()
+
+
 def get(url: str, tries: int = 3, **kw) -> requests.Response:
     last = None
     for i in range(tries):
@@ -96,6 +110,10 @@ def load(sid: str) -> pd.Series:
     if cache:
         p = Path(cache) / f"{sid}.csv"
         return parse_csv(p.read_text()) if p.exists() else pd.Series(dtype=float)
+    # Dal 18/12/2026 FRED risponde 403 al CSV pubblico: con FRED_API_KEY si usa l'API ufficiale.
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if key:
+        return fred_api(sid, key)
     return parse_csv(get(fred_url(sid)).text)
 
 
