@@ -9,7 +9,7 @@
    "peak": "2026-11-25",
    "hot_weeks": 1,
    "stress_z": 1.09,
-   "score_min": 17.4,
+   "score_min": 17.3,
    "stlfsi": -0.07,
    "nfci": -0.43,
    "vix": 28.3,
@@ -38,6 +38,30 @@
      "bank": "BNS",
      "action": "Tasso fermo allo 0%, pronta a intervenire sul franco",
      "kind": "tassi"
+    },
+    {
+     "date": "2026-12-11",
+     "bank": "Fed",
+     "action": "Ripresa degli acquisti di T-bill per le riserve: circa 10 mld $ dal 14 dicembre al 14 gennaio",
+     "kind": "QE"
+    },
+    {
+     "date": "2026-12-17",
+     "bank": "BCE",
+     "action": "Rialzo di 25 pb, tasso sui depositi al 2,75%",
+     "kind": "tassi"
+    },
+    {
+     "date": "2026-12-17",
+     "bank": "BoE",
+     "action": "Tasso fermo al 4% (5 voti a 4), possibile rialzo a febbraio",
+     "kind": "tassi"
+    },
+    {
+     "date": "2026-12-18",
+     "bank": "BoJ",
+     "action": "Rialzo di 25 pb all'1,50% (7 voti a 2), in vigore dal 21 dicembre",
+     "kind": "tassi"
     }
    ],
    "first_response_days": 46,
@@ -51,7 +75,7 @@
    "peak": "2026-06-10",
    "hot_weeks": 0,
    "stress_z": -0.39,
-   "score_min": 50.1,
+   "score_min": 50.0,
    "stlfsi": -0.67,
    "nfci": -0.5,
    "vix": 22.2,
@@ -74,7 +98,7 @@
    "peak": "2026-04-01",
    "hot_weeks": 0,
    "stress_z": 0.31,
-   "score_min": 36.8,
+   "score_min": 36.7,
    "stlfsi": -0.18,
    "nfci": -0.46,
    "vix": 25.3,
@@ -1035,6 +1059,30 @@
    "date": "2026-12-10",
    "bank": "BNS",
    "action": "Tasso fermo allo 0%, pronta a intervenire sul franco",
+   "kind": "tassi"
+  },
+  {
+   "date": "2026-12-11",
+   "bank": "Fed",
+   "action": "Ripresa degli acquisti di T-bill per le riserve: circa 10 mld $ dal 14 dicembre al 14 gennaio",
+   "kind": "QE"
+  },
+  {
+   "date": "2026-12-17",
+   "bank": "BCE",
+   "action": "Rialzo di 25 pb, tasso sui depositi al 2,75%",
+   "kind": "tassi"
+  },
+  {
+   "date": "2026-12-17",
+   "bank": "BoE",
+   "action": "Tasso fermo al 4% (5 voti a 4), possibile rialzo a febbraio",
+   "kind": "tassi"
+  },
+  {
+   "date": "2026-12-18",
+   "bank": "BoJ",
+   "action": "Rialzo di 25 pb all'1,50% (7 voti a 2), in vigore dal 21 dicembre",
    "kind": "tassi"
   }
  ]
