@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-22T16:22Z",
+ "generated": "2026-12-22T17:17Z",
  "kind": "auto",
  "blocks": [
   {
@@ -13,7 +13,7 @@
    "title": "Medio (1 mese)",
    "tone": "pos",
    "headline": "Miglioramento in corso",
-   "text": "Score +9,5 punti in 4 settimane (liquidità z -0,02, stress z -0,66). Liquidità netta globale -1,2% in 4 settimane e -2,1% in 13. Nelle settimane passate con uno score simile (±5 punti, 92 casi) l'S&P a 1 mese ha fatto in media +0,1% (59% positivi), contro +0,7% di tutte le settimane."
+   "text": "Score +9,5 punti in 4 settimane (liquidità z -0,01, stress z -0,66). Liquidità netta globale -1,2% in 4 settimane e -2,1% in 13. Nelle settimane passate con uno score simile (±5 punti, 92 casi) l'S&P a 1 mese ha fatto in media +0,1% (59% positivi), contro +0,7% di tutte le settimane."
   },
   {
    "title": "Lungo (12 mesi)",
@@ -43,7 +43,7 @@
   },
   {
    "date": "2022-04-06",
-   "dist": 0.38,
+   "dist": 0.37,
    "score": 30.0,
    "liq": -0.61,
    "stress": 0.44,

@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T16:22Z",
+ "generated": "2026-12-22T17:17Z",
  "date": "2026-12-23",
  "score": 26.8,
- "liq": -0.81,
+ "liq": -0.8,
  "stress": 0.43,
  "regime": "Tightening",
  "regime_it": "Stretta",
@@ -11,23 +11,23 @@
  "to_up": 13.2,
  "to_down": 6.8,
  "to_neutral": 13.2,
- "chg_1w": 10.1,
+ "chg_1w": 10.2,
  "chg_4w": 9.5,
  "chg_13w": -30.7,
  "percentile": 11.0,
- "gnl": 16088.0,
- "gnl_4w": -1.21,
- "gnl_13w": -2.15,
- "gnl_52w": -7.09,
+ "gnl": 16096.0,
+ "gnl_4w": -1.17,
+ "gnl_13w": -2.11,
+ "gnl_52w": -7.04,
  "fed_net": 5900.0,
- "ecb": 6307.0,
+ "ecb": 6315.0,
  "boj": 3881.0,
  "components": [
   {
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.6
+   "z": -0.59
   },
   {
    "key": "gnl_52w",
@@ -127,10 +127,10 @@
    "src": "BCE",
    "id": "ECBASSETSW",
    "url": "https://fred.stlouisfed.org/series/ECBASSETSW",
-   "last_date": "2026-12-11",
-   "last_value": 5898671.0,
+   "last_date": "2026-12-18",
+   "last_value": 5905921.0,
    "ok": true,
-   "age_days": 11,
+   "age_days": 4,
    "status": "ok"
   },
   {
