@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:25Z",
+ "generated": "2026-12-23T16:20Z",
  "date": "2026-12-23",
  "score": 27.0,
  "liq": -0.79,
@@ -11,8 +11,8 @@
  "to_up": 13.0,
  "to_down": 7.0,
  "to_neutral": 13.0,
- "chg_1w": 10.2,
- "chg_4w": 9.5,
+ "chg_1w": 10.1,
+ "chg_4w": 9.4,
  "chg_13w": -30.5,
  "percentile": 11.0,
  "gnl": 16096.0,
@@ -57,7 +57,7 @@
    "key": "stlfsi",
    "name": "St. Louis Fed FSI",
    "group": "Stress",
-   "z": 0.21
+   "z": 0.19
   },
   {
    "key": "vix",
@@ -69,7 +69,7 @@
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 1.58
+   "z": 1.61
   }
  ],
  "series": [
@@ -211,10 +211,10 @@
    "src": "St. Louis Fed",
    "id": "STLFSI4",
    "url": "https://fred.stlouisfed.org/series/STLFSI4",
-   "last_date": "2026-12-11",
-   "last_value": -0.224,
+   "last_date": "2026-12-18",
+   "last_value": -0.236,
    "ok": true,
-   "age_days": 12,
+   "age_days": 5,
    "status": "ok"
   },
   {
@@ -235,10 +235,10 @@
    "src": "ICE BofA",
    "id": "BAMLH0A0HYM2",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "last_date": "2026-12-21",
-   "last_value": 3.57,
+   "last_date": "2026-12-22",
+   "last_value": 3.58,
    "ok": true,
-   "age_days": 2,
+   "age_days": 1,
    "status": "ok"
   },
   {
