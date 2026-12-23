@@ -106,14 +106,14 @@
    "level": "alta",
    "code": "REGIME",
    "date": "2026-12-23",
-   "text": "Cambio di regime: Siccità → Stretta (score 16.8 → 27.2)",
+   "text": "Cambio di regime: Siccità → Stretta (score 16.8 → 27.0)",
    "dir": "up"
   },
   {
    "level": "alta",
    "code": "LONG_ANTICIPATO",
    "date": "2026-12-23",
-   "text": "Segnale LONG anticipato: Score passato sotto 20 nelle ultime 8 settimane e risalito di almeno 8 punti in 4 settimane (score 27.2)"
+   "text": "Segnale LONG anticipato: Score passato sotto 20 nelle ultime 8 settimane e risalito di almeno 8 punti in 4 settimane (score 27.0)"
   }
  ],
  "regime_changes": [
@@ -121,7 +121,7 @@
    "date": "2026-12-23",
    "frm": "Siccità",
    "to": "Stretta",
-   "score": 27.2
+   "score": 27.0
   },
   {
    "date": "2026-12-16",
