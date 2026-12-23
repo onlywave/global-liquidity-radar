@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:20Z",
+ "generated": "2026-12-23T19:07Z",
  "date": "2026-12-23",
  "score": 27.0,
  "liq": -0.79,
@@ -15,11 +15,11 @@
  "chg_4w": 9.4,
  "chg_13w": -30.5,
  "percentile": 11.0,
- "gnl": 16096.0,
+ "gnl": 16095.0,
  "gnl_4w": -1.17,
  "gnl_13w": -2.11,
- "gnl_52w": -7.04,
- "fed_net": 5900.0,
+ "gnl_52w": -7.05,
+ "fed_net": 5899.0,
  "ecb": 6315.0,
  "boj": 3881.0,
  "components": [
@@ -27,7 +27,7 @@
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.59
+   "z": -0.6
   },
   {
    "key": "gnl_52w",
@@ -103,10 +103,10 @@
    "src": "NY Fed",
    "id": "RRPONTSYD",
    "url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "last_date": "2026-12-22",
-   "last_value": 0.262,
+   "last_date": "2026-12-23",
+   "last_value": 1.415,
    "ok": true,
-   "age_days": 1,
+   "age_days": 0,
    "status": "ok"
   },
   {
