@@ -1,45 +1,37 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "author": "Claude",
- "summary": "Lunedì Wall Street ha aperto in rialzo per la quarta seduta di fila: a metà mattina l'S&P 500 saliva dello 0,8% e il Nasdaq di circa l'1%, spinti dal recupero dei titoli legati all'intelligenza artificiale (non ho trovato i dati di chiusura). Il GLSI sale a 25,6, in fascia Stretta (20-40), con +8,3 punti in 4 settimane: lo stress cala (z +0,50), la liquidità resta debole (z -0,81). Si è acceso il segnale LONG anticipato, ma il segnale SHORT di riduzione del rischio è ancora formalmente attivo: i due segnali convivono, ed è un momento di transizione.",
+ "summary": "Martedì 22 dicembre Wall Street ha interrotto la serie di quattro rialzi di fila: l'S&P 500 ha perso lo 0,4% e il Nasdaq l'1,1%, frenati dai titoli dei chip dopo l'approvazione al Congresso di una legge che limita la vendita dei chip americani più avanzati alla Cina. Il GLSI sale a 27,1, in fascia Stretta (20-40), con +9,6 punti in 4 settimane e +10,3 in una settimana, grazie al calo dello stress (z +0,43); la liquidità resta debole (z -0,79). Il segnale del giorno è LONG anticipato, mentre lo SHORT si è spento ed è sceso a pre-allerta, perché lo stress è tornato sotto la soglia di +0,5.",
  "blocks": [
   {
    "key": "breve",
    "tone": "pos",
-   "headline": "Rimbalzo in corso, SHORT sul filo",
-   "text": "L'umore è migliorato: il VIX nel GLSI è a 17,39 (dato di venerdì 18, quasi 6 punti in meno in 5 sedute) e lo spread high yield al 3,65%, 15 punti base in meno. Lo SHORT si spegne se cade una delle sue tre condizioni e due sono al limite: lo stress è esattamente a +0,50, cioè sulla soglia, e l'S&P 500 era solo lo 0,9% sotto la media a 40 settimane con i prezzi di venerdì, prima del rialzo di lunedì. Mercoledì 23 esce l'inflazione PCE di novembre (attese: indice generale fermo, componente di fondo +0,2% sul mese), poi la settimana è accorciata dal Natale. Con pochi scambi i movimenti possono essere più ampi del normale, in entrambe le direzioni."
+   "headline": "Stress sotto soglia, SHORT si spegne",
+   "text": "Nel GLSI il VIX è a 17,0 (dato del 21 dicembre, 7,6 punti in meno in 5 sedute) e lo spread high yield al 3,57%, 28 punti base in meno nello stesso periodo. Con lo stress sceso a +0,43 il segnale SHORT non è più attivo, ma resta in pre-allerta: basterebbe una risalita dello stress di 0,07 per riaccenderlo, perché liquidità debole e S&P 500 sotto la media a 40 settimane (-1,3%) sono ancora presenti. Oggi, mercoledì 23, è atteso il dato di novembre sull'inflazione PCE: una stima di Oxford Economics la vede al 3,7% annuo, appena sotto il 3,8% di ottobre, con la componente di fondo ancora alta. Poi la settimana si accorcia per Natale e con pochi scambi i movimenti possono essere più ampi del solito."
   },
   {
    "key": "medio",
    "tone": "neu",
-   "headline": "Stress in calo, liquidità ancora scarsa",
-   "text": "La spinta dello score viene quasi tutta dal calo dello stress, non dalla liquidità: la liquidità netta globale è a 16.088 mld $, -1,2% in 4 settimane, -2,1% in 13 e -7,1% in un anno. Il dollaro forte pesa (componente z -1,72; euro a 1,069 $, yen a 161,7 per dollaro) e le banche centrali stanno alzando i tassi: Fed, BCE e BoJ hanno tutte rialzato a dicembre e il mercato si aspetta un altro rialzo Fed a gennaio, con il decennale USA vicino al 5% e il Brent sopra 90 $. L'unico sostegno diretto è la ripresa degli acquisti di T-bill da parte della Fed, circa 10 mld $ fino al 14 gennaio. Un caso simile è l'autunno 2023: score risalito da sotto 20 mentre la Fed restava restrittiva, seguito da un forte recupero; ma nel 2022 un rimbalzo simile fu un falso inizio."
+   "headline": "Score in risalita, liquidità ancora scarsa",
+   "text": "La salita dello score viene dal calo dello stress, non dalla liquidità: la liquidità netta globale è a 16.096 mld $, -1,2% in 4 settimane, -2,1% in 13 e -7,0% in un anno. Il dollaro forte è il freno principale (componente z -1,72): secondo Stocktwits ha messo a segno l'ottava settimana di rialzo di fila, mentre il decennale USA ha chiuso venerdì 18 al 4,98%. Le banche centrali stanno ancora alzando i tassi (Fed, BCE e BoJ a dicembre) e il mercato vede circa l'83% di probabilità di un altro rialzo Fed a gennaio; l'unico aiuto diretto sono gli acquisti di T-bill della Fed, circa 10 mld $ fino al 14 gennaio. Un caso simile è l'autunno 2023, quando lo score risalì da sotto 20 con la Fed ancora restrittiva e il mercato recuperò; nel 2022 invece un rimbalzo analogo fu un falso inizio."
   },
   {
    "key": "lungo",
    "tone": "pos",
-   "headline": "Storico favorevole, con un'eccezione pesante",
-   "text": "Nei 6 casi passati di LONG anticipato l'S&P 500 a 12 mesi ha fatto in media +27,2%, sempre positivo, ma con un calo massimo medio di -7,0% nei 6 mesi successivi; la media di tutte le settimane è +10,2%. Dei 5 precedenti più simili a oggi, quattro (luglio 2010, maggio 2023, novembre 2023, gennaio 2019) hanno dato tra +24,7% e +35,8% a un anno, mentre aprile 2022 ha dato -8,5% con un calo fino a -18,1% in 3 mesi. Guardando solo il livello dello score (84 settimane simili), il risultato medio a 12 mesi è +9,5%, non migliore della media. L'esito dipende soprattutto da questo: se la stretta delle banche centrali si ferma o prosegue come nel 2022. I casi storici sono pochi, quindi queste statistiche vanno prese con cautela."
+   "headline": "Precedenti buoni, ma non tutti",
+   "text": "Nei 6 casi passati di LONG anticipato l'S&P 500 a 12 mesi ha fatto in media +27,2%, sempre positivo, ma con un calo massimo medio di -7,0% nei 6 mesi successivi; la media di tutte le settimane dal 2003 è +10,2%. Dei 5 precedenti più simili a oggi, quattro (luglio 2010, maggio 2023, novembre 2023, gennaio 2019) hanno reso tra +24,7% e +35,8% a un anno, mentre aprile 2022 ha dato -8,5%, con un calo fino a -18,1% in 3 mesi. Considerando solo il livello dello score (93 settimane simili), il rendimento medio a 12 mesi è +10,1%, in linea con la media: il vantaggio viene dalla risalita, non dal livello. L'esito dipende soprattutto da quanto durerà la stretta delle banche centrali e dal dollaro; i casi storici sono pochi, quindi queste statistiche sono indicative."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Segnali in conflitto: cosa osservare",
-   "text": "1) Il LONG anticipato storicamente è stato un buon punto di partenza, ma nel luglio 2022 un segnale identico fu seguito da un altro calo del 13% prima della svolta: conviene trattarlo come un avvio graduale, non come un tutto dentro. 2) Il passo successivo è il LONG confermato, con lo score sopra 40 (mancano 14,4 punti): nei 4 casi passati ha avuto ribassi molto più contenuti (-2,0% medio a 6 mesi). Il rischio opposto è tornare sotto 20 (mancano 5,6 punti). 3) Lo SHORT ancora attivo dice che liquidità e stress non sono del tutto risolti: dal 2015 in poi, però, a 3 mesi ha reso in media +1,1%, quindi è più un invito alla prudenza che a vendere. 4) Nei prossimi giorni osservare il PCE di mercoledì, il rendimento del decennale vicino al 5%, il dollaro e il petrolio sopra 90 $: un loro ulteriore rialzo frenerebbe la liquidità. L'episodio «Rout tecnologico post-midterm» (calo massimo dell'S&P -11,5%) non è ancora chiuso nel catalogo. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Cosa osservare a fine anno",
+   "text": "1) Il LONG anticipato è storicamente un buon punto di partenza, ma nel luglio 2022 un segnale uguale fu seguito da un altro calo del 13% prima della svolta: meglio trattarlo come un ingresso graduale. 2) La conferma arriva con lo score sopra 40 (mancano 12,9 punti): nei 4 casi passati il LONG confermato ha avuto cali molto più contenuti (-2,0% medio a 6 mesi); il rischio opposto è un ritorno sotto 20 (mancano 7,1 punti). 3) Lo SHORT in pre-allerta ricorda che lo stress è vicino alla soglia: nel 2003-2014 lo SHORT ha preceduto forti cali, dal 2015 in poi molto meno (+1,1% medio a 3 mesi). 4) Nei prossimi giorni osservare il PCE di oggi, il decennale vicino al 5%, il dollaro e i titoli dei chip dopo la nuova legge sulla Cina; l'episodio «Rout tecnologico post-midterm» (calo massimo dell'S&P -11,5%) non è ancora chiuso nel catalogo. Non ho trovato un prezzo aggiornato del petrolio: so solo che martedì è salito. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
-  {
-   "title": "AP via BNN Bloomberg — Wall Street rises toward a 4th straight gain (21/12/2026)",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/"
-  },
-  {
-   "title": "Oninvest — Morning in New York: buyers remain in the majority (21/12/2026)",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
-  },
-  {
-   "title": "Reuters via Euronext — Global central banks enter 2027 at different hike speeds",
-   "url": "https://live.euronext.com/en/financial-news/global-central-banks-enter-2027-different-hike-speeds"
-  }
+  {"title": "AP via BNN Bloomberg — Tech stocks fall and help break Wall Street's 4-day winning streak (22/12/2026)", "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"},
+  {"title": "Stocktwits — The Weekly Bond Spread: AI rebound hits Treasuries as dollar extends win streak to eight weeks (18/12/2026)", "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u"},
+  {"title": "Oxford Economics — US PCE nowcast: broad inflation pressures strengthen case for January rate hike (16/12/2026)", "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/"},
+  {"title": "StockAnalysis — US PCE inflation rises to 3.8% in October (25/11/2026)", "url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"}
  ]
 }
