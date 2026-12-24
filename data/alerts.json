@@ -107,27 +107,7 @@
    "text": "Score -17.8 punti in 4 settimane"
   }
  ],
- "active": [
-  {
-   "level": "alta",
-   "code": "REGIME",
-   "date": "2026-12-23",
-   "text": "Cambio di regime: Siccità → Stretta (score 16.8 → 28.3)",
-   "dir": "up"
-  },
-  {
-   "level": "media",
-   "code": "MOMENTUM",
-   "date": "2026-12-23",
-   "text": "Score +10.8 punti in 4 settimane"
-  },
-  {
-   "level": "alta",
-   "code": "LONG_ANTICIPATO",
-   "date": "2026-12-23",
-   "text": "Segnale LONG anticipato: Score passato sotto 20 nelle ultime 8 settimane e risalito di almeno 8 punti in 4 settimane (score 28.3)"
-  }
- ],
+ "active": [],
  "regime_changes": [
   {
    "date": "2026-12-23",
