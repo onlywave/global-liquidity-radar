@@ -72,6 +72,7 @@
     {"date": "2026-12-11", "bank": "Fed", "action": "Ripresa degli acquisti di T-bill per le riserve: circa 10 mld $ dal 14 dicembre al 14 gennaio", "kind": "QE"},
     {"date": "2026-12-17", "bank": "BCE", "action": "Rialzo di 25 pb, tasso sui depositi al 2,75%", "kind": "tassi"},
     {"date": "2026-12-17", "bank": "BoE", "action": "Tasso fermo al 4% (5 voti a 4), possibile rialzo a febbraio", "kind": "tassi"},
-    {"date": "2026-12-18", "bank": "BoJ", "action": "Rialzo di 25 pb all'1,50% (7 voti a 2), in vigore dal 21 dicembre", "kind": "tassi"}
+    {"date": "2026-12-18", "bank": "BoJ", "action": "Rialzo di 25 pb all'1,50% (7 voti a 2), in vigore dal 21 dicembre", "kind": "tassi"},
+    {"date": "2026-12-21", "bank": "PBoC", "action": "LPR ferme (1 anno 3,00%, 5 anni 3,50%) per il 19° mese", "kind": "tassi"}
   ]
 }
