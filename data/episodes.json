@@ -62,6 +62,12 @@
      "bank": "BoJ",
      "action": "Rialzo di 25 pb all'1,50% (7 voti a 2), in vigore dal 21 dicembre",
      "kind": "tassi"
+    },
+    {
+     "date": "2026-12-21",
+     "bank": "PBoC",
+     "action": "LPR ferme (1 anno 3,00%, 5 anni 3,50%) per il 19° mese",
+     "kind": "tassi"
     }
    ],
    "first_response_days": 46,
@@ -1083,6 +1089,12 @@
    "date": "2026-12-18",
    "bank": "BoJ",
    "action": "Rialzo di 25 pb all'1,50% (7 voti a 2), in vigore dal 21 dicembre",
+   "kind": "tassi"
+  },
+  {
+   "date": "2026-12-21",
+   "bank": "PBoC",
+   "action": "LPR ferme (1 anno 3,00%, 5 anni 3,50%) per il 19° mese",
    "kind": "tassi"
   }
  ]
