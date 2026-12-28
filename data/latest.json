@@ -1,39 +1,39 @@
 {
- "generated": "2026-12-28T20:47Z",
+ "generated": "2026-12-28T21:42Z",
  "date": "2026-12-30",
- "score": 30.4,
- "liq": -0.72,
+ "score": 30.8,
+ "liq": -0.69,
  "stress": 0.31,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 9.6,
- "to_down": 10.4,
- "to_neutral": 9.6,
- "chg_1w": 2.1,
- "chg_4w": 4.7,
- "chg_13w": -18.2,
- "percentile": 14.0,
- "gnl": 16095.0,
- "gnl_4w": 0.07,
- "gnl_13w": -2.16,
- "gnl_52w": -6.71,
- "fed_net": 5899.0,
- "ecb": 6315.0,
- "boj": 3881.0,
+ "to_up": 9.2,
+ "to_down": 10.8,
+ "to_neutral": 9.2,
+ "chg_1w": 2.7,
+ "chg_4w": 5.1,
+ "chg_13w": -17.8,
+ "percentile": 15.0,
+ "gnl": 16060.0,
+ "gnl_4w": -0.15,
+ "gnl_13w": -2.38,
+ "gnl_52w": -6.92,
+ "fed_net": 5857.0,
+ "ecb": 6326.0,
+ "boj": 3877.0,
  "components": [
   {
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.6
+   "z": -0.65
   },
   {
    "key": "gnl_52w",
    "name": "Liquidità netta globale, var. 52 sett.",
    "group": "Liquidità",
-   "z": -0.76
+   "z": -0.78
   },
   {
    "key": "m2_52w",
@@ -45,7 +45,7 @@
    "key": "usd_13w",
    "name": "Dollaro (invertito), var. 13 sett.",
    "group": "Liquidità",
-   "z": -1.45
+   "z": -1.29
   },
   {
    "key": "nfci",
@@ -79,10 +79,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WALCL",
    "url": "https://fred.stlouisfed.org/series/WALCL",
-   "last_date": "2026-12-16",
-   "last_value": 6749679.0,
+   "last_date": "2026-12-23",
+   "last_value": 6758063.0,
    "ok": true,
-   "age_days": 12,
+   "age_days": 5,
    "status": "ok"
   },
   {
@@ -91,10 +91,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WTREGEN",
    "url": "https://fred.stlouisfed.org/series/WTREGEN",
-   "last_date": "2026-12-16",
-   "last_value": 849676.0,
+   "last_date": "2026-12-23",
+   "last_value": 900374.0,
    "ok": true,
-   "age_days": 12,
+   "age_days": 5,
    "status": "ok"
   },
   {
@@ -115,10 +115,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WRESBAL",
    "url": "https://fred.stlouisfed.org/series/WRESBAL",
-   "last_date": "2026-12-16",
-   "last_value": 2995713.0,
+   "last_date": "2026-12-23",
+   "last_value": 2950373.0,
    "ok": true,
-   "age_days": 12,
+   "age_days": 5,
    "status": "ok"
   },
   {
@@ -163,10 +163,10 @@
    "src": "Federal Reserve H.10",
    "id": "DTWEXBGS",
    "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-   "last_date": "2026-12-18",
-   "last_value": 125.88,
+   "last_date": "2026-12-24",
+   "last_value": 125.375,
    "ok": true,
-   "age_days": 10,
+   "age_days": 4,
    "status": "ok"
   },
   {
@@ -175,10 +175,10 @@
    "src": "Federal Reserve H.10",
    "id": "DEXUSEU",
    "url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "last_date": "2026-12-18",
-   "last_value": 1.069,
+   "last_date": "2026-12-24",
+   "last_value": 1.071,
    "ok": true,
-   "age_days": 10,
+   "age_days": 4,
    "status": "ok"
   },
   {
@@ -187,10 +187,10 @@
    "src": "Federal Reserve H.10",
    "id": "DEXJPUS",
    "url": "https://fred.stlouisfed.org/series/DEXJPUS",
-   "last_date": "2026-12-18",
-   "last_value": 161.67,
+   "last_date": "2026-12-24",
+   "last_value": 161.83,
    "ok": true,
-   "age_days": 10,
+   "age_days": 4,
    "status": "ok"
   },
   {
@@ -247,10 +247,10 @@
    "src": "S&P Dow Jones Indices",
    "id": "SP500",
    "url": "https://fred.stlouisfed.org/series/SP500",
-   "last_date": "2026-12-23",
-   "last_value": 7378.44,
+   "last_date": "2026-12-24",
+   "last_value": 7430.93,
    "ok": true,
-   "age_days": 5,
+   "age_days": 4,
    "status": "ok"
   }
  ],
