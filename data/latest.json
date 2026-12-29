@@ -1,39 +1,39 @@
 {
- "generated": "2026-12-29T16:08Z",
+ "generated": "2026-12-29T17:03Z",
  "date": "2026-12-30",
- "score": 30.5,
- "liq": -0.69,
- "stress": 0.33,
+ "score": 30.9,
+ "liq": -0.67,
+ "stress": 0.32,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 9.5,
- "to_down": 10.5,
- "to_neutral": 9.5,
- "chg_1w": 2.3,
- "chg_4w": 4.7,
- "chg_13w": -18.2,
- "percentile": 14.0,
- "gnl": 16060.0,
- "gnl_4w": -0.15,
- "gnl_13w": -2.38,
- "gnl_52w": -6.92,
+ "to_up": 9.1,
+ "to_down": 10.9,
+ "to_neutral": 9.1,
+ "chg_1w": 2.8,
+ "chg_4w": 5.2,
+ "chg_13w": -17.7,
+ "percentile": 15.0,
+ "gnl": 16109.0,
+ "gnl_4w": 0.15,
+ "gnl_13w": -2.08,
+ "gnl_52w": -6.64,
  "fed_net": 5857.0,
- "ecb": 6326.0,
+ "ecb": 6375.0,
  "boj": 3877.0,
  "components": [
   {
    "key": "gnl_13w",
    "name": "Liquidità netta globale, var. 13 sett.",
    "group": "Liquidità",
-   "z": -0.65
+   "z": -0.59
   },
   {
    "key": "gnl_52w",
    "name": "Liquidità netta globale, var. 52 sett.",
    "group": "Liquidità",
-   "z": -0.78
+   "z": -0.76
   },
   {
    "key": "m2_52w",
@@ -69,7 +69,7 @@
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 1.45
+   "z": 1.42
   }
  ],
  "series": [
@@ -127,10 +127,10 @@
    "src": "BCE",
    "id": "ECBASSETSW",
    "url": "https://fred.stlouisfed.org/series/ECBASSETSW",
-   "last_date": "2026-12-18",
-   "last_value": 5905921.0,
+   "last_date": "2026-12-25",
+   "last_value": 5951359.0,
    "ok": true,
-   "age_days": 11,
+   "age_days": 4,
    "status": "ok"
   },
   {
@@ -235,10 +235,10 @@
    "src": "ICE BofA",
    "id": "BAMLH0A0HYM2",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "last_date": "2026-12-24",
-   "last_value": 3.53,
+   "last_date": "2026-12-28",
+   "last_value": 3.52,
    "ok": true,
-   "age_days": 5,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -247,10 +247,10 @@
    "src": "S&P Dow Jones Indices",
    "id": "SP500",
    "url": "https://fred.stlouisfed.org/series/SP500",
-   "last_date": "2026-12-24",
-   "last_value": 7430.93,
+   "last_date": "2026-12-28",
+   "last_value": 7418.97,
    "ok": true,
-   "age_days": 5,
+   "age_days": 1,
    "status": "ok"
   }
  ],
