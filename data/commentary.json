@@ -1,61 +1,57 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "author": "Claude",
- "summary": "Nell'ultima seduta, la mezza giornata di giovedì 24 dicembre, Wall Street ha chiuso in rialzo: S&P 500 +0,7% a 7.431 punti e Nasdaq +0,6%, con volumi molto bassi e una settimana chiusa a +1,8% per l'S&P, che resta però oltre il 5% sotto il massimo del 6 ottobre. Il GLSI è a 29,6, in fascia Stretta (20-40), +1,3 punti in una settimana e +3,9 in quattro: lo stress è contenuto (z +0,35) ma la liquidità resta debole (z -0,72). Il segnale del giorno è LONG anticipato (dal 23 dicembre), mentre lo SHORT resta in pre-allerta. Questa settimana il dato chiave sono i verbali della Fed di mercoledì 30 dicembre.",
+ "summary": "Lunedì 28 dicembre Wall Street ha aperto in calo dopo un attacco limitato degli Stati Uniti a un cantiere navale nel porto dell'Avana, ma secondo i titoli di TheStreet l'S&P 500 ha recuperato gran parte del calo grazie ai semiconduttori, restando sopra la media a 200 giorni; i livelli di chiusura precisi non erano ancora disponibili nelle fonti consultate. L'ultimo dato completo è quello del 24 dicembre: S&P 500 a 7.431 punti (+1,8% nella settimana), VIX a 14,8, minimo da fine settembre. Il GLSI è a 30,8, in fascia Stretta (20-40), +2,7 punti in una settimana e +5,1 in quattro: stress contenuto (z +0,31) ma liquidità ancora debole (z -0,69). Il segnale del giorno è LONG anticipato (dal 23 dicembre), con lo SHORT in pre-allerta; mercoledì 30 escono i verbali della Fed.",
  "blocks": [
   {
    "key": "breve",
    "tone": "pos",
-   "headline": "Rimbalzo di fine anno, volumi sottili",
-   "text": "L'umore di breve è migliorato: nei dati del GLSI il VIX è a 15,7 (era 26,8 come massimo delle ultime 20 sedute) e lo spread high yield è sceso a 3,55%, -34 punti base in cinque sedute; il 24 dicembre il VIX ha toccato il minimo da oltre due mesi. Attenzione però ai volumi da festività, che rendono i movimenti poco affidabili. In calendario: verbali della Fed mercoledì 30, PMI cinesi, inflazione flash di Spagna e mercati europei chiusi o ridotti a Capodanno. Lo score dista 9,6 punti dalla soglia 20 e 10,4 dalla soglia 40; per lo SHORT manca solo lo stress sopra +0,5 (oggi +0,35), quindi un ritorno di tensione su VIX o spread basterebbe a farlo scattare."
+   "headline": "Mercato calmo nonostante lo shock Cuba",
+   "text": "L'umore di breve resta buono: nei dati del GLSI il VIX è a 14,8 (massimo delle ultime 20 sedute 26,2) e lo spread high yield è sceso a 3,53%, -18 punti base in cinque sedute, con l'S&P 500 +3,3% nello stesso periodo. L'attacco statunitense a Cuba di lunedì ha creato solo un calo temporaneo, ma i volumi di fine anno sono sottili e i movimenti vanno presi con cautela. In calendario: asta del Tesoro a 7 anni da 44 miliardi oggi, verbali della Fed mercoledì 30 alle 20 italiane, ultima seduta dell'anno giovedì 31 e mercati chiusi il 1° gennaio. Lo score dista 10,8 punti dalla soglia 20 e 9,2 dalla soglia 40; per lo SHORT manca solo lo stress sopra +0,5 (oggi +0,31), quindi un ritorno di tensione su VIX o spread basterebbe a farlo scattare."
   },
   {
    "key": "medio",
    "tone": "neu",
-   "headline": "Liquidità ancora debole, banche centrali restrittive",
-   "text": "La liquidità netta globale è quasi ferma nell'ultimo mese (+0,07% in 4 settimane) ma in calo del 2,2% in 13 settimane e del 6,7% in un anno; anche il dollaro forte pesa sulla componente liquidità (z -1,45). Le banche centrali continuano a stringere: la Fed ha alzato i tassi il 9 dicembre e il mercato sconta un altro rialzo alla riunione di fine gennaio, la BCE ha portato il tasso sui depositi al 2,75% il 17 dicembre citando lo shock energetico e si riunirà il 3-4 febbraio. L'unico elemento espansivo sono gli acquisti di T-bill della Fed, circa 10 miliardi di dollari fino al 14 gennaio. Lo score sale piano (+3,9 punti in 4 settimane): nei casi passati con uno score simile l'S&P a un mese ha fatto in media -0,1%, poco sotto la media generale. Un riferimento è il maggio 2023 (banche regionali USA), quando con numeri quasi identici di liquidità e stress il mercato ripartì nonostante la Fed ancora restrittiva."
+   "headline": "Liquidità ancora in calo, banche centrali restrittive",
+   "text": "La liquidità netta globale è ferma nell'ultimo mese (-0,15% in 4 settimane) ma in calo del 2,4% in 13 settimane e del 6,9% in un anno; il dollaro forte (euro a 1,071, yen a 161,8) pesa sulla componente liquidità (z -1,29). Le banche centrali stringono: la Fed ha alzato i tassi a 4,00-4,25% il 9 dicembre e il mercato prezza circa l'85% di probabilità di un altro rialzo alla riunione del 26-27 gennaio, con il decennale USA intorno al 5%; la BCE ha portato il tasso sui depositi al 2,75% e per febbraio si attende una pausa, con un nuovo rialzo pienamente prezzato entro giugno. Unico sostegno: gli acquisti di T-bill della Fed per circa 10 miliardi fino al 14 gennaio. La direzione dello score è in salita grazie al calo dello stress, non alla liquidità; nel 2023, dopo la crisi delle banche regionali, lo score risalì in modo simile e il mese successivo l'S&P fece +5,2%, ma nelle settimane con score simile a oggi la media a 1 mese è solo +0,2%."
   },
   {
    "key": "lungo",
    "tone": "pos",
-   "headline": "Precedenti favorevoli, ma non tutti",
-   "text": "Il segnale LONG anticipato si è visto 6 volte dal 2003 e in tutti i casi l'S&P a 12 mesi è stato positivo, con una media di +27,2% e un calo massimo medio a 6 mesi di -6,0%; i casi sono pochi, quindi la statistica è fragile. I cinque precedenti più simili a oggi (2023-05, 2010-07, 2022-04, 2019-01, 2019-09) hanno dato in media +16,3% a 12 mesi, ma il 2022 ha fatto -5,8% con un calo fino a -16,3% nei tre mesi successivi. La differenza l'ha fatta la politica monetaria: nel 2010 e nel 2019 le banche centrali stavano per allentare, nel 2022 continuavano a stringere. Oggi Fed e BCE sono ancora in fase di rialzi, quindi l'esito dipende da quando l'inflazione permetterà loro di fermarsi."
+   "headline": "Precedenti favorevoli, ma con eccezioni",
+   "text": "Il precedente più simile a oggi è maggio 2023 (banche regionali USA), seguito da luglio 2010 (debito greco) e aprile 2022 (stretta monetaria): sui cinque precedenti più vicini l'S&P a 12 mesi ha fatto in media +15,9%, ma il caso 2022 ha dato -8,5% con un calo massimo di -18,1% in tre mesi. Dopo un segnale LONG anticipato, nei 6 casi dal 2003 l'S&P a 12 mesi ha fatto in media +27,2%, sempre positivo, contro +10,2% di tutte le settimane; i casi sono pochi e il risultato va preso con prudenza. Guardando solo il livello dello score (intorno a 30,8), invece, la media a 12 mesi è +8,2%, sotto la media generale. L'esito dipende soprattutto da quanto a lungo Fed e BCE continueranno ad alzare i tassi e dal dollaro: se la stretta si prolunga come nel 2022, il segnale può rivelarsi un falso inizio."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Segnale positivo, coperture già decise",
-   "text": "1) Il segnale LONG anticipato storicamente ha premiato chi è entrato con gradualità: anche nei casi riusciti il calo medio a 6 mesi è stato del 6%, quindi meglio scaglionare che concentrare. 2) Lo SHORT è in pre-allerta: come nell'aprile 2022, un nuovo aumento dello stress con liquidità debole può trasformare il rimbalzo in un falso inizio, quindi conviene decidere in anticipo le coperture e il livello a cui usarle. 3) Nei prossimi giorni osservare i verbali della Fed del 30 dicembre, il rendimento del Treasury a 10 anni intorno al 5%, il petrolio (WTI sopra 80 dollari, Brent intorno a 90) e lo spread high yield: se torna verso il 3,9% del picco di novembre, lo stress salirebbe. 4) Il rialzo di questa settimana avviene con volumi bassi: la conferma vera arriverà a gennaio con dati sul lavoro, inflazione e trimestrali. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Cosa osservare a cavallo dell'anno",
+   "text": "1) Il segnale LONG anticipato ha funzionato bene nel 2023, ma a luglio 2022 fu un falso inizio: tre mesi dopo l'S&P era a -5,5% con un calo massimo di -13,2%; per questo conviene entrare in modo graduale e non tutto insieme. 2) Il segnale si rafforza in LONG confermato se lo score torna sopra 40 (mancano 9,2 punti): nei 4 casi storici l'S&P a 12 mesi ha fatto in media +28,3% con cali massimi contenuti. 3) Il rischio opposto è lo SHORT: basta che lo stress salga da +0,31 a +0,5, per esempio con VIX di nuovo sopra 20 o spread high yield in netto rialzo dopo i verbali della Fed o nuove tensioni geopolitiche come Cuba. 4) L'episodio di stress in corso, il rout tecnologico post-midterm, ha portato l'S&P fino a -11,5%; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento a sostegno della liquidità, mentre oggi le banche centrali stanno ancora alzando i tassi. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
   {
-   "title": "How major US stock indexes fared Thursday 12/24/2026 (La Nación / AP)",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"
+   "title": "Kalkine – La settimana dopo Natale: aste del Tesoro e verbali Fed (24/12/2026)",
+   "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
   },
   {
-   "title": "Wall Street ends higher on Christmas Eve on trade (The Spokesman-Review / Reuters)",
-   "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+   "title": "Newsquawk – Primer sui verbali FOMC del 30 dicembre",
+   "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
   },
   {
-   "title": "Wall St Week Ahead: investors eye Fed minutes (Kitco / Reuters)",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+   "title": "FinanceFeeds – Attacco USA a Cuba: effetti su petrolio, azioni e bitcoin",
+   "url": "https://financefeeds.com/us-warship-cuba-oil-stocks-bitcoin/"
   },
   {
-   "title": "Week Ahead - Dec 28th (Trading Economics)",
-   "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+   "title": "TheStreet Pro – Commento di mercato (titoli del 28/12/2026)",
+   "url": "https://pro.thestreet.com/market-commentary/mondays-charts-the-sp-500-stops-just-short-of-its-200-dma-as-the-vix-falls-to-its-lowest-since-early-november"
   },
   {
-   "title": "BCE alza i tassi per la terza volta nel 2026 (Euronews)",
-   "url": "https://it.euronews.com/2026/12/17/bce-alza-i-tassi-per-la-terza-volta-nel-2026-shock-energetico-e-inflazione-alta"
+   "title": "investingLive – Stournaras: pausa BCE a febbraio, mercato vede un rialzo a metà anno",
+   "url": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/"
   },
   {
-   "title": "Calendario riunioni BCE 2027 (Money.it)",
-   "url": "https://www.money.it/calendario-riunioni-bce-2027-tutte-le-date-in-cui-si-decide-sui-tassi"
-  },
-  {
-   "title": "La Bce aumenta i tassi e apre a un nuovo ritocco a marzo (Quotidiano.net)",
-   "url": "https://www.quotidiano.net/economia/la-bce-aumenta-i-tassi-dello-0-25-e-apre-a-un-nuovo-ritocco-a-marzo-q4zpnka3"
+   "title": "XTB – BCE, commento dopo il rialzo del 17 dicembre",
+   "url": "https://www.xtb.com/en/market-analysis/the-final-hike-in-the-cycle-ecb-post-meeting-comment"
   }
  ]
 }
