@@ -1,57 +1,69 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "author": "Claude",
- "summary": "Lunedì 28 dicembre Wall Street ha aperto in calo dopo un attacco limitato degli Stati Uniti a un cantiere navale nel porto dell'Avana, ma secondo i titoli di TheStreet l'S&P 500 ha recuperato gran parte del calo grazie ai semiconduttori, restando sopra la media a 200 giorni; i livelli di chiusura precisi non erano ancora disponibili nelle fonti consultate. L'ultimo dato completo è quello del 24 dicembre: S&P 500 a 7.431 punti (+1,8% nella settimana), VIX a 14,8, minimo da fine settembre. Il GLSI è a 30,8, in fascia Stretta (20-40), +2,7 punti in una settimana e +5,1 in quattro: stress contenuto (z +0,31) ma liquidità ancora debole (z -0,69). Il segnale del giorno è LONG anticipato (dal 23 dicembre), con lo SHORT in pre-allerta; mercoledì 30 escono i verbali della Fed.",
+ "summary": "Lunedì 28 dicembre l'S&P 500 ha chiuso a 7.419 punti (-0,2%), il Nasdaq -0,4% e il Dow -0,1%, dopo un avvio in forte calo per l'attacco statunitense a Cuba, recuperato in parte grazie ai semiconduttori; secondo l'ultimo dato del cruscotto martedì 29 l'indice è sceso ancora a circa 7.393 punti, sotto la media a 40 settimane. Il VIX è risalito a 15,4 e il rendimento del Treasury a 10 anni resta sopra il 5%. Il GLSI è a 30,9, in fascia Stretta (20-40), +2,8 punti in una settimana e +5,2 in quattro: liquidità ancora debole (z -0,67), stress contenuto (z +0,32). Il segnale del giorno è LONG anticipato (dal 23 dicembre), con lo SHORT in pre-allerta; oggi alle 20 italiane escono i verbali della Fed.",
  "blocks": [
   {
    "key": "breve",
-   "tone": "pos",
-   "headline": "Mercato calmo nonostante lo shock Cuba",
-   "text": "L'umore di breve resta buono: nei dati del GLSI il VIX è a 14,8 (massimo delle ultime 20 sedute 26,2) e lo spread high yield è sceso a 3,53%, -18 punti base in cinque sedute, con l'S&P 500 +3,3% nello stesso periodo. L'attacco statunitense a Cuba di lunedì ha creato solo un calo temporaneo, ma i volumi di fine anno sono sottili e i movimenti vanno presi con cautela. In calendario: asta del Tesoro a 7 anni da 44 miliardi oggi, verbali della Fed mercoledì 30 alle 20 italiane, ultima seduta dell'anno giovedì 31 e mercati chiusi il 1° gennaio. Lo score dista 10,8 punti dalla soglia 20 e 9,2 dalla soglia 40; per lo SHORT manca solo lo stress sopra +0,5 (oggi +0,31), quindi un ritorno di tensione su VIX o spread basterebbe a farlo scattare."
+   "tone": "neu",
+   "headline": "Calma apparente, stress vicino alla soglia",
+   "text": "L'umore di breve resta abbastanza tranquillo: nei dati del GLSI il VIX è a 15,4 (massimo delle ultime 20 sedute 26,2) e lo spread high yield è sceso a 3,52%, -13 punti base in cinque sedute. Però le aste del Tesoro a 2 e 5 anni di lunedì sono andate male, il 10 anni è oltre il 5% e l'S&P 500 è vicino a un «death cross» (media a 50 giorni sotto quella a 200). Lo stress composito (z +0,32) è a meno di 0,2 dalla soglia +0,5 che farebbe scattare lo SHORT, mentre lo score dista 9,1 punti dalla soglia 40 del LONG confermato e 10,9 dalla soglia 20. In calendario: verbali della Fed oggi, scorte di petrolio EIA, ultima seduta dell'anno giovedì 31 con volumi sottili, poi il lavoro di dicembre l'8 gennaio."
   },
   {
    "key": "medio",
-   "tone": "neu",
-   "headline": "Liquidità ancora in calo, banche centrali restrittive",
-   "text": "La liquidità netta globale è ferma nell'ultimo mese (-0,15% in 4 settimane) ma in calo del 2,4% in 13 settimane e del 6,9% in un anno; il dollaro forte (euro a 1,071, yen a 161,8) pesa sulla componente liquidità (z -1,29). Le banche centrali stringono: la Fed ha alzato i tassi a 4,00-4,25% il 9 dicembre e il mercato prezza circa l'85% di probabilità di un altro rialzo alla riunione del 26-27 gennaio, con il decennale USA intorno al 5%; la BCE ha portato il tasso sui depositi al 2,75% e per febbraio si attende una pausa, con un nuovo rialzo pienamente prezzato entro giugno. Unico sostegno: gli acquisti di T-bill della Fed per circa 10 miliardi fino al 14 gennaio. La direzione dello score è in salita grazie al calo dello stress, non alla liquidità; nel 2023, dopo la crisi delle banche regionali, lo score risalì in modo simile e il mese successivo l'S&P fece +5,2%, ma nelle settimane con score simile a oggi la media a 1 mese è solo +0,2%."
+   "tone": "neg",
+   "headline": "Banche centrali ancora in modalità stretta",
+   "text": "Sul mese pesa la politica monetaria: la Fed ha alzato i tassi a 4,00-4,25% il 9 dicembre e il mercato dà circa l'85% di probabilità a un altro rialzo il 27 gennaio; la BCE ha portato il tasso sui depositi al 2,75% e per la riunione del 4 febbraio si attende una pausa. Il dollaro è forte (indice ampio 125,4, contributo z -1,29 nello score) e la liquidità netta globale è +0,1% in 4 settimane ma -2,1% in 13 e -6,6% in 52. L'unico sostegno è la ripresa degli acquisti di T-bill della Fed (circa 10 miliardi di dollari al mese). Lo score sale piano (+5,2 in 4 settimane): nelle settimane storiche con uno score simile l'S&P a 1 mese ha fatto in media +0,3%, poco sotto la media generale. Il caso più vicino è il maggio 2023 (banche regionali USA), quando la stretta Fed proseguiva ma lo stress rientrava."
   },
   {
    "key": "lungo",
    "tone": "pos",
-   "headline": "Precedenti favorevoli, ma con eccezioni",
-   "text": "Il precedente più simile a oggi è maggio 2023 (banche regionali USA), seguito da luglio 2010 (debito greco) e aprile 2022 (stretta monetaria): sui cinque precedenti più vicini l'S&P a 12 mesi ha fatto in media +15,9%, ma il caso 2022 ha dato -8,5% con un calo massimo di -18,1% in tre mesi. Dopo un segnale LONG anticipato, nei 6 casi dal 2003 l'S&P a 12 mesi ha fatto in media +27,2%, sempre positivo, contro +10,2% di tutte le settimane; i casi sono pochi e il risultato va preso con prudenza. Guardando solo il livello dello score (intorno a 30,8), invece, la media a 12 mesi è +8,2%, sotto la media generale. L'esito dipende soprattutto da quanto a lungo Fed e BCE continueranno ad alzare i tassi e dal dollaro: se la stretta si prolunga come nel 2022, il segnale può rivelarsi un falso inizio."
+   "headline": "Precedenti favorevoli, ma con un'eccezione",
+   "text": "I cinque precedenti più simili a oggi (2023-05, 2010-07, 2022-04, 2019-01, 2019-09) hanno dato in media +15,9% sull'S&P a 12 mesi, ma il caso del 2022 ha perso l'8,5% con un calo massimo di -18% in tre mesi. Il segnale LONG anticipato, nei 6 casi dal 2003, ha avuto un rendimento medio a 12 mesi di +27,2%, sempre positivo, contro +10,2% di tutte le settimane; i casi sono pochi e il risultato va preso con prudenza. Con uno score intorno a 31 senza altre condizioni, invece, la media a 12 mesi è +8,4%, sotto la media generale. L'esito dipende da due cose: se la Fed smette di alzare i tassi e se il dollaro si indebolisce, la storia somiglia al 2019 e al 2023; se la stretta continua con rendimenti sopra il 5%, somiglia al 2022."
   },
   {
    "key": "pratico",
    "tone": "neu",
-   "headline": "Cosa osservare a cavallo dell'anno",
-   "text": "1) Il segnale LONG anticipato ha funzionato bene nel 2023, ma a luglio 2022 fu un falso inizio: tre mesi dopo l'S&P era a -5,5% con un calo massimo di -13,2%; per questo conviene entrare in modo graduale e non tutto insieme. 2) Il segnale si rafforza in LONG confermato se lo score torna sopra 40 (mancano 9,2 punti): nei 4 casi storici l'S&P a 12 mesi ha fatto in media +28,3% con cali massimi contenuti. 3) Il rischio opposto è lo SHORT: basta che lo stress salga da +0,31 a +0,5, per esempio con VIX di nuovo sopra 20 o spread high yield in netto rialzo dopo i verbali della Fed o nuove tensioni geopolitiche come Cuba. 4) L'episodio di stress in corso, il rout tecnologico post-midterm, ha portato l'S&P fino a -11,5%; negli episodi passati la svolta è arrivata quasi sempre dopo un intervento a sostegno della liquidità, mentre oggi le banche centrali stanno ancora alzando i tassi. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
+   "headline": "Due segnali opposti: decidere prima",
+   "text": "1) Il LONG anticipato è attivo dal 23 dicembre: nei precedenti (per esempio aprile e novembre 2023) l'anno dopo è stato positivo, ma il rischio principale è un falso inizio come nella primavera del 2022. 2) Lo SHORT è in pre-allerta e manca solo lo stress sopra +0,5: un salto del VIX verso 20 o degli spread high yield verso il 4% lo attiverebbe, quindi conviene stabilire in anticipo eventuali coperture invece di reagire a caldo. 3) Episodio di stress in corso («Rout tecnologico post-midterm», drawdown S&P finora -11,5%): negli episodi passati la svolta è arrivata quasi sempre dopo un intervento espansivo, mentre stavolta le banche centrali stanno ancora alzando i tassi. 4) Da osservare nei prossimi giorni: tono dei verbali Fed oggi, rendimento del 10 anni rispetto al 5%, eventuale death cross dell'S&P 500, petrolio (Brent intorno a 90 dollari con le tensioni su Iran e Hormuz) e dati sul lavoro dell'8 gennaio. Sono considerazioni basate sui dati storici, non consulenza finanziaria."
   }
  ],
  "sources": [
   {
-   "title": "Kalkine – La settimana dopo Natale: aste del Tesoro e verbali Fed (24/12/2026)",
-   "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+   "title": "How major US stock indexes fared Monday, 12/28/2026 (La Nación / AP)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12282026-nid28122026/"
   },
   {
-   "title": "Newsquawk – Primer sui verbali FOMC del 30 dicembre",
+   "title": "TheStreet Pro - Stock Market Today, 28 dicembre 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/active-managers-just-rushed-back-into-stocks-thats-usually-paid-off-after-the-first-week"
+  },
+  {
+   "title": "TheStreet Pro - Monday's charts: S&P 500 holds its 200 DMA as a death cross looms",
+   "url": "https://pro.thestreet.com/market-commentary/mondays-charts-the-sp-500-holds-its-200-dma-even-as-a-death-cross-looms"
+  },
+  {
+   "title": "Finviz / Schaeffer's - Santa Claus rally slowed by chip headwinds, Cuba strike",
+   "url": "https://finviz.com/news/436643/santa-claus-rally-slowed-by-chip-headwinds-cuba-strike"
+  },
+  {
+   "title": "Longbridge - Fed minutes land Wednesday with January hike odds at 85%",
+   "url": "https://longbridge.com/en/news/309835854"
+  },
+  {
+   "title": "Newsquawk - Primer: FOMC Minutes due Wednesday December 30th",
    "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
   },
   {
-   "title": "FinanceFeeds – Attacco USA a Cuba: effetti su petrolio, azioni e bitcoin",
-   "url": "https://financefeeds.com/us-warship-cuba-oil-stocks-bitcoin/"
+   "title": "Babypips - ECB rate decision December 2026",
+   "url": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde"
   },
   {
-   "title": "TheStreet Pro – Commento di mercato (titoli del 28/12/2026)",
-   "url": "https://pro.thestreet.com/market-commentary/mondays-charts-the-sp-500-stops-just-short-of-its-200-dma-as-the-vix-falls-to-its-lowest-since-early-november"
-  },
-  {
-   "title": "investingLive – Stournaras: pausa BCE a febbraio, mercato vede un rialzo a metà anno",
+   "title": "investingLive - Stournaras signals a pause in February",
    "url": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/"
   },
   {
-   "title": "XTB – BCE, commento dopo il rialzo del 17 dicembre",
-   "url": "https://www.xtb.com/en/market-analysis/the-final-hike-in-the-cycle-ecb-post-meeting-comment"
+   "title": "FinanceFeeds - Brent crude near $91 in the last week of 2026",
+   "url": "https://financefeeds.com/brent-crude-near-91-last-week-of-2026/"
   }
  ]
 }
