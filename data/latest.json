@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:40Z",
+ "generated": "2026-12-30T00:26Z",
  "date": "2026-12-30",
  "score": 30.9,
  "liq": -0.67,
@@ -82,7 +82,7 @@
    "last_date": "2026-12-23",
    "last_value": 6758063.0,
    "ok": true,
-   "age_days": 6,
+   "age_days": 7,
    "status": "ok"
   },
   {
@@ -94,7 +94,7 @@
    "last_date": "2026-12-23",
    "last_value": 900374.0,
    "ok": true,
-   "age_days": 6,
+   "age_days": 7,
    "status": "ok"
   },
   {
@@ -106,7 +106,7 @@
    "last_date": "2026-12-29",
    "last_value": 0.725,
    "ok": true,
-   "age_days": 0,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -118,7 +118,7 @@
    "last_date": "2026-12-23",
    "last_value": 2950373.0,
    "ok": true,
-   "age_days": 6,
+   "age_days": 7,
    "status": "ok"
   },
   {
@@ -130,7 +130,7 @@
    "last_date": "2026-12-25",
    "last_value": 5951359.0,
    "ok": true,
-   "age_days": 4,
+   "age_days": 5,
    "status": "ok"
   },
   {
@@ -142,7 +142,7 @@
    "last_date": "2026-11-01",
    "last_value": 6274633.0,
    "ok": true,
-   "age_days": 58,
+   "age_days": 59,
    "status": "ok"
   },
   {
@@ -154,7 +154,7 @@
    "last_date": "2026-11-01",
    "last_value": 23623.4,
    "ok": true,
-   "age_days": 58,
+   "age_days": 59,
    "status": "ok"
   },
   {
@@ -166,7 +166,7 @@
    "last_date": "2026-12-24",
    "last_value": 125.375,
    "ok": true,
-   "age_days": 5,
+   "age_days": 6,
    "status": "ok"
   },
   {
@@ -178,7 +178,7 @@
    "last_date": "2026-12-24",
    "last_value": 1.071,
    "ok": true,
-   "age_days": 5,
+   "age_days": 6,
    "status": "ok"
   },
   {
@@ -190,7 +190,7 @@
    "last_date": "2026-12-24",
    "last_value": 161.83,
    "ok": true,
-   "age_days": 5,
+   "age_days": 6,
    "status": "ok"
   },
   {
@@ -202,7 +202,7 @@
    "last_date": "2026-12-18",
    "last_value": -0.438,
    "ok": true,
-   "age_days": 11,
+   "age_days": 12,
    "status": "ok"
   },
   {
@@ -214,7 +214,7 @@
    "last_date": "2026-12-18",
    "last_value": -0.236,
    "ok": true,
-   "age_days": 11,
+   "age_days": 12,
    "status": "ok"
   },
   {
@@ -226,7 +226,7 @@
    "last_date": "2026-12-28",
    "last_value": 15.43,
    "ok": true,
-   "age_days": 1,
+   "age_days": 2,
    "status": "ok"
   },
   {
@@ -238,7 +238,7 @@
    "last_date": "2026-12-28",
    "last_value": 3.52,
    "ok": true,
-   "age_days": 1,
+   "age_days": 2,
    "status": "ok"
   },
   {
@@ -250,7 +250,7 @@
    "last_date": "2026-12-28",
    "last_value": 7418.97,
    "ok": true,
-   "age_days": 1,
+   "age_days": 2,
    "status": "ok"
   }
  ],
