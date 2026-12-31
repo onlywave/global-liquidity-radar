@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-31T15:09Z",
+ "generated": "2026-12-31T16:05Z",
  "date": "2026-12-30",
- "score": 34.4,
+ "score": 33.7,
  "liq": -0.67,
- "stress": 0.13,
+ "stress": 0.17,
  "regime": "Tightening",
  "regime_it": "Stretta",
  "band_lo": 20,
  "band_hi": 40,
- "to_up": 5.6,
- "to_down": 14.4,
- "to_neutral": 5.6,
- "chg_1w": 6.1,
- "chg_4w": 8.7,
- "chg_13w": -14.2,
+ "to_up": 6.3,
+ "to_down": 13.7,
+ "to_neutral": 6.3,
+ "chg_1w": 5.4,
+ "chg_4w": 8.1,
+ "chg_13w": -14.9,
  "percentile": 17.0,
  "gnl": 16109.0,
  "gnl_4w": 0.15,
@@ -69,7 +69,7 @@
    "key": "hy",
    "name": "Spread high yield",
    "group": "Stress",
-   "z": 1.39
+   "z": 1.54
   }
  ],
  "series": [
@@ -235,10 +235,10 @@
    "src": "ICE BofA",
    "id": "BAMLH0A0HYM2",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "last_date": "2026-12-29",
-   "last_value": 3.51,
+   "last_date": "2026-12-30",
+   "last_value": 3.56,
    "ok": true,
-   "age_days": 2,
+   "age_days": 1,
    "status": "ok"
   },
   {
