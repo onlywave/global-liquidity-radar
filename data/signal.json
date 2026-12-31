@@ -17,7 +17,7 @@
   {
    "text": "S&P 500 sotto la media a 40 settimane",
    "ok": true,
-   "value": -2.9
+   "value": -2.6
   }
  ],
  "date": "2027-01-06",
@@ -181,7 +181,7 @@
    "r3m": null,
    "r6m": null,
    "r12m": null,
-   "mdd6m": -2.6
+   "mdd6m": -2.3
   },
   {
    "tier": "ALLERTA",
