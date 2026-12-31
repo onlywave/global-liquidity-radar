@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:41Z",
+ "generated": "2026-12-31T21:37Z",
  "date": "2027-01-06",
  "score": 33.3,
  "liq": -0.7,
@@ -13,13 +13,13 @@
  "to_neutral": 6.7,
  "chg_1w": -0.4,
  "chg_4w": 10.4,
- "chg_13w": -13.9,
+ "chg_13w": -14.0,
  "percentile": 16.0,
- "gnl": 16087.0,
- "gnl_4w": -0.55,
- "gnl_13w": -2.38,
- "gnl_52w": -8.18,
- "fed_net": 5835.0,
+ "gnl": 16081.0,
+ "gnl_4w": -0.59,
+ "gnl_13w": -2.42,
+ "gnl_52w": -8.21,
+ "fed_net": 5829.0,
  "ecb": 6375.0,
  "boj": 3877.0,
  "components": [
@@ -79,10 +79,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WALCL",
    "url": "https://fred.stlouisfed.org/series/WALCL",
-   "last_date": "2026-12-23",
-   "last_value": 6758063.0,
+   "last_date": "2026-12-30",
+   "last_value": 6750637.0,
    "ok": true,
-   "age_days": 8,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -91,10 +91,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WTREGEN",
    "url": "https://fred.stlouisfed.org/series/WTREGEN",
-   "last_date": "2026-12-23",
-   "last_value": 900374.0,
+   "last_date": "2026-12-30",
+   "last_value": 899430.0,
    "ok": true,
-   "age_days": 8,
+   "age_days": 1,
    "status": "ok"
   },
   {
@@ -115,10 +115,10 @@
    "src": "Federal Reserve H.4.1",
    "id": "WRESBAL",
    "url": "https://fred.stlouisfed.org/series/WRESBAL",
-   "last_date": "2026-12-23",
-   "last_value": 2950373.0,
+   "last_date": "2026-12-30",
+   "last_value": 2962022.0,
    "ok": true,
-   "age_days": 8,
+   "age_days": 1,
    "status": "ok"
   },
   {
